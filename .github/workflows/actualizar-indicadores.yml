@@ -21,6 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install xlrd
       - name: Descargar datos y actualizar index.html
         run: python scripts/update_data.py index.html
       - name: Publicar si hubo cambios

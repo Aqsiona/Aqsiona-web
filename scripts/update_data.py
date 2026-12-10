@@ -106,7 +106,30 @@ def inflacion():
     return item([(f[:7], v) for f, v in rows])
 
 
-def actividad():
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+         "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def actividad_indec():
+    # Fuente primaria: planilla oficial del INDEC (se actualiza el mismo día del informe).
+    import xlrd
+    url = "https://www.indec.gob.ar/ftp/cuadros/economia/sh_emae_mensual_base2004.xls"
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        sh = xlrd.open_workbook(file_contents=r.read()).sheet_by_index(0)
+    out, year = [], None
+    for i in range(sh.nrows):
+        row = sh.row_values(i)
+        if isinstance(row[0], float) and 2000 < row[0] < 2100:
+            year = int(row[0])
+        mes = str(row[1]).strip().lower()
+        if year and mes in MESES and isinstance(row[3], float):
+            out.append(("%04d-%02d" % (year, MESES.index(mes) + 1), round(row[3], 2)))
+    return item(out[-12:])
+
+
+def actividad_datosgob():
+    # Respaldo: API de series de datos.gob.ar (suele publicar con demora).
     url = ("https://apis.datos.gob.ar/series/api/series?ids=143.3_NO_PR_2004_A_21"
            "&limit=32&sort=desc&format=json")
     idx = {r[0][:7]: float(r[1]) for r in get_json(url)["data"] if r[1] is not None}
@@ -116,6 +139,14 @@ def actividad():
         if prev in idx:
             out.append((ym, round((idx[ym] / idx[prev] - 1) * 100, 2)))
     return item(out[-12:])
+
+
+def actividad():
+    try:
+        return actividad_indec()
+    except Exception as e:
+        print("  actividad: INDEC falló (%s), se usa datos.gob.ar" % e)
+        return actividad_datosgob()
 
 
 # ------------------------------------------------------------ Internacional
