@@ -1,0 +1,2840 @@
+[
+ {
+  "id": "int2612a",
+  "section": "intl",
+  "date": "2026-12-10",
+  "min": 4,
+  "es": {
+   "cat": "Política monetaria",
+   "title": "La Fed vuelve a subir la tasa: el dinero caro se queda en 2027",
+   "summary": "La Reserva Federal llevó la tasa a 4,00%–4,25% y anticipa dos subas más el año próximo. Qué implica para el financiamiento, el dólar y los emergentes.",
+   "blocks": [
+    [
+     "p",
+     "El 9 de diciembre, la Reserva Federal de Estados Unidos subió su tasa de referencia 25 puntos básicos, al rango de 4,00%–4,25%. Fue la segunda suba del año —la primera había sido el 16 de septiembre— y la decisión fue unánime, por 12 votos a 0. Con este movimiento, la Fed que conduce Kevin Warsh deja claro que su prioridad es bajar la inflación, aun con un mercado laboral que muestra señales de enfriamiento y con presiones políticas para recortar las tasas."
+    ],
+    [
+     "p",
+     "El mensaje más importante no fue la suba en sí, que el mercado ya descontaba casi por completo, sino las proyecciones. La mediana de los miembros del comité ubica la tasa en **4,6% a fines de 2027**, lo que equivale a dos subas adicionales de un cuarto de punto. En septiembre, esa misma proyección era de 4,1%. En tres meses, el escenario pasó de “tasas altas por más tiempo” a “tasas todavía más altas”."
+    ],
+    [
+     "h",
+     "Por qué la Fed sigue endureciendo"
+    ],
+    [
+     "p",
+     "La razón principal es que la inflación no cede. El índice de precios del consumo personal (PCE), la medida que sigue la Fed, se ubica en torno a 3,8% interanual, casi el doble de la meta de 2%. Detrás de esa persistencia está sobre todo la energía: las interrupciones en el estrecho de Ormuz mantuvieron al petróleo Brent cerca o por encima de US$ 90 durante buena parte del segundo semestre, y ese costo se traslada al transporte, la logística y la producción."
+    ],
+    [
+     "p",
+     "El contexto político suma otra capa. En las elecciones de medio término del 3 de noviembre, el Partido Demócrata ganó el control de ambas cámaras del Congreso, y Washington entra en una etapa de gobierno dividido a partir de enero. Eso reduce la probabilidad de grandes cambios fiscales y deja a la Fed como la principal herramienta para estabilizar los precios."
+    ],
+    [
+     "h",
+     "Qué muestran los mercados"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Variable",
+       "Nivel actual",
+       "Lectura"
+      ],
+      "rows": [
+       [
+        "Tasa de la Fed",
+        "4,00%–4,25%",
+        "Segunda suba de 2026; la mediana proyecta 4,6% a fines de 2027"
+       ],
+       [
+        "Bono del Tesoro a 10 años",
+        "4,9%",
+        "Cerca de 5%: el crédito de largo plazo sigue caro"
+       ],
+       [
+        "Índice dólar (DXY)",
+        "104,8",
+        "Subió alrededor de 2,5% en el último mes"
+       ],
+       [
+        "Euro",
+        "US$ 1,087",
+        "Retrocedió cerca de 3% en un mes"
+       ],
+       [
+        "Oro",
+        "US$ 3.800 por onza",
+        "Alrededor de 32% por debajo del récord de enero"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "Los movimientos son coherentes entre sí: tasas más altas en Estados Unidos atraen capitales hacia el dólar, lo fortalecen frente a otras monedas y le quitan atractivo a los activos que no pagan interés, como el oro. El metal, que a fines de enero había superado los US$ 5.600 por onza, hoy cotiza cerca de US$ 3.800."
+    ],
+    [
+     "h",
+     "El impacto en los emergentes"
+    ],
+    [
+     "p",
+     "Para América Latina, el canal más directo es el financiero. Un dólar fuerte y tasas altas en Estados Unidos encarecen el financiamiento externo de gobiernos y empresas, presionan a las monedas locales y obligan a los bancos centrales de la región a ser más cautos. En Brasil, por ejemplo, el Banco Central frenó su ciclo de recortes y mantiene la tasa Selic en 13,75%."
+    ],
+    [
+     "p",
+     "El segundo canal es el comercial. El FMI proyecta que la economía mundial crecerá 3,1% en 2026 y 3,4% en 2027, pero con una inflación global estimada en 4,7% para este año y un crecimiento cada vez más concentrado en pocos países. Un mundo que crece poco y con precios altos no es el mejor entorno para la demanda de exportaciones de la región."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "La decisión de la Fed confirma que 2027 empezará con un costo del dinero en dólares más alto del que el mercado esperaba hace apenas unos meses. Las empresas que se financian en moneda extranjera, importan insumos o evalúan inversiones de largo plazo deberían revisar los supuestos de tasa y de tipo de cambio de sus proyecciones."
+    ],
+    [
+     "p",
+     "Tres variables merecen un seguimiento cercano: la inflación PCE en Estados Unidos, el precio del petróleo y el rendimiento del bono a 10 años. Si las tres se estabilizan, la Fed podría frenar antes de lo que hoy proyecta. Si la energía vuelve a subir, las dos subas previstas para 2027 pasarían a ser el piso y no el techo."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Monetary policy",
+   "title": "The Fed hikes again: expensive money is here to stay in 2027",
+   "summary": "The Federal Reserve raised its rate to 4.00%–4.25% and signals two more hikes next year. What it means for financing, the dollar and emerging markets.",
+   "blocks": [
+    [
+     "p",
+     "On December 9, the US Federal Reserve raised its benchmark rate by 25 basis points to a range of 4.00%–4.25%. It was the second hike of the year—the first came on September 16—and the decision was unanimous, 12 votes to 0. With this move, the Fed under Kevin Warsh makes clear that bringing inflation down is its priority, even as the labor market shows signs of cooling and political pressure for lower rates mounts."
+    ],
+    [
+     "p",
+     "The most important message was not the hike itself, which markets had almost fully priced in, but the projections. The committee's median now puts the rate at **4.6% at the end of 2027**, equivalent to two more quarter-point increases. In September, that projection stood at 4.1%. In three months, the outlook shifted from “higher for longer” to “higher still”."
+    ],
+    [
+     "h",
+     "Why the Fed keeps tightening"
+    ],
+    [
+     "p",
+     "The main reason is that inflation is not easing. The personal consumption expenditures (PCE) price index, the Fed's preferred gauge, is running at around 3.8% year on year, almost double the 2% target. Energy is the key driver: disruptions in the Strait of Hormuz kept Brent crude near or above US$90 for much of the second half, and that cost feeds into transport, logistics and production."
+    ],
+    [
+     "p",
+     "Politics adds another layer. In the November 3 midterm elections, the Democratic Party won control of both chambers of Congress, and Washington enters a period of divided government from January. That lowers the odds of major fiscal changes and leaves the Fed as the main tool for stabilizing prices."
+    ],
+    [
+     "h",
+     "What markets are showing"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Variable",
+       "Current level",
+       "Reading"
+      ],
+      "rows": [
+       [
+        "Fed funds rate",
+        "4.00%–4.25%",
+        "Second hike of 2026; median projects 4.6% by end-2027"
+       ],
+       [
+        "10-year Treasury",
+        "4.9%",
+        "Close to 5%: long-term credit remains expensive"
+       ],
+       [
+        "Dollar index (DXY)",
+        "104.8",
+        "Up about 2.5% over the past month"
+       ],
+       [
+        "Euro",
+        "US$1.087",
+        "Down roughly 3% in a month"
+       ],
+       [
+        "Gold",
+        "US$3,800 per ounce",
+        "About 32% below January's record"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "These moves are consistent with one another: higher US rates attract capital into the dollar, strengthen it against other currencies and make non-yielding assets such as gold less attractive. The metal, which topped US$5,600 an ounce at the end of January, now trades near US$3,800."
+    ],
+    [
+     "h",
+     "The impact on emerging markets"
+    ],
+    [
+     "p",
+     "For Latin America, the most direct channel is financial. A strong dollar and high US rates make external financing more expensive for governments and companies, put pressure on local currencies and force the region's central banks to be more cautious. In Brazil, for example, the central bank halted its easing cycle and is holding the Selic rate at 13.75%."
+    ],
+    [
+     "p",
+     "The second channel is trade. The IMF projects global growth of 3.1% in 2026 and 3.4% in 2027, but with global inflation estimated at 4.7% this year and growth increasingly concentrated in a handful of countries. A world of slow growth and high prices is not the best environment for demand for the region's exports."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "The Fed's decision confirms that 2027 will begin with a higher cost of dollar funding than markets expected just a few months ago. Companies that borrow in foreign currency, import inputs or are evaluating long-term investments should review the interest-rate and exchange-rate assumptions in their projections."
+    ],
+    [
+     "p",
+     "Three variables deserve close monitoring: US PCE inflation, the price of oil and the 10-year Treasury yield. If all three stabilize, the Fed could stop sooner than it now projects. If energy prices rise again, the two hikes penciled in for 2027 would become the floor rather than the ceiling."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "int2612b",
+  "section": "intl",
+  "date": "2026-12-10",
+  "min": 4,
+  "es": {
+   "cat": "Mercados",
+   "title": "Noviembre en Wall Street: la corrección que puso a prueba a la inteligencia artificial",
+   "summary": "El S&P 500 cayó más de 10% desde su máximo y el VIX tocó 36 puntos. Qué desató la venta, cómo se recuperó el mercado y qué señales mirar.",
+   "blocks": [
+    [
+     "p",
+     "Durante buena parte de 2026, las acciones estadounidenses parecieron inmunes a los shocks: ni el petróleo caro ni las subas de tasas de la Fed lograron frenar un mercado impulsado por las empresas vinculadas a la inteligencia artificial. Noviembre cambió ese cuadro."
+    ],
+    [
+     "p",
+     "El viernes 20 de noviembre, el S&P 500 cayó 3,7% y cerró en 6.910 puntos, su séptima baja consecutiva. Con esa rueda quedó más de 10% por debajo de su máximo histórico del 6 de octubre: técnicamente, una corrección. El Nasdaq perdió 5,3% en el día y borró todas sus ganancias del año. El VIX, que mide la volatilidad esperada y suele llamarse “índice del miedo”, cerró en 35,9 puntos, cuando una semana antes estaba en torno a 19."
+    ],
+    [
+     "h",
+     "Qué desató la venta"
+    ],
+    [
+     "p",
+     "El epicentro fue Nvidia, la empresa que se convirtió en el símbolo del auge de la inteligencia artificial. A mediados de mes, la salida de su director ejecutivo, Jensen Huang, abrió dudas sobre la conducción de la compañía. El 20 de noviembre, Reuters informó que la SEC, el regulador bursátil estadounidense, analizaba posibles problemas contables en la empresa, y la acción cayó 14% en un solo día. Hasta ahora no se demostró ninguna irregularidad, pero el golpe a la confianza fue inmediato."
+    ],
+    [
+     "p",
+     "El problema de fondo es la concentración. Una parte muy grande del valor del mercado estadounidense depende de un grupo reducido de empresas tecnológicas cuyas cotizaciones descuentan años de crecimiento acelerado. Cuando una de ellas enfrenta dudas sobre su gestión o su contabilidad, el mercado revisa al mismo tiempo las expectativas de todo el sector."
+    ],
+    [
+     "p",
+     "El contexto de tasas amplificó el movimiento. Con el bono del Tesoro a 10 años cerca de 5% y una Fed que seguía subiendo la tasa de referencia, pagar valuaciones altas por ganancias que llegarán dentro de varios años se volvió menos atractivo."
+    ],
+    [
+     "h",
+     "Qué pasó después"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicador",
+       "20 de noviembre",
+       "Hoy (9–10 de diciembre)"
+      ],
+      "rows": [
+       [
+        "S&P 500",
+        "6.910",
+        "7.258"
+       ],
+       [
+        "VIX",
+        "35,9",
+        "21,3"
+       ],
+       [
+        "Oro (US$ por onza)",
+        "cerca de 3.500",
+        "3.800"
+       ],
+       [
+        "Bono del Tesoro a 10 años",
+        "4,95%",
+        "4,9%"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "Desde el piso del 20 de noviembre, el S&P 500 recuperó alrededor de 5% y el VIX volvió a niveles más moderados, aunque todavía por encima de los de comienzos de noviembre. La recuperación sugiere que el mercado no interpreta el episodio como el inicio de una crisis, sino como un ajuste de expectativas. Aun así, el índice sigue más de 5% por debajo de su máximo."
+    ],
+    [
+     "p",
+     "Un dato llamativo fue el comportamiento de los activos que suelen funcionar como refugio. El oro no cumplió ese papel: cayó junto con las acciones, presionado por un dólar más fuerte, por la expectativa de tasas más altas y por ventas de inversores que necesitaban liquidez. Los bonos argentinos también sufrieron: el riesgo país superó los 1.000 puntos ese mismo día."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "La corrección de noviembre no cambia por sí sola el escenario económico de Estados Unidos, pero recuerda que los mercados financieros están muy expuestos a un solo tema. Cuando se debilita la expectativa sobre la inteligencia artificial, se mueven a la vez las acciones, el dólar, las tasas y el apetito por activos de riesgo, incluidos los de mercados emergentes como la Argentina."
+    ],
+    [
+     "p",
+     "Para quienes invierten o se financian en los mercados internacionales, la lección es ampliar el análisis: no alcanza con mirar la tasa de interés o el tipo de cambio. También hay que seguir el humor del mercado accionario estadounidense, que hoy es uno de los principales canales de contagio hacia el resto del mundo."
+    ],
+    [
+     "p",
+     "Tres señales permitirán distinguir si fue un ajuste puntual o el comienzo de algo más profundo: el resultado de la investigación sobre Nvidia, si el VIX se mantiene por debajo de 20 puntos y el ritmo de inversión en infraestructura de inteligencia artificial que anuncien las grandes tecnológicas en los próximos trimestres."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Markets",
+   "title": "November on Wall Street: the correction that put artificial intelligence to the test",
+   "summary": "The S&P 500 fell more than 10% from its peak and the VIX hit 36. What triggered the sell-off, how the market recovered and which signals to watch.",
+   "blocks": [
+    [
+     "p",
+     "For much of 2026, US stocks seemed immune to shocks: neither expensive oil nor the Fed's rate hikes managed to stop a market driven by companies linked to artificial intelligence. November changed that picture."
+    ],
+    [
+     "p",
+     "On Friday, November 20, the S&P 500 fell 3.7% to close at 6,910, its seventh straight decline. That session left it more than 10% below its October 6 record high: technically, a correction. The Nasdaq lost 5.3% on the day and erased all its gains for the year. The VIX, which measures expected volatility and is often called the “fear index”, closed at 35.9, up from around 19 a week earlier."
+    ],
+    [
+     "h",
+     "What triggered the sell-off"
+    ],
+    [
+     "p",
+     "The epicenter was Nvidia, the company that became the symbol of the artificial intelligence boom. In mid-November, the departure of its chief executive, Jensen Huang, raised questions about the company's leadership. On November 20, Reuters reported that the SEC, the US securities regulator, was looking into possible accounting issues at the company, and the stock fell 14% in a single day. No wrongdoing has been proven so far, but the blow to confidence was immediate."
+    ],
+    [
+     "p",
+     "The underlying problem is concentration. A very large share of the US market's value depends on a small group of technology companies whose share prices discount years of rapid growth. When one of them faces doubts about its management or its accounts, the market reassesses expectations for the whole sector at once."
+    ],
+    [
+     "p",
+     "The interest-rate backdrop amplified the move. With the 10-year Treasury yield near 5% and a Fed still raising rates, paying high valuations for profits that will arrive several years from now became less attractive."
+    ],
+    [
+     "h",
+     "What happened next"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicator",
+       "November 20",
+       "Today (Dec 9–10)"
+      ],
+      "rows": [
+       [
+        "S&P 500",
+        "6,910",
+        "7,258"
+       ],
+       [
+        "VIX",
+        "35.9",
+        "21.3"
+       ],
+       [
+        "Gold (US$ per ounce)",
+        "about 3,500",
+        "3,800"
+       ],
+       [
+        "10-year Treasury",
+        "4.95%",
+        "4.9%"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "Since the November 20 low, the S&P 500 has recovered about 5% and the VIX has returned to more moderate levels, though still above those of early November. The rebound suggests the market sees the episode not as the start of a crisis but as a reset of expectations. Even so, the index remains more than 5% below its peak."
+    ],
+    [
+     "p",
+     "One striking feature was the behavior of traditional safe havens. Gold did not play that role: it fell along with stocks, weighed down by a stronger dollar, expectations of higher rates and selling by investors who needed liquidity. Argentine bonds also suffered: country risk topped 1,000 points that same day."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "November's correction does not by itself change the US economic outlook, but it is a reminder that financial markets are highly exposed to a single theme. When expectations around artificial intelligence weaken, stocks, the dollar, interest rates and appetite for risk assets—including those of emerging markets such as Argentina—all move at once."
+    ],
+    [
+     "p",
+     "For those who invest or borrow in international markets, the lesson is to broaden the analysis: watching interest rates or the exchange rate is not enough. The mood of the US stock market also needs to be tracked, as it is now one of the main channels of contagion to the rest of the world."
+    ],
+    [
+     "p",
+     "Three signals will help tell whether this was a one-off adjustment or the start of something deeper: the outcome of the Nvidia investigation, whether the VIX stays below 20, and the pace of artificial intelligence infrastructure spending that the big tech companies announce in the coming quarters."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "int2612c",
+  "section": "intl",
+  "date": "2026-12-10",
+  "min": 4,
+  "es": {
+   "cat": "Commodities",
+   "title": "Petróleo, oro y soja: un mapa de commodities con señales cruzadas",
+   "summary": "Ormuz mantiene al petróleo cerca de US$ 90, el oro perdió un tercio desde su récord y la soja se sostiene. Qué implica para exportadores e importadores.",
+   "blocks": [
+    [
+     "p",
+     "El cierre de 2026 encuentra a los mercados de materias primas moviéndose en direcciones distintas. El petróleo sigue condicionado por la tensión en el estrecho de Ormuz; el oro atraviesa su peor tramo en años; y los granos se sostienen gracias a la demanda china. Para un país exportador de commodities como la Argentina, entender estas diferencias es clave para anticipar el ingreso de divisas, los costos y los márgenes."
+    ],
+    [
+     "h",
+     "Petróleo: el riesgo geopolítico pone un piso"
+    ],
+    [
+     "p",
+     "El Brent cotiza en torno a US$ 90 por barril. En noviembre llegó a tocar sus niveles más bajos desde agosto, a medida que se recuperaban las exportaciones del Golfo y crecían las proyecciones de sobreoferta. Pero cada nuevo incidente en Ormuz lo hace rebotar: el 26 de noviembre cerró en US$ 96,57 tras reportes de petroleros alcanzados por minas y de un ataque a una refinería saudita, y el 1 de diciembre subió casi 5% en una sola rueda por nuevos impactos de minas."
+    ],
+    [
+     "p",
+     "El resultado es un mercado con un piso geopolítico. El FMI trabaja con un precio promedio de US$ 96 por barril para 2026 y de US$ 87 para 2027: una baja gradual, pero no un regreso a los niveles previos al conflicto. Además, el mercado espera que la OPEP+ mantenga sus cuotas de producción sin cambios al menos hasta marzo de 2027."
+    ],
+    [
+     "h",
+     "Oro: de refugio a activo en retroceso"
+    ],
+    [
+     "p",
+     "El oro superó los US$ 5.600 por onza el 29 de enero. Hoy cotiza cerca de US$ 3.800, alrededor de un tercio menos. El 20 de noviembre, en plena venta de acciones tecnológicas, llegó a la zona de US$ 3.500."
+    ],
+    [
+     "p",
+     "Tres factores explican el retroceso: las subas de tasas de la Fed, que encarecen mantener un activo que no paga interés; el fortalecimiento del dólar; y las ventas de inversores que necesitaban liquidez durante la corrección bursátil. Los bancos centrales siguen comprando oro como reserva de largo plazo, lo que modera la caída, pero eso no alcanzó para frenarla."
+    ],
+    [
+     "h",
+     "Soja: China sostiene la demanda"
+    ],
+    [
+     "p",
+     "La soja en Chicago cotiza cerca de US$ 12,75 por bushel, por encima de los niveles de un año atrás y con una suba de alrededor de 4% en el último mes. El principal sostén son las compras chinas de soja estadounidense, que mantienen firme la demanda pese a una cosecha récord en Estados Unidos."
+    ],
+    [
+     "p",
+     "Para la Argentina importa el precio, pero también la competencia. Un real más débil después de las elecciones en Brasil vuelve más competitiva a la soja brasileña, el principal rival argentino en el mercado chino, justo cuando se acerca la cosecha sudamericana."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Commodity",
+       "Precio actual",
+       "Último mes",
+       "Factor clave"
+      ],
+      "rows": [
+       [
+        "Petróleo Brent",
+        "US$ 90 por barril",
+        "−1%",
+        "Tensión en Ormuz frente a más oferta"
+       ],
+       [
+        "Oro",
+        "US$ 3.800 por onza",
+        "−6%",
+        "Tasas de la Fed y dólar fuerte"
+       ],
+       [
+        "Soja (Chicago)",
+        "US$ 12,75 por bushel",
+        "+4%",
+        "Compras de China"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "Para la Argentina, este mapa tiene lecturas mixtas. El petróleo caro favorece a Vaca Muerta y a las exportaciones de energía, pero encarece el transporte y los costos industriales. La soja firme es una buena noticia para el agro, aunque la competencia brasileña puede presionar los precios que reciben los productores locales."
+    ],
+    [
+     "p",
+     "Las empresas expuestas a commodities —como productoras, como compradoras de insumos o como proveedoras de esos sectores— deberían trabajar con escenarios de precios y no con un único valor de referencia. 2026 mostró que en pocas semanas un precio puede moverse 10% o más por razones que poco tienen que ver con la oferta y la demanda físicas."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Commodities",
+   "title": "Oil, gold and soybeans: a commodity map with mixed signals",
+   "summary": "Hormuz keeps oil near US$90, gold has lost a third from its record and soybeans are holding up. What it means for exporters and importers.",
+   "blocks": [
+    [
+     "p",
+     "The end of 2026 finds commodity markets moving in different directions. Oil remains hostage to tensions in the Strait of Hormuz; gold is going through its worst stretch in years; and grains are holding up thanks to Chinese demand. For a commodity exporter such as Argentina, understanding these differences is key to anticipating foreign-currency inflows, costs and margins."
+    ],
+    [
+     "h",
+     "Oil: geopolitical risk sets a floor"
+    ],
+    [
+     "p",
+     "Brent trades at around US$90 a barrel. In November it touched its lowest levels since August as Gulf exports recovered and forecasts of oversupply grew. But each new incident in Hormuz makes it rebound: on November 26 it closed at US$96.57 after reports of tankers hit by mines and an attack on a Saudi refinery, and on December 1 it jumped almost 5% in a single session on fresh mine strikes."
+    ],
+    [
+     "p",
+     "The result is a market with a geopolitical floor. The IMF assumes an average price of US$96 a barrel for 2026 and US$87 for 2027: a gradual decline, but not a return to pre-conflict levels. In addition, the market expects OPEC+ to keep its production quotas unchanged at least until March 2027."
+    ],
+    [
+     "h",
+     "Gold: from safe haven to retreating asset"
+    ],
+    [
+     "p",
+     "Gold topped US$5,600 an ounce on January 29. Today it trades near US$3,800, roughly a third lower. On November 20, in the middle of the tech sell-off, it reached the US$3,500 area."
+    ],
+    [
+     "p",
+     "Three factors explain the decline: the Fed's rate hikes, which raise the cost of holding an asset that pays no interest; the stronger dollar; and selling by investors who needed liquidity during the stock market correction. Central banks keep buying gold as a long-term reserve, which cushions the fall, but that was not enough to stop it."
+    ],
+    [
+     "h",
+     "Soybeans: China props up demand"
+    ],
+    [
+     "p",
+     "Soybeans in Chicago trade near US$12.75 a bushel, above year-ago levels and up about 4% over the past month. The main support is Chinese purchases of US soybeans, which keep demand firm despite a record US harvest."
+    ],
+    [
+     "p",
+     "For Argentina, competition matters as much as price. A weaker real after Brazil's elections makes Brazilian soybeans—Argentina's main rival in the Chinese market—more competitive, just as the South American harvest approaches."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Commodity",
+       "Current price",
+       "Past month",
+       "Key factor"
+      ],
+      "rows": [
+       [
+        "Brent crude",
+        "US$90 per barrel",
+        "−1%",
+        "Hormuz tensions vs. more supply"
+       ],
+       [
+        "Gold",
+        "US$3,800 per ounce",
+        "−6%",
+        "Fed rates and a strong dollar"
+       ],
+       [
+        "Soybeans (Chicago)",
+        "US$12.75 per bushel",
+        "+4%",
+        "Chinese purchases"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "For Argentina, this map has mixed implications. Expensive oil favors Vaca Muerta and energy exports, but it raises transport and industrial costs. Firm soybean prices are good news for agriculture, although Brazilian competition may put pressure on the prices local farmers receive."
+    ],
+    [
+     "p",
+     "Companies exposed to commodities—as producers, as buyers of inputs or as suppliers to those sectors—should work with price scenarios rather than a single reference value. 2026 showed that within a few weeks a price can move 10% or more for reasons that have little to do with physical supply and demand."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "arg2612a",
+  "section": "ar",
+  "date": "2026-12-10",
+  "min": 4,
+  "es": {
+   "cat": "Actividad",
+   "title": "Recesión técnica: qué dice el EMAE y qué sectores sostienen la economía",
+   "summary": "La actividad cayó dos trimestres seguidos. Minería y energía crecen; industria, comercio y finanzas retroceden. Qué esperar para 2027.",
+   "blocks": [
+    [
+     "p",
+     "La economía argentina entró en recesión técnica. El dato de septiembre del Estimador Mensual de Actividad Económica (EMAE), que el INDEC publicó el 24 de noviembre, confirmó que el tercer trimestre cerró por debajo del segundo, que a su vez ya había caído 0,6% frente al primero. Dos trimestres consecutivos de caída es la definición convencional de recesión técnica."
+    ],
+    [
+     "p",
+     "En septiembre la actividad creció 1,1% frente a agosto en la serie desestacionalizada, pero ese rebote no alcanzó para compensar las caídas de julio y agosto. En la comparación interanual, el EMAE quedó 1,2% por debajo de septiembre de 2025: la tercera caída interanual consecutiva. En lo que va del año, la economía todavía acumula una suba de 1,0%, gracias al buen desempeño de la primera parte de 2026."
+    ],
+    [
+     "h",
+     "Una economía de dos velocidades"
+    ],
+    [
+     "p",
+     "El dato agregado esconde comportamientos muy distintos. Los sectores vinculados a los recursos naturales siguen creciendo con fuerza, mientras que los más ligados al mercado interno retroceden."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Sector",
+       "Variación interanual (septiembre 2026)"
+      ],
+      "rows": [
+       [
+        "Minas y canteras",
+        "+11,1%"
+       ],
+       [
+        "Electricidad, gas y agua",
+        "+4,0%"
+       ],
+       [
+        "Construcción",
+        "+3,5%"
+       ],
+       [
+        "Hoteles y restaurantes",
+        "+3,4%"
+       ],
+       [
+        "Comercio",
+        "−2,2%"
+       ],
+       [
+        "Industria manufacturera",
+        "−1,8%"
+       ],
+       [
+        "Intermediación financiera",
+        "−11,5%"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "La minería —que incluye la extracción de petróleo y gas, y la de minerales como el litio— es el motor más claro. En cambio, la industria y el comercio reflejan un consumo que no termina de recuperarse: la recaudación del IVA, el impuesto que mejor refleja el consumo, cayó 2,1% real en lo que va de 2026. La intermediación financiera, por su parte, retrocede en un contexto de tasas más altas y de un crédito que se frenó."
+    ],
+    [
+     "p",
+     "La industria automotriz muestra con claridad esa tensión: en noviembre la producción cayó 17,8% interanual y las exportaciones 31,2%, golpeadas por la menor demanda de Brasil."
+    ],
+    [
+     "h",
+     "Qué esperar"
+    ],
+    [
+     "p",
+     "Las expectativas se ajustaron a la baja. Según el Relevamiento de Expectativas de Mercado (REM) del Banco Central, publicado el 4 de diciembre, los analistas proyectan un crecimiento del PBI de apenas **0,6% para 2026** —a comienzos de año esperaban más de 3%— y de **1,7% para 2027**."
+    ],
+    [
+     "p",
+     "El cuarto trimestre arranca con señales mixtas. Por un lado, la inflación repuntó en octubre a 2,2% mensual y las tasas de interés en pesos siguen por encima de 20% anual, lo que limita la recuperación del consumo y del crédito. Por otro, el campo y la energía aportan dólares y actividad, y la base de comparación de los próximos meses será más baja."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "La recesión técnica no implica necesariamente una crisis, pero confirma que la recuperación de 2026 perdió impulso y que se reparte de manera muy desigual. Para las empresas, el dato agregado sirve de poco: lo relevante es de qué lado de esta economía de dos velocidades está cada negocio."
+    ],
+    [
+     "p",
+     "Las compañías orientadas al mercado interno —comercio, industria, servicios al consumidor— deberían planificar el primer semestre de 2027 con escenarios de demanda prudentes, cuidar el capital de trabajo y evitar endeudarse a tasas altas para financiar stock. Las vinculadas a la energía, la minería y la exportación tienen más margen, aunque siguen expuestas a la volatilidad de los precios internacionales y del tipo de cambio."
+    ],
+    [
+     "p",
+     "El EMAE de octubre, que el INDEC publicará en la segunda mitad de diciembre, será la primera señal sobre cómo arrancó el cuarto trimestre."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Economic activity",
+   "title": "Technical recession: what the EMAE says and which sectors are holding the economy up",
+   "summary": "Activity fell for two quarters in a row. Mining and energy are growing; manufacturing, retail and finance are shrinking. What to expect for 2027.",
+   "blocks": [
+    [
+     "p",
+     "Argentina's economy has entered a technical recession. September data from the Monthly Economic Activity Estimator (EMAE), released by INDEC on November 24, confirmed that the third quarter ended below the second, which had itself fallen 0.6% from the first. Two consecutive quarters of contraction is the conventional definition of a technical recession."
+    ],
+    [
+     "p",
+     "In September, activity rose 1.1% from August in the seasonally adjusted series, but that rebound was not enough to offset the declines of July and August. Year on year, the EMAE stood 1.2% below September 2025: the third consecutive annual decline. So far this year, the economy still shows cumulative growth of 1.0%, thanks to a strong first part of 2026."
+    ],
+    [
+     "h",
+     "A two-speed economy"
+    ],
+    [
+     "p",
+     "The aggregate figure hides very different trends. Sectors linked to natural resources keep growing strongly, while those most tied to the domestic market are shrinking."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Sector",
+       "Year-on-year change (September 2026)"
+      ],
+      "rows": [
+       [
+        "Mining and quarrying",
+        "+11.1%"
+       ],
+       [
+        "Electricity, gas and water",
+        "+4.0%"
+       ],
+       [
+        "Construction",
+        "+3.5%"
+       ],
+       [
+        "Hotels and restaurants",
+        "+3.4%"
+       ],
+       [
+        "Retail and wholesale trade",
+        "−2.2%"
+       ],
+       [
+        "Manufacturing",
+        "−1.8%"
+       ],
+       [
+        "Financial intermediation",
+        "−11.5%"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "Mining—which includes oil and gas extraction as well as minerals such as lithium—is the clearest engine. Manufacturing and trade, by contrast, reflect consumption that has yet to recover: VAT revenue, the tax that best tracks consumption, has fallen 2.1% in real terms so far in 2026. Financial intermediation, for its part, is shrinking amid higher interest rates and a slowdown in credit."
+    ],
+    [
+     "p",
+     "The auto industry illustrates that tension clearly: in November, production fell 17.8% year on year and exports 31.2%, hit by weaker demand from Brazil."
+    ],
+    [
+     "h",
+     "What to expect"
+    ],
+    [
+     "p",
+     "Expectations have been revised down. According to the Central Bank's Market Expectations Survey (REM), published on December 4, analysts project GDP growth of just **0.6% for 2026**—at the start of the year they expected more than 3%—and **1.7% for 2027**."
+    ],
+    [
+     "p",
+     "The fourth quarter begins with mixed signals. On the one hand, inflation picked up to 2.2% a month in October and peso interest rates remain above 20% a year, which limits the recovery of consumption and credit. On the other, agriculture and energy are contributing dollars and activity, and the base for comparison in the coming months will be lower."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "A technical recession does not necessarily mean a crisis, but it confirms that the 2026 recovery has lost momentum and is very unevenly distributed. For companies, the aggregate figure is of little use: what matters is which side of this two-speed economy each business is on."
+    ],
+    [
+     "p",
+     "Companies focused on the domestic market—retail, manufacturing, consumer services—should plan the first half of 2027 with cautious demand scenarios, protect working capital and avoid borrowing at high rates to finance inventory. Those linked to energy, mining and exports have more room, although they remain exposed to volatility in international prices and the exchange rate."
+    ],
+    [
+     "p",
+     "October's EMAE, which INDEC will release in the second half of December, will be the first signal of how the fourth quarter started."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "arg2612b",
+  "section": "ar",
+  "date": "2026-12-10",
+  "min": 4,
+  "es": {
+   "cat": "Finanzas",
+   "title": "Riesgo país arriba de 900: el desafío de los vencimientos de 2027",
+   "summary": "El indicador superó los 1.000 puntos en noviembre y todavía ronda los 900. Por qué 2027 concentra la mayor presión de deuda y qué señales mirar.",
+   "blocks": [
+    [
+     "p",
+     "El riesgo país, que a mediados de julio había tocado un piso cercano a 400 puntos básicos —su nivel más bajo en más de ocho años—, más que se duplicó en pocos meses. El 20 de noviembre superó los 1.000 puntos por primera vez en trece meses, y el 24 de noviembre cerró en 1.094, con un máximo intradiario de 1.108. Desde entonces bajó, pero el 9 de diciembre todavía se ubicaba en 911 puntos."
+    ],
+    [
+     "p",
+     "El riesgo país mide la sobretasa que exigen los inversores para tener bonos argentinos en dólares en lugar de bonos del Tesoro de Estados Unidos. Un nivel de 900 puntos significa que la Argentina debería pagar alrededor de 9 puntos porcentuales más que Estados Unidos para financiarse, lo que en la práctica mantiene cerrado el acceso al crédito internacional."
+    ],
+    [
+     "h",
+     "Qué explica la suba"
+    ],
+    [
+     "p",
+     "La escalada combinó factores externos e internos. Del lado externo, la reelección de Luiz Inácio Lula da Silva en Brasil, el 25 de octubre, provocó una fuerte salida de capitales de la región, y en noviembre la corrección de Wall Street aumentó la aversión al riesgo global. La Argentina suele ser uno de los primeros activos que los inversores venden cuando reducen exposición."
+    ],
+    [
+     "p",
+     "Del lado interno pesaron la confirmación de la recesión técnica, el repunte de la inflación y, sobre todo, las dudas sobre cómo se pagarán los vencimientos de deuda de 2027, un año que además será electoral. Mientras el riesgo país argentino saltaba, el del resto de América Latina casi no se movió: el deterioro fue, en buena medida, argentino."
+    ],
+    [
+     "h",
+     "El muro de 2027"
+    ],
+    [
+     "p",
+     "2027 concentra el mayor volumen de pagos en moneda extranjera de los próximos años. Las estimaciones privadas ubican los vencimientos en dólares —con bonistas privados, el FMI y otros acreedores— entre **US$ 22.000 y US$ 25.000 millones**. El primer test llega en enero, con pagos por unos US$ 4.400 millones."
+    ],
+    [
+     "p",
+     "Del lado de los recursos hay avances. Según el FMI, el Banco Central compró cerca de US$ 16.000 millones en el mercado durante 2026 hasta octubre, y el directorio del organismo tratará a mediados de diciembre la tercera revisión del acuerdo, que habilitaría un desembolso de entre US$ 800 y US$ 900 millones. Pero sin acceso al mercado internacional, la mayor parte de los pagos deberá cubrirse con compras de reservas, superávit fiscal y préstamos de bancos u organismos multilaterales."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicador",
+       "Valor",
+       "Lectura"
+      ],
+      "rows": [
+       [
+        "Riesgo país (9 de diciembre)",
+        "911 puntos",
+        "Más del doble del piso de julio"
+       ],
+       [
+        "Máximo de noviembre",
+        "1.094 puntos (cierre del 24/11)",
+        "El nivel más alto en trece meses"
+       ],
+       [
+        "Vencimientos en dólares 2027",
+        "US$ 22.000–25.000 millones",
+        "Pico del calendario 2026–2029"
+       ],
+       [
+        "Pago de enero de 2027",
+        "≈ US$ 4.400 millones",
+        "Primer test del calendario"
+       ],
+       [
+        "Compras del BCRA en 2026",
+        "≈ US$ 16.000 millones (hasta octubre)",
+        "La base para afrontar los pagos"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "Un riesgo país en torno a 900 puntos no anticipa un default, pero encarece el financiamiento de todos: del Estado, de las provincias y de las empresas que emiten obligaciones negociables en dólares. Las tasas que paga el sector privado tienden a moverse junto con el riesgo soberano."
+    ],
+    [
+     "p",
+     "En el próximo tramo, las señales clave serán la aprobación de la revisión del FMI, el cumplimiento del pago de enero, el ritmo de compras de reservas del Banco Central y la evolución del escenario político de cara a 2027. Un descenso sostenido hacia la zona de 500 puntos —el nivel que el propio Gobierno consideraba necesario para volver a los mercados— reabriría la posibilidad de refinanciar deuda; una nueva suba por encima de 1.000 obligaría a apoyarse todavía más en las reservas."
+    ],
+    [
+     "p",
+     "Las empresas con deuda en dólares que vence en 2027 deberían anticipar su estrategia de refinanciación y no esperar a los meses previos a las elecciones, cuando la volatilidad suele aumentar."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Finance",
+   "title": "Country risk above 900: the challenge of the 2027 debt payments",
+   "summary": "The spread topped 1,000 points in November and still hovers around 900. Why 2027 concentrates the heaviest debt burden and which signals to watch.",
+   "blocks": [
+    [
+     "p",
+     "Country risk, which in mid-July had touched a floor near 400 basis points—its lowest level in more than eight years—more than doubled within a few months. On November 20 it topped 1,000 points for the first time in thirteen months, and on November 24 it closed at 1,094, with an intraday high of 1,108. It has since eased, but on December 9 it still stood at 911 points."
+    ],
+    [
+     "p",
+     "Country risk measures the extra yield investors demand to hold Argentine dollar bonds instead of US Treasuries. A level of 900 points means Argentina would have to pay about 9 percentage points more than the United States to borrow, which in practice keeps it shut out of international credit markets."
+    ],
+    [
+     "h",
+     "What explains the rise"
+    ],
+    [
+     "p",
+     "The surge combined external and domestic factors. Externally, the re-election of Luiz Inácio Lula da Silva in Brazil on October 25 triggered a sharp outflow of capital from the region, and in November the Wall Street correction increased global risk aversion. Argentina tends to be one of the first assets investors sell when they cut exposure."
+    ],
+    [
+     "p",
+     "Domestically, the confirmation of the technical recession, the pick-up in inflation and, above all, doubts about how the 2027 debt payments will be made weighed heavily—in a year that will also bring elections. While Argentina's country risk jumped, that of the rest of Latin America barely moved: the deterioration was, to a large extent, Argentine."
+    ],
+    [
+     "h",
+     "The 2027 wall"
+    ],
+    [
+     "p",
+     "2027 concentrates the largest volume of foreign-currency payments of the coming years. Private estimates put dollar debt service—to private bondholders, the IMF and other creditors—at between **US$22 billion and US$25 billion**. The first test comes in January, with payments of about US$4.4 billion."
+    ],
+    [
+     "p",
+     "On the resources side there has been progress. According to the IMF, the Central Bank bought about US$16 billion in the market in 2026 through October, and the Fund's board will consider the third review of the program in mid-December, which would unlock a disbursement of between US$800 million and US$900 million. But without access to international markets, most payments will have to be covered by reserve purchases, the fiscal surplus and loans from banks or multilateral lenders."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicator",
+       "Value",
+       "Reading"
+      ],
+      "rows": [
+       [
+        "Country risk (December 9)",
+        "911 points",
+        "More than double July's floor"
+       ],
+       [
+        "November high",
+        "1,094 points (Nov 24 close)",
+        "Highest level in thirteen months"
+       ],
+       [
+        "Dollar debt payments 2027",
+        "US$22–25 billion",
+        "Peak of the 2026–2029 schedule"
+       ],
+       [
+        "January 2027 payment",
+        "≈ US$4.4 billion",
+        "First test of the schedule"
+       ],
+       [
+        "BCRA purchases in 2026",
+        "≈ US$16 billion (through October)",
+        "The base for meeting payments"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "Country risk around 900 points does not signal a default, but it makes financing more expensive for everyone: the national government, the provinces and companies that issue dollar-denominated corporate bonds. The rates the private sector pays tend to move with sovereign risk."
+    ],
+    [
+     "p",
+     "In the coming months, the key signals will be approval of the IMF review, the January payment, the pace of Central Bank reserve purchases and the evolution of the political landscape ahead of 2027. A sustained decline toward the 500-point area—the level the government itself considered necessary to return to the markets—would reopen the possibility of refinancing debt; a new rise above 1,000 would force even greater reliance on reserves."
+    ],
+    [
+     "p",
+     "Companies with dollar debt maturing in 2027 should plan their refinancing strategy early rather than wait for the months leading up to the elections, when volatility tends to rise."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "arg2612c",
+  "section": "ar",
+  "date": "2026-12-10",
+  "min": 4,
+  "es": {
+   "cat": "Comercio exterior",
+   "title": "Brasil tras la reelección de Lula: real débil y alerta para los exportadores argentinos",
+   "summary": "La caída del real y el menor crecimiento brasileño ya se sienten en las exportaciones de autos. Qué sectores están más expuestos y cómo prepararse.",
+   "blocks": [
+    [
+     "p",
+     "Brasil sigue siendo el principal socio comercial de la Argentina, y lo que pasa en su economía se siente rápido de este lado de la frontera. La reelección de Luiz Inácio Lula da Silva el 25 de octubre, con el 51,8% de los votos frente al 48,2% de Flávio Bolsonaro, sorprendió a los mercados y abrió un período de incertidumbre sobre la política fiscal brasileña."
+    ],
+    [
+     "p",
+     "La reacción fue inmediata: el real se depreció con fuerza, la bolsa de San Pablo cayó y los activos argentinos se movieron en la misma dirección. En la segunda quincena de noviembre el dólar llegó a cotizar cerca de 5,95 reales; hoy ronda los 5,72, todavía alrededor de 4% por encima del nivel de comienzos de noviembre. El Banco Central de Brasil frenó los recortes de tasas y mantiene la Selic en 13,75%."
+    ],
+    [
+     "h",
+     "Por qué importa para la Argentina"
+    ],
+    [
+     "p",
+     "Un real más débil abarata los productos brasileños y encarece los argentinos en Brasil. A eso se suma un crecimiento moderado: la consultora Invecq estima que la economía brasileña se expandirá apenas entre 1,3% y 1,8% por año en 2026 y 2027. Menos crecimiento y una moneda más barata son una mala combinación para quienes venden allí."
+    ],
+    [
+     "p",
+     "El peso de Brasil en las exportaciones argentinas ya venía bajando: entre enero y agosto de 2026 representó el 12,8% del total, frente al 14,9% del mismo período de 2025, porque las ventas a otros destinos crecieron mucho más. En octubre, según el INDEC, las exportaciones a Brasil sumaron US$ 1.269 millones, 2,7% menos que un año atrás, mientras las exportaciones totales crecieron 26,4%."
+    ],
+    [
+     "h",
+     "El sector más expuesto: el automotriz"
+    ],
+    [
+     "p",
+     "La industria automotriz es la más dependiente del mercado brasileño. Entre enero y noviembre, Brasil recibió 157.082 vehículos argentinos, el 62,2% de las exportaciones del sector, pero 10,4% menos que un año antes. En noviembre el golpe se aceleró: las exportaciones totales de vehículos cayeron 31,2% interanual y la producción, 17,8%."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicador",
+       "Dato",
+       "Fuente"
+      ],
+      "rows": [
+       [
+        "Exportaciones a Brasil (octubre)",
+        "US$ 1.269 millones (−2,7% interanual)",
+        "INDEC"
+       ],
+       [
+        "Peso de Brasil en las exportaciones (enero–agosto)",
+        "12,8% (14,9% en 2025)",
+        "Universidad Austral"
+       ],
+       [
+        "Vehículos exportados a Brasil (enero–noviembre)",
+        "157.082 unidades (−10,4%)",
+        "ADEFA"
+       ],
+       [
+        "Exportaciones de vehículos (noviembre)",
+        "−31,2% interanual",
+        "ADEFA"
+       ],
+       [
+        "Reales por dólar",
+        "5,72 (≈ +4% en un mes)",
+        "Mercado"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "Otros sectores también están expuestos, aunque en menor medida. Brasil absorbió más de la mitad de las exportaciones lácteas argentinas en los primeros siete meses del año, y es el destino natural de buena parte de las manufacturas industriales. El turismo es otro canal: un real débil hace más barato viajar a Brasil para los argentinos y encarece la Argentina para los brasileños."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "La relación con Brasil atraviesa un momento delicado por partida doble: una moneda brasileña más débil y un vínculo político distante entre ambos gobiernos. El comercio bilateral ya demostró que puede resistir diferencias políticas, pero no es inmune a los movimientos del tipo de cambio y del crecimiento."
+    ],
+    [
+     "p",
+     "Las empresas que exportan a Brasil deberían revisar precios y márgenes con un real de entre 5,70 y 6,00 por dólar, explorar mercados alternativos —América Central y otros destinos de la región ganaron peso este año en las exportaciones automotrices— y seguir de cerca las señales fiscales del nuevo mandato de Lula, que serán decisivas para el real en 2027."
+    ],
+    [
+     "p",
+     "Para las que compiten con productos brasileños en el mercado interno, el riesgo es el inverso: más importaciones a precios más bajos. En ambos casos, el tipo de cambio real con Brasil pasa a ser una variable de planificación tan importante como el dólar oficial."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Foreign trade",
+   "title": "Brazil after Lula's re-election: a weak real and a warning for Argentine exporters",
+   "summary": "The fall of the real and slower Brazilian growth are already hitting car exports. Which sectors are most exposed and how to prepare.",
+   "blocks": [
+    [
+     "p",
+     "Brazil remains Argentina's main trading partner, and what happens in its economy is quickly felt on this side of the border. The re-election of Luiz Inácio Lula da Silva on October 25, with 51.8% of the vote against Flávio Bolsonaro's 48.2%, took markets by surprise and opened a period of uncertainty over Brazilian fiscal policy."
+    ],
+    [
+     "p",
+     "The reaction was immediate: the real depreciated sharply, the São Paulo stock exchange fell and Argentine assets moved in the same direction. In the second half of November the dollar reached about 5.95 reais; today it hovers around 5.72, still about 4% above its early-November level. Brazil's central bank halted its rate cuts and is holding the Selic at 13.75%."
+    ],
+    [
+     "h",
+     "Why it matters for Argentina"
+    ],
+    [
+     "p",
+     "A weaker real makes Brazilian products cheaper and Argentine products more expensive in Brazil. On top of that, growth is modest: the consultancy Invecq estimates that Brazil's economy will expand only 1.3% to 1.8% a year in 2026 and 2027. Slower growth and a cheaper currency are a bad combination for those who sell there."
+    ],
+    [
+     "p",
+     "Brazil's weight in Argentine exports was already falling: between January and August 2026 it accounted for 12.8% of the total, down from 14.9% in the same period of 2025, as sales to other destinations grew much faster. In October, according to INDEC, exports to Brazil totaled US$1.269 billion, 2.7% less than a year earlier, while total exports grew 26.4%."
+    ],
+    [
+     "h",
+     "The most exposed sector: autos"
+    ],
+    [
+     "p",
+     "The auto industry is the most dependent on the Brazilian market. Between January and November, Brazil received 157,082 Argentine vehicles, 62.2% of the sector's exports, but 10.4% fewer than a year earlier. In November the blow intensified: total vehicle exports fell 31.2% year on year and production 17.8%."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicator",
+       "Figure",
+       "Source"
+      ],
+      "rows": [
+       [
+        "Exports to Brazil (October)",
+        "US$1.269 billion (−2.7% y/y)",
+        "INDEC"
+       ],
+       [
+        "Brazil's share of exports (January–August)",
+        "12.8% (14.9% in 2025)",
+        "Universidad Austral"
+       ],
+       [
+        "Vehicles exported to Brazil (January–November)",
+        "157,082 units (−10.4%)",
+        "ADEFA"
+       ],
+       [
+        "Vehicle exports (November)",
+        "−31.2% y/y",
+        "ADEFA"
+       ],
+       [
+        "Reais per dollar",
+        "5.72 (≈ +4% in a month)",
+        "Market"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "Other sectors are also exposed, though to a lesser degree. Brazil took more than half of Argentina's dairy exports in the first seven months of the year and is the natural destination for a large share of manufactured goods. Tourism is another channel: a weak real makes travel to Brazil cheaper for Argentines and Argentina more expensive for Brazilians."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "The relationship with Brazil is going through a doubly delicate moment: a weaker Brazilian currency and a distant political relationship between the two governments. Bilateral trade has shown that it can withstand political differences, but it is not immune to movements in the exchange rate and growth."
+    ],
+    [
+     "p",
+     "Companies that export to Brazil should review prices and margins assuming a real of between 5.70 and 6.00 per dollar, explore alternative markets—Central America and other regional destinations gained weight in auto exports this year—and closely follow the fiscal signals of Lula's new term, which will be decisive for the real in 2027."
+    ],
+    [
+     "p",
+     "For those competing with Brazilian products in the domestic market, the risk is the reverse: more imports at lower prices. In both cases, the real exchange rate with Brazil becomes a planning variable as important as the official dollar."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "a1",
+  "section": "intl",
+  "date": "2026-11-10",
+  "min": 4,
+  "es": {
+   "cat": "Economía global",
+   "title": "Tasas, dólar y crecimiento mundial: un escenario externo más desafiante",
+   "blocks": [
+    [
+     "p",
+     "La economía internacional ingresa en el último trimestre de 2026 con una combinación particularmente exigente: tasas de interés elevadas, fortalecimiento del dólar, mayores costos energéticos y un crecimiento mundial más moderado. Para las economías emergentes, este escenario implica condiciones financieras menos favorables y obliga a revisar supuestos de inversión, financiamiento y comercio exterior."
+    ],
+    [
+     "p",
+     "El 16 de septiembre, la Reserva Federal elevó su tasa de referencia al rango de 3,75%–4,00%, en lo que constituyó el primer incremento en más de tres años. La decisión refleja una preocupación renovada por la persistencia de las presiones inflacionarias: las proyecciones de la Fed ubican la inflación PCE de 2026 en 3,7% y la inflación subyacente en 3,4%, mientras que el crecimiento esperado para Estados Unidos se mantiene en 2,3%."
+    ],
+    [
+     "p",
+     "El mercado, además, descuenta la posibilidad de un nuevo aumento de 25 puntos básicos antes de fin de año. Esto sugiere que el ciclo de flexibilización monetaria podría demorarse más de lo previsto y que el costo global del dinero permanecería elevado durante los próximos meses."
+    ],
+    [
+     "h",
+     "La energía vuelve al centro del escenario"
+    ],
+    [
+     "p",
+     "Buena parte de este cambio de expectativas se explica por el comportamiento de los precios energéticos. Las interrupciones vinculadas al conflicto en Medio Oriente y las restricciones en el tránsito por el estrecho de Ormuz mantienen al Brent en torno a US$ 101 por barril, aproximadamente 55% por encima del nivel registrado un año atrás."
+    ],
+    [
+     "p",
+     "El encarecimiento de la energía tiene un efecto transversal: incrementa costos productivos y logísticos, introduce nuevas presiones inflacionarias y reduce el margen de los bancos centrales para avanzar rápidamente hacia tasas más bajas."
+    ],
+    [
+     "p",
+     "En este contexto, el FMI redujo su proyección de crecimiento mundial para 2026 a 3,0%, mientras elevó la inflación global esperada a 4,7%. El diagnóstico refleja un escenario en el cual la desinflación pierde velocidad al mismo tiempo que aumentan los riesgos geopolíticos y comerciales."
+    ],
+    [
+     "h",
+     "Los mercados ya incorporan el nuevo escenario"
+    ],
+    [
+     "p",
+     "La principal señal proviene de la renta fija. El rendimiento del bono del Tesoro estadounidense a diez años se ubicó en torno a 5,28%, uno de sus niveles más elevados de las últimas décadas. Paralelamente, el índice DXY avanzó 2,4% durante el último mes, hasta 101,9 puntos, mientras el euro retrocedió alrededor de 3%."
+    ],
+    [
+     "p",
+     "El comportamiento de las acciones presenta, sin embargo, una dinámica diferente. El S&P 500 continúa cerca de máximos y el índice VIX permanece en niveles relativamente bajos. Esta divergencia entre un mercado de renta variable todavía optimista y un mercado de bonos que refleja mayores riesgos constituye una señal a seguir."
+    ],
+    [
+     "p",
+     "La combinación de tasas largas elevadas, tensiones geopolíticas y fragmentación comercial configura un entorno internacional en el que la volatilidad puede reaparecer rápidamente."
+    ],
+    [
+     "h",
+     "¿Qué implica para las economías emergentes?"
+    ],
+    [
+     "p",
+     "El impacto se transmite principalmente a través de dos canales."
+    ],
+    [
+     "p",
+     "Por un lado, una tasa libre de riesgo más elevada aumenta el costo del financiamiento internacional. Empresas y gobiernos deben competir con activos estadounidenses que ofrecen mayores rendimientos, lo que eleva las tasas exigidas a los instrumentos emitidos por economías emergentes."
+    ],
+    [
+     "p",
+     "Por otro, un dólar más fuerte modifica las condiciones financieras y comerciales globales. Puede ejercer presión sobre las monedas locales, encarecer obligaciones denominadas en dólares y afectar el precio relativo de determinadas materias primas."
+    ],
+    [
+     "p",
+     "El impacto, sin embargo, no será homogéneo. Los exportadores de energía y las economías integradas a cadenas vinculadas con tecnología, minerales críticos o sectores estratégicos cuentan con mejores condiciones para absorber el shock que aquellos países altamente dependientes de importaciones energéticas."
+    ],
+    [
+     "p",
+     "Argentina también comenzó a reflejar este entorno. El riesgo país aumentó hasta 646 puntos básicos y el mercado accionario registró una mayor volatilidad, en un contexto donde las condiciones financieras internacionales se combinan con factores políticos locales."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "El escenario internacional dejó de ofrecer el viento de cola financiero que predominó durante parte de los últimos años. El costo del capital vuelve a ocupar un lugar central en las decisiones de inversión y obliga a incorporar un mayor rango de escenarios posibles."
+    ],
+    [
+     "p",
+     "Para las empresas, tres variables merecen especial atención durante los próximos meses: el rendimiento del bono estadounidense a diez años, la evolución del precio de la energía y la trayectoria del dólar global."
+    ],
+    [
+     "p",
+     "En este contexto, presupuestar utilizando un único supuesto de tasas, tipo de cambio o energía puede resultar insuficiente. Evaluar inversiones mediante escenarios alternativos, revisar estructuras de deuda y analizar mecanismos de cobertura financiera adquiere una relevancia creciente."
+    ],
+    [
+     "p",
+     "El entorno global se volvió más exigente. La diferencia estará en qué tan rápido las empresas incorporen ese cambio a sus decisiones."
+    ]
+   ],
+   "summary": "La Fed volvió a subir tasas, la energía presiona y el costo del capital vuelve al centro de las decisiones de inversión."
+  },
+  "en": {
+   "cat": "Global economy",
+   "title": "Interest rates, the dollar and global growth: a more challenging external scenario",
+   "blocks": [
+    [
+     "p",
+     "The international economy enters the final quarter of 2026 with a particularly demanding combination: high interest rates, a stronger dollar, higher energy costs and more moderate global growth. For emerging economies, this scenario means less favorable financial conditions and calls for a review of the assumptions behind investment, financing and foreign trade."
+    ],
+    [
+     "p",
+     "On September 16, the Federal Reserve raised its benchmark rate to a range of 3.75%–4.00%, the first increase in more than three years. The decision reflects renewed concern about persistent inflationary pressure: the Fed's projections put 2026 PCE inflation at 3.7% and core inflation at 3.4%, while expected US growth stays at 2.3%."
+    ],
+    [
+     "p",
+     "The market also prices in the possibility of another 25-basis-point hike before year-end. This suggests that the monetary easing cycle could be delayed longer than expected and that the global cost of money would remain high over the coming months."
+    ],
+    [
+     "h",
+     "Energy returns to the center of the picture"
+    ],
+    [
+     "p",
+     "Much of this shift in expectations is explained by the behavior of energy prices. Disruptions linked to the conflict in the Middle East and restrictions on transit through the Strait of Hormuz keep Brent at around US$101 a barrel, roughly 55% above the level of a year ago."
+    ],
+    [
+     "p",
+     "Costlier energy has a cross-cutting effect: it raises production and logistics costs, adds new inflationary pressure and reduces the room central banks have to move quickly toward lower rates."
+    ],
+    [
+     "p",
+     "In this context, the IMF cut its 2026 global growth projection to 3.0% and raised expected global inflation to 4.7%. The assessment reflects a scenario in which disinflation is losing speed just as geopolitical and trade risks are rising."
+    ],
+    [
+     "h",
+     "Markets are already pricing in the new scenario"
+    ],
+    [
+     "p",
+     "The main signal comes from fixed income. The yield on the 10-year US Treasury note stood at around 5.28%, one of its highest levels in decades. At the same time, the DXY index gained 2.4% over the past month, to 101.9 points, while the euro fell by about 3%."
+    ],
+    [
+     "p",
+     "Equities, however, show a different dynamic. The S&P 500 remains near its highs and the VIX stays at relatively low levels. This divergence between a still-optimistic equity market and a bond market that reflects higher risks is a signal to watch."
+    ],
+    [
+     "p",
+     "The combination of high long-term rates, geopolitical tensions and trade fragmentation creates an international environment in which volatility can quickly return."
+    ],
+    [
+     "h",
+     "What does it mean for emerging economies?"
+    ],
+    [
+     "p",
+     "The impact is transmitted mainly through two channels."
+    ],
+    [
+     "p",
+     "First, a higher risk-free rate raises the cost of international financing. Companies and governments must compete with US assets that offer higher yields, which pushes up the rates demanded on instruments issued by emerging economies."
+    ],
+    [
+     "p",
+     "Second, a stronger dollar changes global financial and trade conditions. It can put pressure on local currencies, make dollar-denominated obligations more expensive and affect the relative price of certain commodities."
+    ],
+    [
+     "p",
+     "The impact, however, will not be uniform. Energy exporters and economies integrated into chains linked to technology, critical minerals or strategic sectors are better placed to absorb the shock than countries that depend heavily on energy imports."
+    ],
+    [
+     "p",
+     "Argentina has also begun to reflect this environment. Country risk rose to 646 basis points and the stock market showed greater volatility, in a context where international financial conditions combine with local political factors."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "The international scenario has stopped offering the financial tailwind that prevailed during part of recent years. The cost of capital is back at the center of investment decisions and calls for a wider range of possible scenarios."
+    ],
+    [
+     "p",
+     "For companies, three variables deserve special attention over the coming months: the 10-year US Treasury yield, the evolution of energy prices and the path of the global dollar."
+    ],
+    [
+     "p",
+     "In this context, budgeting on a single assumption for rates, exchange rate or energy may prove insufficient. Evaluating investments through alternative scenarios, reviewing debt structures and analyzing financial hedging mechanisms is becoming increasingly relevant."
+    ],
+    [
+     "p",
+     "The global environment has become more demanding. The difference will lie in how quickly companies build that change into their decisions."
+    ]
+   ],
+   "summary": "The Fed raised rates again, energy is adding pressure and the cost of capital is back at the center of investment decisions."
+  }
+ },
+ {
+  "id": "a2",
+  "section": "intl",
+  "date": "2026-11-10",
+  "min": 5,
+  "es": {
+   "cat": "Commodities",
+   "title": "Commodities y exportaciones: dónde aparecen las nuevas oportunidades",
+   "blocks": [
+    [
+     "p",
+     "El mercado internacional de commodities atraviesa una etapa de fuerte recomposición. Energía, minería y metales preciosos ganan protagonismo, mientras algunos productos agrícolas enfrentan una dinámica más moderada. Para Argentina, esta transformación comienza a modificar tanto la composición de las exportaciones como las fuentes de generación de divisas."
+    ],
+    [
+     "p",
+     "El petróleo se encuentra en el centro de este proceso. El Brent cerró el 2 de octubre en US$ 102,25 por barril, 6,9% por encima del nivel de un mes atrás, luego de alcanzar máximos recientes cercanos a US$ 109. Las restricciones de oferta provenientes de Medio Oriente mantienen elevada la cotización y consolidan a la energía como una de las principales variables del escenario económico internacional."
+    ],
+    [
+     "p",
+     "Para Argentina, el impacto es particularmente relevante porque el país se encuentra en una etapa de expansión de su capacidad exportadora energética."
+    ],
+    [
+     "p",
+     "Entre enero y agosto, las exportaciones argentinas alcanzaron US$ 67.248 millones, un incremento interanual de 21,4%. El crecimiento respondió tanto a mayores cantidades exportadas como a mejores precios: los volúmenes aumentaron 10,0% y los valores unitarios, 10,4%."
+    ],
+    [
+     "p",
+     "Dentro de esta dinámica, combustibles y energía registraron uno de los desempeños más destacados, con un crecimiento de 27,8% en las cantidades exportadas."
+    ],
+    [
+     "h",
+     "La composición del crecimiento está cambiando"
+    ],
+    [
+     "p",
+     "Más importante que el incremento agregado de las exportaciones es comprender qué sectores lo explican."
+    ],
+    [
+     "p",
+     "En comparación con el año anterior, el petróleo crudo aportó US$ 2.341 millones adicionales a las ventas externas. El oro sumó otros US$ 1.100 millones, el maíz US$ 874 millones y los carbonatos de litio US$ 846 millones."
+    ],
+    [
+     "p",
+     "La soja mostró la dinámica opuesta y redujo su aporte en US$ 931 millones."
+    ],
+    [
+     "p",
+     "El resultado es una estructura exportadora que comienza a mostrar una mayor participación relativa de energía y minería. Esta modificación todavía es incipiente, pero podría profundizarse durante los próximos años a medida que entren en producción nuevos proyectos."
+    ],
+    [
+     "p",
+     "El efecto ya resulta visible en las cuentas externas. El superávit comercial acumulado entre enero y agosto alcanzó US$ 18.249 millones, más de tres veces el registrado durante el mismo período de 2025."
+    ],
+    [
+     "h",
+     "Soja: dos mercados, dos señales"
+    ],
+    [
+     "p",
+     "La soja presenta una dinámica particularmente interesante."
+    ],
+    [
+     "p",
+     "En Chicago, la cotización cerró el 2 de octubre en 1.278 centavos de dólar por bushel, 1,8% por debajo del nivel de un mes atrás. Sin embargo, el mercado argentino siguió un recorrido diferente: la tonelada alcanzó aproximadamente $560.000, cerca de US$ 370, un aumento de 12% respecto de agosto y el mayor valor observado desde 2023."
+    ],
+    [
+     "p",
+     "La diferencia responde, entre otros factores, a la demanda de la industria exportadora. El aceite de soja alcanzó valores récord cercanos a US$ 1.200 por tonelada y las exportaciones de harina registraron su mayor volumen desde la campaña 2018/19."
+    ],
+    [
+     "p",
+     "A pesar de esta mejora, los productores comercializaron hasta el momento alrededor del 57% de la cosecha 2025/26. Permanecen sin vender aproximadamente 21,4 millones de toneladas, por un valor estimado de US$ 10.900 millones."
+    ],
+    [
+     "p",
+     "La decisión de comercialización incorpora además una variable adicional: la reducción prevista de los derechos de exportación, que establece una disminución progresiva de la alícuota de la soja durante los próximos años."
+    ],
+    [
+     "p",
+     "En consecuencia, precio internacional, cotización local, tipo de cambio y política tributaria conforman un conjunto de incentivos que pueden modificar el ritmo de liquidación del sector."
+    ],
+    [
+     "h",
+     "El litio vuelve a ganar protagonismo"
+    ],
+    [
+     "p",
+     "La minería constituye el otro componente relevante del nuevo mapa exportador."
+    ],
+    [
+     "p",
+     "El carbonato de litio grado batería alcanzó US$ 24.000 por tonelada a mediados de mayo, su mayor nivel desde diciembre de 2023, impulsado por restricciones de oferta en algunos de los principales países productores."
+    ],
+    [
+     "p",
+     "El promedio observado entre enero y mayo fue de US$ 19.358 por tonelada, casi el doble del promedio de 2025. Las proyecciones, sin embargo, muestran un mercado todavía volátil: mientras algunas estimaciones ubican el precio medio de 2026 en torno a US$ 20.100, también existe la expectativa de una recuperación de la oferta durante 2027."
+    ],
+    [
+     "p",
+     "El oro presenta un comportamiento diferente. Luego de fuertes incrementos durante los últimos años, retrocedió 5,7% durante el último mes, hasta aproximadamente US$ 4.162 por onza, afectado por el fortalecimiento del dólar y la suba de tasas estadounidenses."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "Argentina está atravesando una transformación silenciosa de su estructura exportadora. El agro continúa siendo determinante, pero energía y minería aumentan progresivamente su contribución a la generación de divisas."
+    ],
+    [
+     "p",
+     "Este cambio amplía oportunidades, pero también introduce nuevos riesgos. Petróleo, litio, oro y productos agrícolas responden a ciclos diferentes y presentan niveles de volatilidad elevados."
+    ],
+    [
+     "p",
+     "Por eso, para una empresa exportadora o para quien evalúa nuevas inversiones, la pregunta relevante ya no es simplemente cuánto vale hoy un commodity, sino qué ocurre con la rentabilidad del proyecto bajo distintos escenarios de precios."
+    ],
+    [
+     "p",
+     "Modelar escenarios, identificar precios de equilibrio y realizar análisis de sensibilidad será cada vez más importante en una economía argentina cuya inserción externa empieza a apoyarse sobre una canasta más diversificada de recursos."
+    ]
+   ],
+   "summary": "Energía y minería ganan peso en la canasta exportadora, mientras la soja muestra dos mercados con señales distintas."
+  },
+  "en": {
+   "cat": "Commodities",
+   "title": "Commodities and exports: where the new opportunities are emerging",
+   "blocks": [
+    [
+     "p",
+     "The international commodities market is going through a period of sharp rebalancing. Energy, mining and precious metals are gaining prominence, while some agricultural products face more moderate dynamics. For Argentina, this transformation is starting to change both the composition of exports and the sources of foreign-currency generation."
+    ],
+    [
+     "p",
+     "Oil is at the center of this process. Brent closed on October 2 at US$102.25 a barrel, 6.9% above its level a month earlier, after reaching recent highs close to US$109. Supply restrictions coming from the Middle East keep the price high and consolidate energy as one of the main variables of the international economic scenario."
+    ],
+    [
+     "p",
+     "For Argentina, the impact is particularly relevant because the country is in a phase of expanding its energy export capacity."
+    ],
+    [
+     "p",
+     "Between January and August, Argentine exports reached US$67.248 billion, a year-on-year increase of 21.4%. The growth reflected both higher quantities exported and better prices: volumes rose 10.0% and unit values 10.4%."
+    ],
+    [
+     "p",
+     "Within this dynamic, fuels and energy posted one of the strongest performances, with a 27.8% increase in quantities exported."
+    ],
+    [
+     "h",
+     "The composition of growth is changing"
+    ],
+    [
+     "p",
+     "More important than the aggregate increase in exports is understanding which sectors explain it."
+    ],
+    [
+     "p",
+     "Compared with the previous year, crude oil contributed an additional US$2.341 billion to external sales. Gold added another US$1.100 billion, corn US$874 million and lithium carbonates US$846 million."
+    ],
+    [
+     "p",
+     "Soybeans showed the opposite dynamic, reducing their contribution by US$931 million."
+    ],
+    [
+     "p",
+     "The result is an export structure that is beginning to show a larger relative share of energy and mining. This shift is still incipient, but it could deepen over the coming years as new projects come into production."
+    ],
+    [
+     "p",
+     "The effect is already visible in the external accounts. The cumulative trade surplus between January and August reached US$18.249 billion, more than three times the figure for the same period of 2025."
+    ],
+    [
+     "h",
+     "Soybeans: two markets, two signals"
+    ],
+    [
+     "p",
+     "Soybeans show a particularly interesting dynamic."
+    ],
+    [
+     "p",
+     "In Chicago, the price closed on October 2 at 1,278 cents per bushel, 1.8% below its level a month earlier. The Argentine market, however, followed a different path: a ton reached approximately $560,000 pesos, close to US$370, a 12% increase from August and the highest value seen since 2023."
+    ],
+    [
+     "p",
+     "The difference is explained, among other factors, by demand from the export industry. Soybean oil reached record values of around US$1,200 per ton and meal exports posted their highest volume since the 2018/19 season."
+    ],
+    [
+     "p",
+     "Despite this improvement, producers have so far sold around 57% of the 2025/26 harvest. Approximately 21.4 million tons remain unsold, with an estimated value of US$10.9 billion."
+    ],
+    [
+     "p",
+     "The marketing decision also involves an additional variable: the planned reduction of export duties, which sets out a gradual cut in the soybean rate over the coming years."
+    ],
+    [
+     "p",
+     "As a result, the international price, the local price, the exchange rate and tax policy form a set of incentives that can change the pace at which the sector sells."
+    ],
+    [
+     "h",
+     "Lithium regains prominence"
+    ],
+    [
+     "p",
+     "Mining is the other relevant component of the new export map."
+    ],
+    [
+     "p",
+     "Battery-grade lithium carbonate reached US$24,000 per ton in mid-May, its highest level since December 2023, driven by supply restrictions in some of the main producing countries."
+    ],
+    [
+     "p",
+     "The average between January and May was US$19,358 per ton, almost double the 2025 average. Projections, however, show a market that is still volatile: while some estimates put the 2026 average price at around US$20,100, there is also an expectation that supply will recover during 2027."
+    ],
+    [
+     "p",
+     "Gold behaves differently. After strong gains in recent years, it fell 5.7% over the past month, to approximately US$4,162 an ounce, hit by the stronger dollar and rising US interest rates."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "Argentina is going through a quiet transformation of its export structure. Agriculture remains decisive, but energy and mining are progressively increasing their contribution to foreign-currency generation."
+    ],
+    [
+     "p",
+     "This change widens opportunities, but it also introduces new risks. Oil, lithium, gold and agricultural products respond to different cycles and show high levels of volatility."
+    ],
+    [
+     "p",
+     "That is why, for an exporting company or for anyone evaluating new investments, the relevant question is no longer simply what a commodity is worth today, but what happens to the project's profitability under different price scenarios."
+    ],
+    [
+     "p",
+     "Modeling scenarios, identifying break-even prices and running sensitivity analysis will become increasingly important in an Argentine economy whose external integration is starting to rest on a more diversified basket of resources."
+    ]
+   ],
+   "summary": "Energy and mining are gaining weight in the export basket, while soybeans show two markets sending different signals."
+  }
+ },
+ {
+  "id": "a3",
+  "section": "intl",
+  "date": "2026-11-10",
+  "min": 5,
+  "es": {
+   "cat": "Comercio y región",
+   "title": "Brasil, China, Estados Unidos y Europa: el nuevo mapa de oportunidades para Argentina",
+   "blocks": [
+    [
+     "p",
+     "Argentina comienza a desenvolverse en un mapa comercial más diversificado. Brasil y China continúan ocupando una posición central, pero Europa y Estados Unidos ganan relevancia a partir de nuevos acuerdos y oportunidades de acceso a mercados."
+    ],
+    [
+     "p",
+     "El desafío ya no consiste únicamente en exportar más. La cuestión estratégica es cómo insertarse en cadenas de valor diferentes, reducir vulnerabilidades comerciales y aprovechar las nuevas condiciones de acceso antes que los competidores."
+    ],
+    [
+     "h",
+     "Brasil: el socio que sigue marcando el pulso regional"
+    ],
+    [
+     "p",
+     "Brasil continúa siendo el principal socio comercial de Argentina y, por esa razón, su evolución económica y política tiene consecuencias directas sobre la actividad local."
+    ],
+    [
+     "p",
+     "En las elecciones presidenciales del 4 de octubre, Flávio Bolsonaro obtuvo 47,03% de los votos válidos frente al 45,16% de Lula da Silva. El resultado deberá definirse en el balotaje previsto para el 25 de octubre."
+    ],
+    [
+     "p",
+     "Más allá de la dimensión política, Brasil representa una variable económica central para Argentina. Entre enero y agosto fue el primer destino de las exportaciones nacionales, con 12,8% del total, y el segundo origen de las importaciones, con una participación de 21,7%."
+    ],
+    [
+     "p",
+     "Las exportaciones argentinas hacia ese mercado crecieron 6,9% interanual en agosto y alcanzaron US$ 1.099 millones, completando seis meses consecutivos de crecimiento."
+    ],
+    [
+     "p",
+     "El comportamiento del real constituye otra variable relevante. Una depreciación sostenida de la moneda brasileña puede reducir la competitividad relativa de la producción argentina, particularmente en sectores industriales donde ambos países compiten."
+    ],
+    [
+     "p",
+     "Por esa razón, nivel de actividad, tipo de cambio y orientación económica del próximo gobierno brasileño serán tres indicadores clave durante 2027."
+    ],
+    [
+     "h",
+     "China: mucho más que un mercado de exportación"
+    ],
+    [
+     "p",
+     "China ya explica 22,9% de las importaciones argentinas y se consolidó como el principal proveedor del país."
+    ],
+    [
+     "p",
+     "La relación con China y Brasil presenta, sin embargo, estructuras muy diferentes."
+    ],
+    [
+     "p",
+     "Mientras el comercio con Brasil tiene un fuerte componente manufacturero e industrial, el intercambio con China conserva un perfil más asimétrico: Argentina exporta principalmente productos primarios y recursos naturales, entre ellos soja, carne y litio, e importa bienes de capital, componentes industriales y autopartes."
+    ],
+    [
+     "p",
+     "La buena noticia es que los desequilibrios comerciales con ambos países comenzaron a moderarse. El déficit con China disminuyó de US$ 5.714 millones a US$ 3.906 millones, mientras que el déficit con Brasil se redujo de US$ 3.943 millones a US$ 1.749 millones."
+    ],
+    [
+     "p",
+     "Sin embargo, el desafío estructural permanece: incrementar el valor agregado de las exportaciones argentinas y utilizar la relación con China no solamente como destino de materias primas, sino también como fuente de inversión, tecnología y desarrollo de nuevas cadenas productivas."
+    ],
+    [
+     "h",
+     "Europa: un acuerdo que empieza a modificar oportunidades"
+    ],
+    [
+     "p",
+     "El acuerdo entre Mercosur y la Unión Europea comenzó a aplicarse provisionalmente el 1° de mayo y constituye uno de los principales cambios del escenario comercial argentino."
+    ],
+    [
+     "p",
+     "El esquema contempla la liberalización de la totalidad de los bienes industriales y de una parte significativa del comercio agrícola. Los primeros datos muestran una respuesta positiva: las exportaciones argentinas hacia la Unión Europea crecieron 19% hasta julio y alcanzaron US$ 5.191 millones."
+    ],
+    [
+     "p",
+     "Entre mayo y julio se exportaron US$ 2.476 millones, el mejor registro trimestral desde 2022."
+    ],
+    [
+     "p",
+     "Algunos sectores muestran oportunidades particularmente claras. Las exportaciones de miel se ubicaron 88% por encima de su promedio de los últimos cinco años, mientras que la carne vacuna comenzó a utilizar de manera significativa los cupos disponibles."
+    ],
+    [
+     "p",
+     "Para las empresas argentinas, sin embargo, la eliminación de aranceles representa solamente una parte de la oportunidad. Certificaciones, trazabilidad, requisitos ambientales, logística y capacidad de adaptación a estándares europeos serán igualmente determinantes para transformar la apertura comercial en negocios concretos."
+    ],
+    [
+     "h",
+     "Estados Unidos y una agenda comercial más amplia"
+    ],
+    [
+     "p",
+     "La diversificación no termina en Europa."
+    ],
+    [
+     "p",
+     "El acuerdo firmado con Estados Unidos el 5 de febrero comprende 1.675 productos y podría ampliar las oportunidades de acceso a uno de los mercados de mayor poder adquisitivo del mundo."
+    ],
+    [
+     "p",
+     "Paralelamente, Mercosur avanza en negociaciones y acuerdos con Canadá, Singapur y los países de la Asociación Europea de Libre Comercio (EFTA)."
+    ],
+    [
+     "p",
+     "El resultado es una arquitectura comercial potencialmente mucho más amplia que la existente algunos años atrás."
+    ],
+    [
+     "p",
+     "Esta transformación genera oportunidades especialmente relevantes para sectores agroindustriales, minería, energía, economía del conocimiento y manufacturas capaces de cumplir requisitos técnicos internacionales."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "La inserción comercial argentina está entrando en una etapa diferente."
+    ],
+    [
+     "p",
+     "Brasil continuará siendo indispensable por su escala, cercanía y nivel de integración productiva. China seguirá desempeñando un papel central como proveedor, destino de recursos naturales e inversor potencial. Pero Europa, Estados Unidos y otros mercados comienzan a abrir espacios adicionales que pueden reducir la dependencia respecto de pocos socios."
+    ],
+    [
+     "p",
+     "Para las empresas, la oportunidad no consiste solamente en esperar que aumenten las exportaciones nacionales. Consiste en identificar qué mercados están abriendo nuevas ventanas de acceso, qué productos cuentan con ventajas competitivas y qué requisitos deben cumplirse para ingresar a ellos."
+    ],
+    [
+     "p",
+     "En los próximos años, información comercial, inteligencia de mercados y capacidad para anticipar cambios regulatorios tendrán un valor creciente."
+    ],
+    [
+     "p",
+     "Porque cuando el mapa del comercio cambia, las empresas que identifican primero las nuevas rutas suelen capturar las mejores oportunidades."
+    ]
+   ],
+   "summary": "Brasil y China siguen siendo centrales, pero los acuerdos con Europa y Estados Unidos abren nuevas ventanas de acceso."
+  },
+  "en": {
+   "cat": "Trade and region",
+   "title": "Brazil, China, the United States and Europe: the new map of opportunities for Argentina",
+   "blocks": [
+    [
+     "p",
+     "Argentina is beginning to operate in a more diversified trade map. Brazil and China remain in a central position, but Europe and the United States are gaining relevance thanks to new agreements and market-access opportunities."
+    ],
+    [
+     "p",
+     "The challenge is no longer simply to export more. The strategic question is how to enter different value chains, reduce trade vulnerabilities and take advantage of the new access conditions before competitors do."
+    ],
+    [
+     "h",
+     "Brazil: the partner that still sets the regional pace"
+    ],
+    [
+     "p",
+     "Brazil remains Argentina's main trading partner and, for that reason, its economic and political evolution has direct consequences for local activity."
+    ],
+    [
+     "p",
+     "In the presidential election of October 4, Flávio Bolsonaro won 47.03% of valid votes against 45.16% for Lula da Silva. The outcome will be decided in the runoff scheduled for October 25."
+    ],
+    [
+     "p",
+     "Beyond the political dimension, Brazil is a central economic variable for Argentina. Between January and August it was the top destination for national exports, with 12.8% of the total, and the second source of imports, with a 21.7% share."
+    ],
+    [
+     "p",
+     "Argentine exports to that market grew 6.9% year on year in August and reached US$1.099 billion, completing six consecutive months of growth."
+    ],
+    [
+     "p",
+     "The behavior of the real is another relevant variable. A sustained depreciation of the Brazilian currency can reduce the relative competitiveness of Argentine production, particularly in industrial sectors where both countries compete."
+    ],
+    [
+     "p",
+     "For that reason, the level of activity, the exchange rate and the economic orientation of Brazil's next government will be three key indicators during 2027."
+    ],
+    [
+     "h",
+     "China: much more than an export market"
+    ],
+    [
+     "p",
+     "China already accounts for 22.9% of Argentine imports and has become the country's main supplier."
+    ],
+    [
+     "p",
+     "The relationships with China and Brazil, however, have very different structures."
+    ],
+    [
+     "p",
+     "While trade with Brazil has a strong manufacturing and industrial component, exchange with China keeps a more asymmetric profile: Argentina mainly exports primary products and natural resources, including soybeans, beef and lithium, and imports capital goods, industrial components and auto parts."
+    ],
+    [
+     "p",
+     "The good news is that trade imbalances with both countries have begun to moderate. The deficit with China fell from US$5.714 billion to US$3.906 billion, while the deficit with Brazil was reduced from US$3.943 billion to US$1.749 billion."
+    ],
+    [
+     "p",
+     "The structural challenge remains, however: to increase the value added of Argentine exports and to use the relationship with China not only as a destination for raw materials, but also as a source of investment, technology and the development of new production chains."
+    ],
+    [
+     "h",
+     "Europe: an agreement that begins to change opportunities"
+    ],
+    [
+     "p",
+     "The Mercosur–European Union agreement began to apply provisionally on May 1 and is one of the main changes in Argentina's trade landscape."
+    ],
+    [
+     "p",
+     "The scheme provides for liberalization of all industrial goods and a significant share of agricultural trade. Early data show a positive response: Argentine exports to the European Union grew 19% through July and reached US$5.191 billion."
+    ],
+    [
+     "p",
+     "Between May and July, US$2.476 billion was exported, the best quarterly figure since 2022."
+    ],
+    [
+     "p",
+     "Some sectors show particularly clear opportunities. Honey exports were 88% above their five-year average, while beef began to make significant use of the available quotas."
+    ],
+    [
+     "p",
+     "For Argentine companies, however, the elimination of tariffs is only part of the opportunity. Certifications, traceability, environmental requirements, logistics and the ability to adapt to European standards will be just as decisive in turning trade opening into concrete business."
+    ],
+    [
+     "h",
+     "The United States and a broader trade agenda"
+    ],
+    [
+     "p",
+     "Diversification does not end in Europe."
+    ],
+    [
+     "p",
+     "The agreement signed with the United States on February 5 covers 1,675 products and could widen access opportunities to one of the world's highest-purchasing-power markets."
+    ],
+    [
+     "p",
+     "At the same time, Mercosur is advancing in negotiations and agreements with Canada, Singapore and the countries of the European Free Trade Association (EFTA)."
+    ],
+    [
+     "p",
+     "The result is a potentially much broader trade architecture than the one in place a few years ago."
+    ],
+    [
+     "p",
+     "This transformation creates especially relevant opportunities for agribusiness, mining, energy, the knowledge economy and manufactures able to meet international technical requirements."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "Argentina's trade integration is entering a different stage."
+    ],
+    [
+     "p",
+     "Brazil will remain indispensable because of its scale, proximity and level of productive integration. China will continue to play a central role as a supplier, a destination for natural resources and a potential investor. But Europe, the United States and other markets are starting to open additional room that can reduce dependence on a few partners."
+    ],
+    [
+     "p",
+     "For companies, the opportunity does not consist only of waiting for national exports to rise. It consists of identifying which markets are opening new windows of access, which products have competitive advantages and which requirements must be met to enter them."
+    ],
+    [
+     "p",
+     "In the coming years, trade information, market intelligence and the ability to anticipate regulatory changes will be of growing value."
+    ],
+    [
+     "p",
+     "Because when the trade map changes, the companies that identify the new routes first tend to capture the best opportunities."
+    ]
+   ],
+   "summary": "Brazil and China remain central, but the agreements with Europe and the United States open new windows of access."
+  }
+ },
+ {
+  "id": "a4",
+  "section": "ar",
+  "date": "2026-11-10",
+  "min": 4,
+  "es": {
+   "cat": "Macroeconomía",
+   "title": "¿Hacia una nueva etapa de estabilidad macroeconómica?",
+   "blocks": [
+    [
+     "p",
+     "La economía argentina muestra señales más firmes de desaceleración inflacionaria, pero el proceso de estabilización todavía convive con una actividad débil y un escenario financiero internacional más exigente. El desafío ya no pasa únicamente por reducir la inflación, sino por consolidar esa tendencia sin profundizar el freno de la economía ni deteriorar las condiciones de financiamiento."
+    ],
+    [
+     "p",
+     "El INDEC informó que los precios aumentaron 1,7% en agosto, frente al 2,1% registrado en julio. Se trata de la menor variación mensual desde junio de 2025. La inflación núcleo fue de 1,8%, los precios regulados avanzaron 2,2% y los estacionales retrocedieron 0,9%."
+    ],
+    [
+     "p",
+     "En los primeros ocho meses del año, la inflación acumuló 21,3%, mientras que la variación interanual descendió a 33,5%. El mercado proyecta un cierre de 2026 en torno al 30%, apenas por encima del 29% previsto oficialmente."
+    ],
+    [
+     "p",
+     "La convergencia hacia esos niveles, sin embargo, todavía exige consistencia. Para cerrar el año con una inflación de 29%, la variación mensual debería promediar aproximadamente 1,55% entre septiembre y diciembre. Las estimaciones privadas se ubican actualmente algo por encima de ese registro."
+    ],
+    [
+     "h",
+     "La actividad aparece como principal contrapeso"
+    ],
+    [
+     "p",
+     "La desaceleración nominal todavía no encuentra una contrapartida equivalente en la economía real."
+    ],
+    [
+     "p",
+     "El Estimador Mensual de Actividad Económica registró en julio una caída de 2,9% respecto de junio, la mayor contracción mensual de los últimos seis años, y retrocedió 1,4% frente al mismo mes de 2025."
+    ],
+    [
+     "p",
+     "El comportamiento sectorial fue heterogéneo. El comercio cayó 5,1% interanual y la industria manufacturera 4,6%, mientras que la minería creció 8,4%, consolidándose como uno de los sectores más dinámicos de la economía."
+    ],
+    [
+     "p",
+     "El Gobierno atribuyó una parte importante de la caída a factores transitorios, entre ellos restricciones en la disponibilidad de gas, condiciones climáticas adversas y una menor cantidad de horas trabajadas. Si esta interpretación es correcta, agosto y septiembre deberían mostrar una recuperación significativa."
+    ],
+    [
+     "p",
+     "Ese dato será determinante. Una recuperación rápida reforzaría la hipótesis de una desaceleración temporal. Nuevas caídas, en cambio, comenzarían a configurar un escenario de mayor debilidad estructural."
+    ],
+    [
+     "p",
+     "Las proyecciones privadas ya reflejan cierta cautela: el crecimiento estimado para 2026 se redujo a alrededor de 1,7%, por debajo del 3% contemplado en el Presupuesto 2027."
+    ],
+    [
+     "h",
+     "Un contexto financiero menos favorable"
+    ],
+    [
+     "p",
+     "A las señales domésticas se suma un escenario internacional más restrictivo."
+    ],
+    [
+     "p",
+     "El riesgo país aumentó hasta 646 puntos básicos, el Merval alcanzó mínimos de once meses y las acciones argentinas registraron fuertes correcciones en Wall Street. Parte de esta dinámica responde a factores locales, pero también al aumento del rendimiento de los bonos estadounidenses, que elevó nuevamente el costo de financiamiento para las economías emergentes."
+    ],
+    [
+     "p",
+     "El dólar mayorista, en cambio, se mantuvo relativamente estable en torno a $1.520."
+    ],
+    [
+     "p",
+     "Al mismo tiempo, existen amortiguadores relevantes. Las reservas del Banco Central alcanzaron US$ 48.653 millones y el superávit comercial acumulado entre enero y agosto llegó a US$ 18.249 millones."
+    ],
+    [
+     "p",
+     "Esta combinación configura una economía con mayor respaldo externo que en años anteriores, aunque todavía sensible a cambios en las condiciones financieras internacionales y en las expectativas locales."
+    ],
+    [
+     "h",
+     "Gobierno y mercado: una diferencia de velocidad"
+    ],
+    [
+     "p",
+     "Las principales discrepancias entre las proyecciones oficiales y privadas no se encuentran tanto en la dirección del proceso como en su velocidad."
+    ],
+    [
+     "p",
+     "El Presupuesto 2027 proyecta un crecimiento de 3% para 2026 y de 4% para 2027, con inflaciones de 29% y 18%, respectivamente. Para el tipo de cambio, prevé valores de $1.600 y $1.848 hacia el cierre de cada año."
+    ],
+    [
+     "p",
+     "El REM del Banco Central presenta una trayectoria algo más prudente: estima crecimientos de 2,1% y 2,9%, inflaciones de 30% y 20,5%, y un dólar de $1.630 a fines de 2026 y de $2.016 hacia fines de 2027."
+    ],
+    [
+     "p",
+     "Existe, sin embargo, una coincidencia relevante: ambos escenarios contemplan un superávit primario de aproximadamente 1,3% del PIB."
+    ],
+    [
+     "p",
+     "Esto sugiere que el debate económico comienza a desplazarse. El principal interrogante ya no es si continuará el ordenamiento fiscal, sino cuánto crecimiento puede generar la economía mientras mantiene la desaceleración de los precios."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "La baja de la inflación constituye una señal concreta de normalización, pero todavía no alcanza para afirmar que Argentina haya ingresado en una etapa de estabilidad macroeconómica consolidada."
+    ],
+    [
+     "p",
+     "El próximo tramo dependerá de tres condiciones: que la actividad recupere dinamismo, que el escenario financiero internacional no se deteriore y que la incertidumbre política vinculada al calendario electoral de 2027 no vuelva a trasladarse hacia las variables financieras y cambiarias."
+    ],
+    [
+     "p",
+     "Para las empresas, esto implica empezar a mirar más allá de la inflación. Actividad, costo de financiamiento, tipo de cambio y riesgo país vuelven a ganar peso en las decisiones de inversión."
+    ],
+    [
+     "p",
+     "La estabilización puede abrir una nueva etapa, pero será la recuperación de la economía real la que determine su profundidad y sostenibilidad."
+    ]
+   ],
+   "summary": "La inflación baja, pero la actividad sigue débil y el escenario financiero es más exigente: qué mirar en el próximo tramo."
+  },
+  "en": {
+   "cat": "Macroeconomics",
+   "title": "Toward a new stage of macroeconomic stability?",
+   "blocks": [
+    [
+     "p",
+     "The Argentine economy shows firmer signs of slowing inflation, but the stabilization process still coexists with weak activity and a more demanding international financial scenario. The challenge is no longer only to bring inflation down, but to consolidate that trend without deepening the economic slowdown or worsening financing conditions."
+    ],
+    [
+     "p",
+     "INDEC reported that prices rose 1.7% in August, compared with 2.1% in July. It is the lowest monthly change since June 2025. Core inflation was 1.8%, regulated prices rose 2.2% and seasonal prices fell 0.9%."
+    ],
+    [
+     "p",
+     "In the first eight months of the year, inflation accumulated 21.3%, while the year-on-year rate fell to 33.5%. The market projects a 2026 close of around 30%, slightly above the 29% officially forecast."
+    ],
+    [
+     "p",
+     "Convergence toward those levels, however, still requires consistency. To close the year with 29% inflation, the monthly change would need to average roughly 1.55% between September and December. Private estimates are currently somewhat above that figure."
+    ],
+    [
+     "h",
+     "Activity appears as the main counterweight"
+    ],
+    [
+     "p",
+     "The nominal slowdown does not yet have an equivalent counterpart in the real economy."
+    ],
+    [
+     "p",
+     "The Monthly Economic Activity Estimator (EMAE) recorded a 2.9% drop in July from June, the largest monthly contraction in six years, and fell 1.4% from the same month of 2025."
+    ],
+    [
+     "p",
+     "Sector behavior was uneven. Commerce fell 5.1% year on year and manufacturing 4.6%, while mining grew 8.4%, establishing itself as one of the most dynamic sectors of the economy."
+    ],
+    [
+     "p",
+     "The Government attributed a significant part of the drop to transitory factors, including restrictions on gas availability, adverse weather and fewer hours worked. If this interpretation is correct, August and September should show a significant recovery."
+    ],
+    [
+     "p",
+     "That data will be decisive. A quick recovery would reinforce the hypothesis of a temporary slowdown. Further drops, by contrast, would begin to point to a scenario of greater structural weakness."
+    ],
+    [
+     "p",
+     "Private projections already reflect some caution: estimated growth for 2026 was cut to around 1.7%, below the 3% contemplated in the 2027 Budget."
+    ],
+    [
+     "h",
+     "A less favorable financial context"
+    ],
+    [
+     "p",
+     "A more restrictive international scenario adds to the domestic signals."
+    ],
+    [
+     "p",
+     "Country risk rose to 646 basis points, the Merval hit eleven-month lows and Argentine stocks saw sharp corrections on Wall Street. Part of this dynamic reflects local factors, but also the rise in US bond yields, which once again raised the cost of financing for emerging economies."
+    ],
+    [
+     "p",
+     "The wholesale dollar, by contrast, stayed relatively stable at around $1,520."
+    ],
+    [
+     "p",
+     "At the same time, there are relevant cushions. Central Bank reserves reached US$48.653 billion and the cumulative trade surplus between January and August reached US$18.249 billion."
+    ],
+    [
+     "p",
+     "This combination describes an economy with stronger external backing than in previous years, though still sensitive to changes in international financial conditions and local expectations."
+    ],
+    [
+     "h",
+     "Government and market: a difference in speed"
+    ],
+    [
+     "p",
+     "The main discrepancies between official and private projections lie less in the direction of the process than in its speed."
+    ],
+    [
+     "p",
+     "The 2027 Budget projects growth of 3% for 2026 and 4% for 2027, with inflation of 29% and 18%, respectively. For the exchange rate, it foresees values of $1,600 and $1,848 at the end of each year."
+    ],
+    [
+     "p",
+     "The Central Bank's REM survey shows a somewhat more prudent path: it estimates growth of 2.1% and 2.9%, inflation of 30% and 20.5%, and a dollar at $1,630 at the end of 2026 and $2,016 toward the end of 2027."
+    ],
+    [
+     "p",
+     "There is, however, one relevant point of agreement: both scenarios contemplate a primary surplus of roughly 1.3% of GDP."
+    ],
+    [
+     "p",
+     "This suggests the economic debate is beginning to shift. The main question is no longer whether fiscal consolidation will continue, but how much growth the economy can generate while maintaining the slowdown in prices."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "The decline in inflation is a concrete sign of normalization, but it is not yet enough to say that Argentina has entered a stage of consolidated macroeconomic stability."
+    ],
+    [
+     "p",
+     "The next stretch will depend on three conditions: that activity regains momentum, that the international financial scenario does not deteriorate and that political uncertainty tied to the 2027 electoral calendar does not once again spill over into financial and exchange-rate variables."
+    ],
+    [
+     "p",
+     "For companies, this means starting to look beyond inflation. Activity, financing cost, exchange rate and country risk are regaining weight in investment decisions."
+    ],
+    [
+     "p",
+     "Stabilization can open a new stage, but it will be the recovery of the real economy that determines its depth and sustainability."
+    ]
+   ],
+   "summary": "Inflation is falling, but activity remains weak and the financial scenario is more demanding: what to watch in the next stretch."
+  }
+ },
+ {
+  "id": "a5",
+  "section": "ar",
+  "date": "2026-11-10",
+  "min": 5,
+  "es": {
+   "cat": "Sectores",
+   "title": "Litio argentino: escala, inversión y el desafío de capturar valor",
+   "blocks": [
+    [
+     "p",
+     "Argentina atraviesa una etapa de expansión acelerada de su industria del litio. La producción aumenta, nuevos proyectos avanzan hacia su capacidad plena y las perspectivas de inversión posicionan al país entre los actores con mayor potencial de crecimiento global."
+    ],
+    [
+     "p",
+     "Sin embargo, disponer de recursos abundantes no garantiza por sí solo capturar todo su valor económico. Precio, infraestructura, concentración de mercados y capacidad para avanzar dentro de la cadena productiva serán determinantes para definir cuánto de ese potencial puede transformarse efectivamente en exportaciones, inversión y desarrollo productivo."
+    ],
+    [
+     "p",
+     "En 2025, Argentina produjo aproximadamente 120.000 toneladas de carbonato de litio equivalente (LCE), un incremento de 62% respecto del año anterior."
+    ],
+    [
+     "p",
+     "El país concentra cerca de 21% de los recursos de litio identificados a nivel mundial y alrededor de 12% de las reservas. En conjunto con Bolivia y Chile, el denominado Triángulo del Litio reúne aproximadamente 45% de los recursos globales."
+    ],
+    [
+     "p",
+     "La expansión reciente se explica principalmente por siete proyectos: Fénix, Olaroz, Cauchari-Olaroz, Centenario-Ratones, Sal de Oro, Tres Quebradas y Mariana."
+    ],
+    [
+     "p",
+     "Una parte relevante del crecimiento futuro no dependerá exclusivamente de nuevas minas. Varios proyectos se encuentran todavía en proceso de alcanzar su capacidad nominal, por lo que existe margen para incrementar la producción mediante la maduración de inversiones ya realizadas."
+    ],
+    [
+     "h",
+     "Una nueva escala exportadora"
+    ],
+    [
+     "p",
+     "El impacto sobre el comercio exterior comienza a ser significativo."
+    ],
+    [
+     "p",
+     "Durante 2025, las exportaciones de litio superaron US$ 914 millones, un incremento de 42% en valor, con aproximadamente 113.000 toneladas despachadas."
+    ],
+    [
+     "p",
+     "Las proyecciones hacia la próxima década muestran una transformación considerablemente mayor. Se estiman inversiones por alrededor de US$ 12.700 millones entre 2026 y 2030, con un pico superior a US$ 4.000 millones durante 2027."
+    ],
+    [
+     "p",
+     "De concretarse los proyectos actualmente previstos, la producción podría alcanzar unas 573.300 toneladas de LCE hacia 2035."
+    ],
+    [
+     "p",
+     "A un precio de referencia de US$ 20.000 por tonelada, ese volumen implicaría exportaciones potenciales cercanas a US$ 11.400 millones anuales."
+    ],
+    [
+     "p",
+     "La magnitud del cambio es considerable. Argentina podría incluso superar a Chile y convertirse en el tercer productor mundial de litio hacia el final de esta década."
+    ],
+    [
+     "p",
+     "El marco normativo constituye una pieza central de este escenario. La Ley de Inversiones Mineras y el Régimen de Incentivo para Grandes Inversiones buscan reducir incertidumbre, mejorar previsibilidad y facilitar proyectos intensivos en capital y de largo plazo."
+    ],
+    [
+     "h",
+     "El mercado vuelve a acompañar, pero la volatilidad permanece"
+    ],
+    [
+     "p",
+     "El escenario de precios mejoró durante 2026."
+    ],
+    [
+     "p",
+     "El carbonato de litio alcanzó aproximadamente US$ 24.000 por tonelada en mayo, su mayor nivel desde diciembre de 2023. Al mismo tiempo, las exportaciones argentinas de carbonatos acumularon entre enero y agosto un aumento interanual significativo."
+    ],
+    [
+     "p",
+     "La Cámara Argentina de Empresas Mineras proyecta exportaciones de litio cercanas a US$ 2.559 millones durante 2026."
+    ],
+    [
+     "p",
+     "El dinamismo también contrasta con el comportamiento agregado de la economía: mientras la actividad general cayó interanualmente en julio, la minería creció 8,4%."
+    ],
+    [
+     "p",
+     "Sin embargo, el mercado del litio continúa caracterizándose por una elevada volatilidad."
+    ],
+    [
+     "p",
+     "Las proyecciones actuales contemplan valores cercanos a US$ 20.100 por tonelada para 2026, pero también anticipan que la incorporación de nueva oferta global podría moderar nuevamente los precios durante 2027."
+    ],
+    [
+     "p",
+     "Esta sensibilidad transforma al precio en una de las principales variables de riesgo para los nuevos proyectos."
+    ],
+    [
+     "h",
+     "Tres desafíos detrás del crecimiento"
+    ],
+    [
+     "p",
+     "El primero es la concentración de mercados."
+    ],
+    [
+     "p",
+     "China representa actualmente alrededor de 81% del volumen exportado por Argentina y Asia supera el 87%. Esta estructura garantiza acceso a un mercado de enorme escala, pero también incrementa la exposición frente a cambios en la demanda, en la política industrial o en las condiciones comerciales de un único país."
+    ],
+    [
+     "p",
+     "El segundo desafío es el precio."
+    ],
+    [
+     "p",
+     "Las exportaciones de 2025 implicaron un valor medio aproximado de US$ 8.100 por tonelada, muy por debajo del precio de referencia de US$ 20.000 utilizado en algunas proyecciones de largo plazo."
+    ],
+    [
+     "p",
+     "La diferencia no invalida las estimaciones, pero pone en evidencia cuánto pueden variar los ingresos exportadores en función del momento del ciclo."
+    ],
+    [
+     "p",
+     "El tercer desafío es el valor agregado."
+    ],
+    [
+     "p",
+     "Argentina exporta principalmente carbonato de litio, una etapa intermedia dentro de una cadena mucho más extensa que incluye materiales activos, componentes y baterías."
+    ],
+    [
+     "p",
+     "Avanzar hacia segmentos de mayor sofisticación productiva puede ampliar el valor capturado localmente, pero requiere evaluar cuidadosamente competitividad, escala, energía, infraestructura, capacidades tecnológicas y demanda."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "El litio presenta una combinación poco frecuente en la economía argentina: recursos abundantes, proyectos en expansión, inversiones comprometidas y una demanda internacional vinculada a transformaciones estructurales de largo plazo."
+    ],
+    [
+     "p",
+     "Pero el verdadero potencial del sector no debe medirse únicamente en toneladas producidas."
+    ],
+    [
+     "p",
+     "La variable central será cuánto valor económico logra capturar Argentina por cada tonelada extraída."
+    ],
+    [
+     "p",
+     "Para empresas e inversores, esto exige evaluar proyectos bajo distintos escenarios de precio, incorporar riesgos comerciales y logísticos y analizar anticipadamente la infraestructura necesaria para acompañar una industria que podría multiplicar varias veces su escala durante la próxima década."
+    ],
+    [
+     "p",
+     "El recurso está disponible. El desafío económico consiste en transformar esa ventaja geológica en una ventaja competitiva sostenible."
+    ]
+   ],
+   "summary": "Producción en alza e inversiones por US$ 12.700 millones: el desafío es capturar más valor por cada tonelada extraída."
+  },
+  "en": {
+   "cat": "Sectors",
+   "title": "Argentine lithium: scale, investment and the challenge of capturing value",
+   "blocks": [
+    [
+     "p",
+     "Argentina is going through a phase of accelerated expansion of its lithium industry. Production is rising, new projects are moving toward full capacity and investment prospects place the country among the players with the greatest growth potential worldwide."
+    ],
+    [
+     "p",
+     "However, having abundant resources does not by itself guarantee capturing their full economic value. Price, infrastructure, market concentration and the ability to move up the production chain will determine how much of that potential can actually be turned into exports, investment and productive development."
+    ],
+    [
+     "p",
+     "In 2025, Argentina produced approximately 120,000 tons of lithium carbonate equivalent (LCE), an increase of 62% from the previous year."
+    ],
+    [
+     "p",
+     "The country holds about 21% of the world's identified lithium resources and around 12% of reserves. Together with Bolivia and Chile, the so-called Lithium Triangle accounts for roughly 45% of global resources."
+    ],
+    [
+     "p",
+     "The recent expansion is explained mainly by seven projects: Fénix, Olaroz, Cauchari-Olaroz, Centenario-Ratones, Sal de Oro, Tres Quebradas and Mariana."
+    ],
+    [
+     "p",
+     "A significant part of future growth will not depend exclusively on new mines. Several projects are still in the process of reaching their nameplate capacity, so there is room to increase production as investments already made mature."
+    ],
+    [
+     "h",
+     "A new export scale"
+    ],
+    [
+     "p",
+     "The impact on foreign trade is starting to be significant."
+    ],
+    [
+     "p",
+     "In 2025, lithium exports exceeded US$914 million, a 42% increase in value, with approximately 113,000 tons shipped."
+    ],
+    [
+     "p",
+     "Projections for the next decade show a considerably larger transformation. Investments of around US$12.7 billion are estimated between 2026 and 2030, with a peak above US$4 billion in 2027."
+    ],
+    [
+     "p",
+     "If the currently planned projects materialize, production could reach about 573,300 tons of LCE by 2035."
+    ],
+    [
+     "p",
+     "At a reference price of US$20,000 per ton, that volume would imply potential exports of close to US$11.4 billion a year."
+    ],
+    [
+     "p",
+     "The scale of the change is considerable. Argentina could even overtake Chile and become the world's third-largest lithium producer by the end of this decade."
+    ],
+    [
+     "p",
+     "The regulatory framework is a central piece of this scenario. The Mining Investment Law and the Incentive Regime for Large Investments (RIGI) seek to reduce uncertainty, improve predictability and facilitate capital-intensive, long-term projects."
+    ],
+    [
+     "h",
+     "The market is supportive again, but volatility remains"
+    ],
+    [
+     "p",
+     "The price outlook improved during 2026."
+    ],
+    [
+     "p",
+     "Lithium carbonate reached approximately US$24,000 per ton in May, its highest level since December 2023. At the same time, Argentine carbonate exports posted a significant year-on-year increase between January and August."
+    ],
+    [
+     "p",
+     "The Argentine Chamber of Mining Companies projects lithium exports of close to US$2.559 billion during 2026."
+    ],
+    [
+     "p",
+     "This dynamism also contrasts with the aggregate behavior of the economy: while overall activity fell year on year in July, mining grew 8.4%."
+    ],
+    [
+     "p",
+     "However, the lithium market continues to be characterized by high volatility."
+    ],
+    [
+     "p",
+     "Current projections contemplate values of close to US$20,100 per ton for 2026, but also anticipate that new global supply coming online could moderate prices again during 2027."
+    ],
+    [
+     "p",
+     "This sensitivity makes price one of the main risk variables for new projects."
+    ],
+    [
+     "h",
+     "Three challenges behind the growth"
+    ],
+    [
+     "p",
+     "The first is market concentration."
+    ],
+    [
+     "p",
+     "China currently accounts for around 81% of the volume exported by Argentina and Asia exceeds 87%. This structure guarantees access to an enormous market, but it also increases exposure to changes in demand, industrial policy or trade conditions in a single country."
+    ],
+    [
+     "p",
+     "The second challenge is price."
+    ],
+    [
+     "p",
+     "2025 exports implied an average value of approximately US$8,100 per ton, well below the US$20,000 reference price used in some long-term projections."
+    ],
+    [
+     "p",
+     "The difference does not invalidate the estimates, but it shows how much export revenue can vary depending on the point in the cycle."
+    ],
+    [
+     "p",
+     "The third challenge is value added."
+    ],
+    [
+     "p",
+     "Argentina mainly exports lithium carbonate, an intermediate stage within a much longer chain that includes active materials, components and batteries."
+    ],
+    [
+     "p",
+     "Moving toward more sophisticated production segments can increase the value captured locally, but it requires careful evaluation of competitiveness, scale, energy, infrastructure, technological capabilities and demand."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "Lithium offers a rare combination in the Argentine economy: abundant resources, expanding projects, committed investments and international demand tied to long-term structural transformations."
+    ],
+    [
+     "p",
+     "But the sector's true potential should not be measured only in tons produced."
+    ],
+    [
+     "p",
+     "The central variable will be how much economic value Argentina manages to capture for every ton extracted."
+    ],
+    [
+     "p",
+     "For companies and investors, this means evaluating projects under different price scenarios, incorporating commercial and logistics risks and analyzing in advance the infrastructure needed to support an industry that could multiply its scale several times over during the next decade."
+    ],
+    [
+     "p",
+     "The resource is available. The economic challenge is to turn that geological advantage into a sustainable competitive advantage."
+    ]
+   ],
+   "summary": "Rising production and US$12.7 billion in investment: the challenge is to capture more value from every ton extracted."
+  }
+ },
+ {
+  "id": "a6",
+  "section": "ar",
+  "date": "2026-11-10",
+  "min": 5,
+  "es": {
+   "cat": "Escenarios",
+   "title": "Argentina 2027: tres escenarios para anticipar decisiones",
+   "blocks": [
+    [
+     "p",
+     "La desaceleración de la inflación, la debilidad reciente de la actividad y un escenario financiero internacional más exigente abren distintos caminos posibles para la economía argentina durante los próximos meses."
+    ],
+    [
+     "p",
+     "No se trata de asignar probabilidades ni de intentar predecir un resultado único. El análisis por escenarios permite algo más útil: **identificar qué variables pueden cambiar el rumbo de la economía y anticipar cómo deberían reaccionar empresas e inversores ante cada configuración**."
+    ],
+    [
+     "p",
+     "A partir de las condiciones actuales pueden plantearse tres escenarios de referencia."
+    ],
+    [
+     "h",
+     "Escenario 1 | Estabilización con crecimiento moderado"
+    ],
+    [
+     "p",
+     "Es el escenario que más se aproxima actualmente a las expectativas del mercado."
+    ],
+    [
+     "p",
+     "La inflación continúa descendiendo, aunque a un ritmo gradual, y se mantiene entre 1,6% y 1,9% mensual durante los próximos meses. El año finalizaría con una inflación cercana al 30%."
+    ],
+    [
+     "p",
+     "El dólar mayorista terminaría 2026 alrededor de $1.630 y la economía crecería entre 1,7% y 2,1%. Para 2027, la actividad se expandiría aproximadamente 2,9%, mientras la inflación descendería hacia 20,5%."
+    ],
+    [
+     "p",
+     "El superávit comercial continuaría aportando divisas y amortiguando las necesidades externas."
+    ],
+    [
+     "p",
+     "En este escenario, Argentina consolida parte de la estabilización alcanzada, pero sin ingresar todavía en una etapa de crecimiento elevado."
+    ],
+    [
+     "p",
+     "Para las empresas, sería un contexto de mayor previsibilidad nominal pero con demanda todavía moderada. La principal estrategia pasaría por **priorizar eficiencia, preservar liquidez y avanzar selectivamente con inversiones cuya rentabilidad no dependa de un fuerte crecimiento del consumo**."
+    ],
+    [
+     "h",
+     "Escenario 2 | Reactivación y mejora de las condiciones financieras"
+    ],
+    [
+     "p",
+     "Este escenario supone que la caída reciente de la actividad respondió principalmente a factores transitorios y que la economía comienza a recuperar dinamismo durante el segundo semestre."
+    ],
+    [
+     "p",
+     "La inflación converge hacia 29% en 2026 y continúa descendiendo hacia 18% durante 2027. La economía crece alrededor de 3% este año y acelera hacia 4% el próximo."
+    ],
+    [
+     "p",
+     "Al mismo tiempo, una moderación de las tasas internacionales reduce el costo global del financiamiento y permite una compresión del riesgo país."
+    ],
+    [
+     "p",
+     "El dólar se mantiene relativamente contenido respecto de la inflación y las exportaciones de energía, minería y agroindustria fortalecen la disponibilidad de divisas."
+    ],
+    [
+     "p",
+     "La entrada en vigencia de nuevos acuerdos comerciales, el crecimiento de las exportaciones energéticas y mineras y el aumento de la inversión aportarían impulso adicional."
+    ],
+    [
+     "p",
+     "En este escenario, el riesgo país podría regresar hacia niveles cercanos o inferiores a los 500 puntos básicos."
+    ],
+    [
+     "p",
+     "Para las empresas, el cambio sería importante: **menor costo financiero, recuperación de la demanda y mayor previsibilidad comenzarían a mejorar la rentabilidad esperada de nuevos proyectos**."
+    ],
+    [
+     "p",
+     "Sería el escenario más favorable para adelantar inversiones, ampliar capacidad y revisar estrategias de expansión."
+    ],
+    [
+     "h",
+     "Escenario 3 | Estrés financiero y mayor incertidumbre electoral"
+    ],
+    [
+     "p",
+     "El tercer escenario combina un deterioro externo con mayores tensiones domésticas."
+    ],
+    [
+     "p",
+     "La Reserva Federal mantiene una política más restrictiva de lo esperado, el rendimiento del bono estadounidense a diez años permanece por encima de 5,25% y el precio del petróleo vuelve a superar sus máximos recientes."
+    ],
+    [
+     "p",
+     "El financiamiento global se encarece y aumenta la aversión al riesgo hacia los mercados emergentes."
+    ],
+    [
+     "p",
+     "En Argentina, el riesgo país permanece por encima de 650 puntos y podría superar 700 si aumenta la incertidumbre política vinculada al ciclo electoral."
+    ],
+    [
+     "p",
+     "Al mismo tiempo, nuevas caídas de la actividad confirmarían una recesión técnica."
+    ],
+    [
+     "p",
+     "La mayor presión cambiaria interrumpiría parcialmente el proceso de desinflación y la variación mensual de precios podría estabilizarse nuevamente cerca de 2%."
+    ],
+    [
+     "p",
+     "El Banco Central enfrentaría mayores dificultades para continuar acumulando reservas, mientras eventuales tensiones regionales agregarían volatilidad."
+    ],
+    [
+     "p",
+     "Para las empresas, este escenario exigiría una estrategia defensiva: **mayor liquidez, revisión de exposición cambiaria, postergación de proyectos sensibles al costo del capital y análisis más estricto de clientes, proveedores y necesidades de financiamiento**."
+    ],
+    [
+     "h",
+     "Las señales que permiten distinguir los escenarios"
+    ],
+    [
+     "p",
+     "Más importante que elegir hoy cuál escenario ocurrirá es identificar qué indicadores permiten detectar tempranamente un cambio de trayectoria."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Variable",
+       "Situación actual",
+       "Señal relevante"
+      ],
+      "rows": [
+       [
+        "Inflación mensual",
+        "1,7%",
+        "Registros sostenidos por debajo de 1,6% fortalecen los escenarios 1 y 2; por encima de 2% acercan al 3"
+       ],
+       [
+        "Actividad económica",
+        "−2,9% mensual en julio",
+        "Una recuperación rápida favorece el escenario 2; nuevas caídas aumentan el riesgo del escenario 3"
+       ],
+       [
+        "Riesgo país",
+        "646 puntos",
+        "Una caída hacia 500 mejora las condiciones financieras; niveles superiores a 700 indicarían mayor estrés"
+       ],
+       [
+        "Bono del Tesoro de EE.UU. a 10 años",
+        "5,28%",
+        "Una reducción aliviaría el costo financiero global; nuevos máximos aumentarían la presión sobre emergentes"
+       ],
+       [
+        "Brent",
+        "~US$101/barril",
+        "Una nueva escalada agregaría presión inflacionaria y reduciría margen para bajar tasas"
+       ],
+       [
+        "Dólar mayorista",
+        "~$1.520",
+        "Una aceleración por encima de las expectativas del mercado podría anticipar mayores tensiones nominales"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "Los tres escenarios parten de una misma realidad: la inflación argentina está disminuyendo, pero todavía no está definido qué combinación de crecimiento, tipo de cambio y condiciones financieras acompañará esa estabilización."
+    ],
+    [
+     "p",
+     "Para las empresas, el valor del análisis no reside en acertar exactamente cuál escenario ocurrirá."
+    ],
+    [
+     "p",
+     "Reside en **estar preparadas antes de que ocurra**."
+    ],
+    [
+     "p",
+     "Una estrategia razonable consiste en construir el presupuesto sobre un escenario base, definir anticipadamente un plan de expansión si las condiciones mejoran y diseñar un esquema de contingencia frente a un escenario de mayor estrés."
+    ],
+    [
+     "p",
+     "El paso siguiente es todavía más importante: establecer qué indicador activa cada decisión."
+    ],
+    [
+     "p",
+     "Porque en contextos de incertidumbre, una buena planificación no elimina el riesgo. Lo convierte en una variable gestionable."
+    ]
+   ],
+   "summary": "Estabilización, reactivación o estrés financiero: las señales que permiten distinguir cada camino y cómo prepararse."
+  },
+  "en": {
+   "cat": "Scenarios",
+   "title": "Argentina 2027: three scenarios to anticipate decisions",
+   "blocks": [
+    [
+     "p",
+     "The slowdown in inflation, the recent weakness of activity and a more demanding international financial scenario open different possible paths for the Argentine economy over the coming months."
+    ],
+    [
+     "p",
+     "The point is not to assign probabilities or try to predict a single outcome. Scenario analysis offers something more useful: **identifying which variables can change the course of the economy and anticipating how companies and investors should react under each configuration**."
+    ],
+    [
+     "p",
+     "Based on current conditions, three reference scenarios can be set out."
+    ],
+    [
+     "h",
+     "Scenario 1 | Stabilization with moderate growth"
+    ],
+    [
+     "p",
+     "This is the scenario that currently comes closest to market expectations."
+    ],
+    [
+     "p",
+     "Inflation keeps falling, though at a gradual pace, and stays between 1.6% and 1.9% a month over the coming months. The year would end with inflation close to 30%."
+    ],
+    [
+     "p",
+     "The wholesale dollar would end 2026 at around $1,630 and the economy would grow between 1.7% and 2.1%. In 2027, activity would expand by roughly 2.9%, while inflation would fall toward 20.5%."
+    ],
+    [
+     "p",
+     "The trade surplus would continue to supply foreign currency and cushion external needs."
+    ],
+    [
+     "p",
+     "In this scenario, Argentina consolidates part of the stabilization achieved, but without yet entering a phase of high growth."
+    ],
+    [
+     "p",
+     "For companies, it would be a context of greater nominal predictability but still moderate demand. The main strategy would be to **prioritize efficiency, preserve liquidity and move selectively on investments whose profitability does not depend on strong consumption growth**."
+    ],
+    [
+     "h",
+     "Scenario 2 | Recovery and better financial conditions"
+    ],
+    [
+     "p",
+     "This scenario assumes that the recent drop in activity was mainly due to transitory factors and that the economy begins to regain momentum in the second half."
+    ],
+    [
+     "p",
+     "Inflation converges toward 29% in 2026 and keeps falling toward 18% during 2027. The economy grows around 3% this year and accelerates toward 4% next year."
+    ],
+    [
+     "p",
+     "At the same time, easing international rates lower the global cost of financing and allow country risk to compress."
+    ],
+    [
+     "p",
+     "The dollar stays relatively contained relative to inflation, and exports of energy, mining and agribusiness strengthen the supply of foreign currency."
+    ],
+    [
+     "p",
+     "The entry into force of new trade agreements, growth in energy and mining exports and higher investment would add further momentum."
+    ],
+    [
+     "p",
+     "In this scenario, country risk could return to levels close to or below 500 basis points."
+    ],
+    [
+     "p",
+     "For companies, the change would be significant: **lower financing costs, a recovery in demand and greater predictability would begin to improve the expected profitability of new projects**."
+    ],
+    [
+     "p",
+     "It would be the most favorable scenario for bringing investments forward, expanding capacity and reviewing expansion strategies."
+    ],
+    [
+     "h",
+     "Scenario 3 | Financial stress and greater electoral uncertainty"
+    ],
+    [
+     "p",
+     "The third scenario combines an external deterioration with greater domestic tensions."
+    ],
+    [
+     "p",
+     "The Federal Reserve keeps a tighter policy than expected, the 10-year US Treasury yield stays above 5.25% and the oil price again exceeds its recent highs."
+    ],
+    [
+     "p",
+     "Global financing becomes more expensive and risk aversion toward emerging markets rises."
+    ],
+    [
+     "p",
+     "In Argentina, country risk stays above 650 points and could exceed 700 if political uncertainty tied to the electoral cycle increases."
+    ],
+    [
+     "p",
+     "At the same time, further drops in activity would confirm a technical recession."
+    ],
+    [
+     "p",
+     "Greater exchange-rate pressure would partially interrupt the disinflation process and the monthly price change could again stabilize near 2%."
+    ],
+    [
+     "p",
+     "The Central Bank would face greater difficulty continuing to accumulate reserves, while possible regional tensions would add volatility."
+    ],
+    [
+     "p",
+     "For companies, this scenario would call for a defensive strategy: **more liquidity, a review of currency exposure, postponing projects sensitive to the cost of capital and stricter analysis of customers, suppliers and financing needs**."
+    ],
+    [
+     "h",
+     "The signals that tell the scenarios apart"
+    ],
+    [
+     "p",
+     "More important than choosing today which scenario will happen is identifying which indicators allow an early read on a change of trajectory."
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Variable",
+       "Current situation",
+       "Relevant signal"
+      ],
+      "rows": [
+       [
+        "Monthly inflation",
+        "1.7%",
+        "Sustained readings below 1.6% strengthen scenarios 1 and 2; above 2% move us toward 3"
+       ],
+       [
+        "Economic activity",
+        "−2.9% month on month in July",
+        "A quick recovery favors scenario 2; further drops raise the risk of scenario 3"
+       ],
+       [
+        "Country risk",
+        "646 points",
+        "A fall toward 500 improves financial conditions; levels above 700 would signal greater stress"
+       ],
+       [
+        "10-year US Treasury yield",
+        "5.28%",
+        "A decline would ease the global financing cost; new highs would increase pressure on emerging markets"
+       ],
+       [
+        "Brent",
+        "~US$101/barrel",
+        "A new escalation would add inflationary pressure and reduce room to cut rates"
+       ],
+       [
+        "Wholesale dollar",
+        "~$1,520",
+        "An acceleration above market expectations could anticipate greater nominal tensions"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "All three scenarios start from the same reality: Argentine inflation is falling, but it is still not defined which combination of growth, exchange rate and financial conditions will accompany that stabilization."
+    ],
+    [
+     "p",
+     "For companies, the value of the analysis does not lie in getting exactly right which scenario will happen."
+    ],
+    [
+     "p",
+     "It lies in **being prepared before it happens**."
+    ],
+    [
+     "p",
+     "A reasonable strategy consists of building the budget on a base scenario, defining in advance an expansion plan if conditions improve and designing a contingency scheme for a higher-stress scenario."
+    ],
+    [
+     "p",
+     "The next step is even more important: establishing which indicator triggers each decision."
+    ],
+    [
+     "p",
+     "Because in contexts of uncertainty, good planning does not eliminate risk. It turns it into a manageable variable."
+    ]
+   ],
+   "summary": "Stabilization, recovery or financial stress: the signals that tell each path apart and how to prepare."
+  }
+ }
+]
