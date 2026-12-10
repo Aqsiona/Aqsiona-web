@@ -241,6 +241,26 @@
   @media (max-width:900px){.services{grid-template-columns:1fr 1fr;}}
   @media (max-width:560px){.services{grid-template-columns:1fr;}}
 
+
+  .service[data-svc]{cursor:pointer;transition:filter .2s ease,transform .2s ease;outline-offset:-3px;}
+  .service[data-svc]:hover{filter:brightness(0.96);}
+  .service[data-svc]:focus-visible{outline:2px solid var(--black);}
+  .service .svc-more{display:inline-block;margin-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:0.03em;text-transform:uppercase;color:var(--black);border-bottom:1px solid currentColor;padding-bottom:2px;}
+  .service[data-svc]:hover .svc-more{opacity:.7;}
+  /* ---------- DETALLE DE SERVICIOS ---------- */
+  .modal.svc-modal{max-width:640px;max-height:calc(100vh - 40px);overflow-y:auto;padding:40px 38px 34px;}
+  .svc-panel[hidden]{display:none;}
+  .svc-panel .num{font-family:var(--mono);font-size:13px;color:var(--accent);}
+  .svc-panel h3{font-size:24px;margin-top:8px;max-width:none;}
+  .svc-panel .intro{font-size:15px;line-height:1.6;color:var(--black);margin-top:14px;}
+  .svc-panel h4{font-family:var(--mono);font-size:12px;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted);margin-top:24px;font-weight:500;}
+  .svc-panel ul{list-style:none;margin:10px 0 0;padding:0;}
+  .svc-panel li{position:relative;padding-left:20px;font-size:14px;line-height:1.55;margin-top:7px;color:var(--black);}
+  .svc-panel li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--accent);}
+  .svc-panel .txt{font-size:14px;line-height:1.55;margin-top:8px;color:var(--black);}
+  .svc-panel .btn{width:auto;margin-top:28px;}
+  @media (max-width:560px){.modal.svc-modal{padding:34px 22px 26px;}.svc-panel h3{font-size:21px;}}
+
   /* ---------- INDICADORES ---------- */
   .indicators-section{background:var(--bg-2);}
   .indicators-section.intl{background:var(--bg);border-top:1px solid var(--line);}
@@ -601,32 +621,36 @@
     </div>
   </div>
   <div class="services">
-    <div class="service a">
+    <div class="service a" data-svc="1" role="button" tabindex="0" aria-haspopup="dialog">
       <span class="num">01</span>
       <div>
         <h3 data-en="Economic and sector analysis">Análisis económico y sectorial</h3>
         <p data-en="Macroeconomic context and key sectors for your business.">Contexto macroeconómico y sectores clave para tu actividad.</p>
+        <span class="svc-more" data-en="See details &rarr;">Ver detalle &rarr;</span>
       </div>
     </div>
-    <div class="service b">
+    <div class="service b" data-svc="2" role="button" tabindex="0" aria-haspopup="dialog">
       <span class="num">02</span>
       <div>
         <h3 data-en="Investment project evaluation">Evaluación de proyectos de inversión</h3>
         <p data-en="Feasibility, risks and expected return of each initiative.">Viabilidad, riesgos y retorno esperado de cada iniciativa.</p>
+        <span class="svc-more" data-en="See details &rarr;">Ver detalle &rarr;</span>
       </div>
     </div>
-    <div class="service a">
+    <div class="service a" data-svc="3" role="button" tabindex="0" aria-haspopup="dialog">
       <span class="num">03</span>
       <div>
         <h3 data-en="Projections and scenarios">Proyecciones y escenarios</h3>
         <p data-en="Economic and financial modeling across different time horizons.">Modelización económica y financiera a distintos horizontes.</p>
+        <span class="svc-more" data-en="See details &rarr;">Ver detalle &rarr;</span>
       </div>
     </div>
-    <div class="service b">
+    <div class="service b" data-svc="4" role="button" tabindex="0" aria-haspopup="dialog">
       <span class="num">04</span>
       <div>
         <h3 data-en="Economic intelligence for businesses">Inteligencia económica para empresas</h3>
         <p data-en="Strategic, tailor-made information to decide better.">Información estratégica y a medida para decidir mejor.</p>
+        <span class="svc-more" data-en="See details &rarr;">Ver detalle &rarr;</span>
       </div>
     </div>
   </div>
@@ -818,6 +842,80 @@
     <button type="button" class="btn btn-outline" onclick="openModal('Contacto general')" data-en="Contact us">Contactanos</button>
   </div>
 </section>
+
+<div class="modal-overlay" id="svcOverlay">
+  <div class="modal svc-modal" role="dialog" aria-modal="true">
+    <button type="button" class="modal-close" id="svcClose" aria-label="Cerrar" data-en-aria="Close">&times;</button>
+    <article class="svc-panel" data-svc="1" hidden>
+      <span class="num">01</span>
+      <h3 id="svcTitle1" data-en="Economic and sector analysis">Análisis económico y sectorial</h3>
+      <p class="intro" data-en="We help you understand the context your company operates in: how the main macroeconomic variables are moving, what is happening in your sector and what it all means for your business.">Te ayudamos a entender el contexto en el que opera tu empresa: cómo se mueven las principales variables macroeconómicas, qué está pasando en tu sector y qué significa todo eso para tu negocio.</p>
+      <h4 data-en="What it includes">Qué incluye</h4>
+      <ul>
+          <li data-en="Tracking of inflation, exchange rate, interest rates, activity and country risk">Seguimiento de inflación, tipo de cambio, tasas de interés, actividad y riesgo país</li>
+          <li data-en="Sector diagnosis: demand, prices, costs, competition and regulation">Diagnóstico del sector: demanda, precios, costos, competencia y regulación</li>
+          <li data-en="Comparisons with other sectors, regions and countries">Comparaciones con otros sectores, regiones y países</li>
+          <li data-en="Identification of risks and opportunities for your business">Identificación de riesgos y oportunidades para tu actividad</li>
+      </ul>
+      <h4 data-en="What you get">Qué recibís</h4>
+      <p class="txt" data-en="Regular or on-demand reports, indicator dashboards and executive presentations.">Informes periódicos o a pedido, tableros de indicadores y presentaciones ejecutivas.</p>
+      <h4 data-en="Who it is for">Para quién es</h4>
+      <p class="txt" data-en="Companies, industry associations, investors and institutions.">Empresas, cámaras sectoriales, inversores e instituciones.</p>
+      <button type="button" class="btn btn-accent" data-svc-contact="Análisis económico y sectorial" data-en="I want to know more">Quiero saber más</button>
+    </article>
+    <article class="svc-panel" data-svc="2" hidden>
+      <span class="num">02</span>
+      <h3 id="svcTitle2" data-en="Investment project evaluation">Evaluación de proyectos de inversión</h3>
+      <p class="intro" data-en="We assess whether a project makes sense before you commit resources: what it returns, what risks it carries and under which conditions it stops being viable.">Analizamos si un proyecto conviene antes de que comprometas recursos: cuánto rinde, qué riesgos tiene y bajo qué condiciones deja de ser viable.</p>
+      <h4 data-en="What it includes">Qué incluye</h4>
+      <ul>
+          <li data-en="Cash-flow projection and financial model of the project">Armado del flujo de fondos y del modelo financiero del proyecto</li>
+          <li data-en="Profitability indicators: NPV, IRR and payback period">Indicadores de rentabilidad: VAN, TIR y período de recupero</li>
+          <li data-en="Sensitivity and scenario analysis on the critical variables">Análisis de sensibilidad y de escenarios sobre las variables críticas</li>
+          <li data-en="Assessment of financing alternatives">Evaluación de alternativas de financiamiento</li>
+      </ul>
+      <h4 data-en="What you get">Qué recibís</h4>
+      <p class="txt" data-en="An editable financial model and a report with conclusions and recommendations, ready to present to banks, guarantee companies or funding programs.">Modelo financiero editable e informe con conclusiones y recomendaciones, apto para presentar ante bancos, SGR o fondos de financiamiento.</p>
+      <h4 data-en="Who it is for">Para quién es</h4>
+      <p class="txt" data-en="Companies planning to expand, buy equipment or launch a new business, and investors weighing an opportunity.">Empresas que planean ampliarse, incorporar equipamiento o lanzar un nuevo negocio, e inversores que analizan una oportunidad.</p>
+      <button type="button" class="btn btn-accent" data-svc-contact="Evaluación de proyectos de inversión" data-en="I want to know more">Quiero saber más</button>
+    </article>
+    <article class="svc-panel" data-svc="3" hidden>
+      <span class="num">03</span>
+      <h3 id="svcTitle3" data-en="Projections and scenarios">Proyecciones y escenarios</h3>
+      <p class="intro" data-en="We build economic and financial projections to anticipate how the context may evolve and how it would affect your company.">Construimos proyecciones económicas y financieras para anticipar cómo puede evolucionar el contexto y cómo impactaría en tu empresa.</p>
+      <h4 data-en="What it includes">Qué incluye</h4>
+      <ul>
+          <li data-en="Projections of inflation, exchange rate, interest rates and activity">Proyecciones de inflación, tipo de cambio, tasas y actividad</li>
+          <li data-en="Alternative scenarios (base, optimistic and stress) with explicit assumptions">Escenarios alternativos (base, optimista y de estrés) con sus supuestos explícitos</li>
+          <li data-en="Impact of each scenario on sales, costs, margins and financing needs">Impacto de cada escenario en ventas, costos, márgenes y necesidades de financiamiento</li>
+          <li data-en="Regular updating of assumptions">Actualización periódica de los supuestos</li>
+      </ul>
+      <h4 data-en="What you get">Qué recibís</h4>
+      <p class="txt" data-en="Projection models, scenario reports and support for building the annual budget.">Modelos de proyección, informes de escenarios y apoyo para el armado del presupuesto anual.</p>
+      <h4 data-en="Who it is for">Para quién es</h4>
+      <p class="txt" data-en="Finance and planning teams, boards and management teams.">Áreas de finanzas y planeamiento, directorios y equipos de gestión.</p>
+      <button type="button" class="btn btn-accent" data-svc-contact="Proyecciones y escenarios" data-en="I want to know more">Quiero saber más</button>
+    </article>
+    <article class="svc-panel" data-svc="4" hidden>
+      <span class="num">04</span>
+      <h3 id="svcTitle4" data-en="Economic intelligence for businesses">Inteligencia económica para empresas</h3>
+      <p class="intro" data-en="An ongoing, tailor-made service: we gather and analyze the economic, financial and sector information your company needs to make decisions, and deliver it ready to use.">Un servicio continuo y a medida: reunimos y analizamos la información económica, financiera y sectorial que tu empresa necesita para decidir, y te la entregamos lista para usar.</p>
+      <h4 data-en="What it includes">Qué incluye</h4>
+      <ul>
+          <li data-en="Monitoring of the variables and news that matter to your business">Monitoreo de las variables y noticias relevantes para tu negocio</li>
+          <li data-en="Customized weekly or monthly reports">Reportes periódicos personalizados, semanales o mensuales</li>
+          <li data-en="Answers to specific questions from the management team">Respuesta a consultas puntuales del equipo directivo</li>
+          <li data-en="Briefing meetings on the economic outlook with your team">Reuniones de análisis de coyuntura con tu equipo</li>
+      </ul>
+      <h4 data-en="What you get">Qué recibís</h4>
+      <p class="txt" data-en="A monthly subscription including reports, alerts and queries.">Abono mensual que incluye reportes, alertas y consultas.</p>
+      <h4 data-en="Who it is for">Para quién es</h4>
+      <p class="txt" data-en="Companies that want an ongoing economic view without building an in-house team.">Empresas que quieren una mirada económica permanente sin armar un área propia.</p>
+      <button type="button" class="btn btn-accent" data-svc-contact="Inteligencia económica para empresas" data-en="I want to know more">Quiero saber más</button>
+    </article>
+  </div>
+</div>
 
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal">
@@ -1465,7 +1563,7 @@ AQ.set(AQ.lang,false);
   function openModal(topic){
     document.getElementById('modalTopic').value = topic;
     const en = window.AQ && AQ.lang === 'en';
-    const TOPICS_EN = {'Estrategia de triple impacto (B-Impact)':'Triple-impact strategy (B-Impact)','Alternativas de financiamiento':'Financing alternatives','Contacto general':'General contact'};
+    const TOPICS_EN = {'Estrategia de triple impacto (B-Impact)':'Triple-impact strategy (B-Impact)','Alternativas de financiamiento':'Financing alternatives','Contacto general':'General contact','Análisis económico y sectorial':'Economic and sector analysis','Evaluación de proyectos de inversión':'Investment project evaluation','Proyecciones y escenarios':'Projections and scenarios','Inteligencia económica para empresas':'Economic intelligence for businesses'};
     document.getElementById('modalTitle').textContent = topic === 'Contacto general'
       ? (en ? 'Contact us' : 'Contactanos')
       : (en ? 'I want to know more: ' + (TOPICS_EN[topic] || topic) : 'Quiero saber más: ' + topic);
@@ -1477,6 +1575,30 @@ AQ.set(AQ.lang,false);
   document.getElementById('modalOverlay').addEventListener('click', (e) => {
     if(e.target.id === 'modalOverlay') closeModal();
   });
+
+  (function(){
+    var ov = document.getElementById('svcOverlay'), last = null;
+    function open(n){
+      ov.querySelectorAll('.svc-panel').forEach(function(p){ p.hidden = p.getAttribute('data-svc') !== String(n); });
+      ov.querySelector('.svc-modal').setAttribute('aria-labelledby', 'svcTitle' + n);
+      ov.classList.add('open');
+      ov.querySelector('.svc-modal').scrollTop = 0;
+      document.getElementById('svcClose').focus();
+    }
+    function close(){ ov.classList.remove('open'); if(last) last.focus(); }
+    document.querySelectorAll('.service[data-svc]').forEach(function(c){
+      c.addEventListener('click', function(){ last = c; open(c.getAttribute('data-svc')); });
+      c.addEventListener('keydown', function(e){
+        if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); last = c; open(c.getAttribute('data-svc')); }
+      });
+    });
+    document.getElementById('svcClose').addEventListener('click', close);
+    ov.addEventListener('click', function(e){ if(e.target === ov) close(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && ov.classList.contains('open')) close(); });
+    ov.querySelectorAll('[data-svc-contact]').forEach(function(b){
+      b.addEventListener('click', function(){ ov.classList.remove('open'); openModal(b.getAttribute('data-svc-contact')); });
+    });
+  })();
   const FORM_TO = 'info@aqsiona.com';
   const NEWSLETTER_TO = 'newsletter@aqsiona.com';
   const CONTACT_MAIL = 'info@aqsiona.com';
