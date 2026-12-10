@@ -1,0 +1,29 @@
+name: Mantener activo Supabase
+
+# Supabase pausa los proyectos del plan gratuito si pasan 7 días casi sin
+# consultas a la base. Esta tarea lee una fila de la tabla "keepalive"
+# los lunes y los jueves para que el login del sitio no se pause.
+on:
+  schedule:
+    - cron: "0 12 * * 1,4"   # lunes y jueves, 12:00 UTC (9:00 en Argentina)
+  workflow_dispatch:          # permite ejecutarla a mano desde la pestaña Actions
+
+permissions:
+  contents: read
+
+jobs:
+  consultar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Consultar la tabla keepalive
+        env:
+          SUPABASE_URL: https://swshjvpdmhoglanjazjn.supabase.co
+          # Clave publicable: es la misma que ya usa el sitio en aqsiona-auth.js
+          SUPABASE_KEY: sb_publishable_ulXMSk8S8gb137qEd0FHoQ_jZfDISl8
+        run: |
+          curl -fsS --retry 3 --retry-delay 10 \
+            "$SUPABASE_URL/rest/v1/keepalive?select=id&limit=1" \
+            -H "apikey: $SUPABASE_KEY"
+          echo
+          echo "Supabase respondió bien."
