@@ -1,5 +1,223 @@
 [
  {
+  "id": "arg261214",
+  "section": "ar",
+  "date": "2026-12-14",
+  "min": 4,
+  "es": {
+   "cat": "Tipo de cambio",
+   "title": "El dólar marca récord nominal, pero está más barato que en enero",
+   "summary": "El mayorista cerró en $1.629, su máximo del año, aunque subió 11,8% contra una inflación de 26,3% hasta octubre. Qué implica para exportadores, importadores y la planificación de 2027.",
+   "blocks": [
+    [
+     "p",
+     "El viernes 11 de diciembre, el dólar mayorista de referencia del Banco Central (Comunicación A 3500) cerró en **$1.629,14**, su valor nominal más alto de 2026. El titular parece alarmante, pero el dato importante es otro: aun en máximos, el dólar sigue siendo más barato que a comienzos de año si se lo mide contra la suba de los precios internos."
+    ],
+    [
+     "h",
+     "Los números"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicador",
+       "Valor",
+       "Lectura"
+      ],
+      "rows": [
+       [
+        "Dólar mayorista (11-dic)",
+        "$1.629,14",
+        "Máximo nominal de 2026"
+       ],
+       [
+        "Variación en 2026",
+        "+11,8%",
+        "Desde $1.457 a fin de 2025"
+       ],
+       [
+        "Variación interanual",
+        "+13,2%",
+        "Desde $1.439 el 11-dic-2025"
+       ],
+       [
+        "Variación en el último mes",
+        "+5,2%",
+        "Desde $1.547,91 el 11-nov"
+       ],
+       [
+        "Inflación acumulada ene–oct",
+        "26,3%",
+        "INDEC; interanual de octubre: 33,1%"
+       ],
+       [
+        "Techo de la banda cambiaria",
+        "$2.004,54",
+        "El mayorista está 23% por debajo"
+       ],
+       [
+        "Brecha con el contado con liquidación",
+        "8,3%",
+        "CCL a $1.763,76"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "El atraso que no se ve en el titular"
+    ],
+    [
+     "p",
+     "En lo que va del año, el dólar mayorista subió 11,8%. En el mismo período, solo hasta octubre, los precios al consumidor aumentaron 26,3%. Si la inflación de noviembre se ubica en 1,8%, como espera el Relevamiento de Expectativas de Mercado (REM) del Banco Central, el acumulado del año llegaría a 28,6% y el dólar quedaría **alrededor de 13% más barato en términos reales** que a fines de 2025."
+    ],
+    [
+     "p",
+     "La comparación interanual cuenta lo mismo: el dólar está 13,2% por encima de hace un año, mientras que la inflación interanual de octubre fue de 33,1%. Dicho de otro modo, con los dólares de un exportador hoy se compran bastante menos bienes y servicios en pesos que hace doce meses."
+    ],
+    [
+     "h",
+     "El último mes, la excepción"
+    ],
+    [
+     "p",
+     "El último mes muestra un cambio de ritmo. Entre el 11 de noviembre y el 11 de diciembre, el mayorista subió 5,2%, más del doble de la inflación mensual reciente (2,2% en octubre). Eso recorta una parte del atraso, pero no lo revierte. Además, el dólar ya superó el promedio de $1.616 que los analistas del REM esperaban para todo diciembre."
+    ],
+    [
+     "p",
+     "El contexto financiero acompaña con cautela: el riesgo país cerró el viernes en 940 puntos y la brecha con el contado con liquidación ronda el 8%. El techo de la banda, en $2.004,54, sigue lejos, por lo que el Banco Central no está obligado a intervenir vendiendo reservas."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "Un récord nominal no es lo mismo que un dólar caro. Para los exportadores y las economías regionales, el tipo de cambio real de 2026 sigue siendo exigente: los costos en pesos crecieron mucho más rápido que el precio de la divisa. Para los importadores y quienes tienen deudas en dólares, en cambio, el contexto todavía es favorable."
+    ],
+    [
+     "p",
+     "Para planificar 2027, conviene trabajar con escenarios y no con un único valor. El REM proyecta un dólar promedio de $2.028 para diciembre de 2027, casi 25% por encima del nivel actual. Si la inflación de 2027 se parece a la de este año, ese escenario apenas mantendría el tipo de cambio real; si la inflación baja, implicaría una mejora de competitividad."
+    ],
+    [
+     "p",
+     "El próximo dato clave llega el martes 15 de diciembre, cuando el INDEC publique la inflación de noviembre. Un número por debajo de 2% reduciría el atraso del último año; uno por encima lo profundizaría."
+    ],
+    [
+     "p",
+     "Fuentes: BCRA (tipo de cambio de referencia Com. A 3500 y REM de noviembre, publicado el 4 de diciembre); INDEC (IPC de octubre de 2026); Rava Bursátil (cierres de diciembre de 2025); Infobae (cotizaciones, banda y riesgo país al 11 de diciembre). Cálculos propios."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Exchange rate",
+   "title": "The dollar hits a nominal record, but it is cheaper than in January",
+   "summary": "The wholesale rate closed at ARS 1,629, its high for the year, yet it rose 11.8% against 26.3% inflation through October. What it means for exporters, importers and 2027 planning.",
+   "blocks": [
+    [
+     "p",
+     "On Friday, December 11, the Central Bank's wholesale reference dollar (Communication A 3500) closed at **ARS 1,629.14**, its highest nominal level of 2026. The headline sounds alarming, but the key point is a different one: even at a record, the dollar is still cheaper than at the start of the year once measured against domestic price increases."
+    ],
+    [
+     "h",
+     "The numbers"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicator",
+       "Value",
+       "Reading"
+      ],
+      "rows": [
+       [
+        "Wholesale dollar (Dec 11)",
+        "ARS 1,629.14",
+        "Nominal high for 2026"
+       ],
+       [
+        "Change in 2026",
+        "+11.8%",
+        "From ARS 1,457 at end-2025"
+       ],
+       [
+        "Year-on-year change",
+        "+13.2%",
+        "From ARS 1,439 on Dec 11, 2025"
+       ],
+       [
+        "Change over the past month",
+        "+5.2%",
+        "From ARS 1,547.91 on Nov 11"
+       ],
+       [
+        "Cumulative inflation Jan–Oct",
+        "26.3%",
+        "INDEC; October year-on-year: 33.1%"
+       ],
+       [
+        "Top of the FX band",
+        "ARS 2,004.54",
+        "Wholesale rate is 23% below it"
+       ],
+       [
+        "Gap with the blue-chip swap rate",
+        "8.3%",
+        "CCL at ARS 1,763.76"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "The overvaluation the headline hides"
+    ],
+    [
+     "p",
+     "So far this year, the wholesale dollar has risen 11.8%. Over the same period, through October alone, consumer prices rose 26.3%. If November inflation comes in at 1.8%, as the Central Bank's Market Expectations Survey (REM) expects, the year's cumulative figure would reach 28.6% and the dollar would be **about 13% cheaper in real terms** than at the end of 2025."
+    ],
+    [
+     "p",
+     "The year-on-year comparison tells the same story: the dollar is 13.2% above its level a year ago, while October's year-on-year inflation was 33.1%. In other words, an exporter's dollars buy considerably fewer goods and services in pesos than they did twelve months ago."
+    ],
+    [
+     "h",
+     "The past month, the exception"
+    ],
+    [
+     "p",
+     "The past month shows a change of pace. Between November 11 and December 11, the wholesale rate rose 5.2%, more than twice recent monthly inflation (2.2% in October). That trims part of the real appreciation, but does not reverse it. The dollar has also already exceeded the ARS 1,616 average that REM analysts expected for all of December."
+    ],
+    [
+     "p",
+     "The financial backdrop calls for caution: country risk closed Friday at 940 points and the gap with the blue-chip swap rate is around 8%. The top of the band, at ARS 2,004.54, remains far away, so the Central Bank is not required to sell reserves."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "A nominal record is not the same as an expensive dollar. For exporters and regional economies, the 2026 real exchange rate remains demanding: peso costs grew much faster than the price of foreign currency. For importers and those with dollar debts, by contrast, conditions are still favorable."
+    ],
+    [
+     "p",
+     "For 2027 planning, it is better to work with scenarios than with a single value. The REM projects an average dollar of ARS 2,028 for December 2027, almost 25% above the current level. If 2027 inflation resembles this year's, that scenario would barely hold the real exchange rate steady; if inflation falls, it would mean a gain in competitiveness."
+    ],
+    [
+     "p",
+     "The next key data point arrives on Tuesday, December 15, when INDEC publishes November inflation. A figure below 2% would narrow the past year's real appreciation; one above it would deepen it."
+    ],
+    [
+     "p",
+     "Sources: BCRA (A 3500 reference exchange rate and November REM, published December 4); INDEC (October 2026 CPI); Rava Bursátil (December 2025 closes); Infobae (quotes, band and country risk as of December 11). Aqsiona calculations."
+    ]
+   ]
+  }
+ },
+ {
   "id": "int2612a",
   "section": "intl",
   "date": "2026-12-10",
