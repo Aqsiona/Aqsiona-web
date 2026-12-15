@@ -13,7 +13,7 @@ Uso:  python scripts/build_insights.py [index.html] [insights/articulos.json]
 PLANTILLA PARA ARTÍCULOS NUEVOS: "Research Briefing" (modelo: arg261214b).
   Campos: id, section, date, min, "tpl": "briefing", y "es" / "en" con
   cat, eyebrow ("TEMA / PAÍS / DD.MM.AAAA"), title, summary (bajada) y blocks.
-  El encabezado (logo como "A" + qsiona / INSIGHTS) y el pie se agregan solos.
+  El encabezado (logo como "A" + qsiona, y debajo "El cambio no espera") y el pie se agregan solos.
   Bloques, en el orden habitual:
     ["split", {"text": [párrafos], "title": "HALLAZGOS CLAVE", "metrics": [[dato, etiqueta] x3]}]
     ["h", título]  ["p", párrafo, admite **negrita**]  ["formula", texto]  ["cap", nota o fuente]

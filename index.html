@@ -362,11 +362,12 @@
   .rb-head,.rb-foot{display:none;}
   .reader.briefing{--rb:#E46315;--rb-ink:#191B1C;--rb-h:Calibri,Carlito,'Inter',sans-serif;--rb-m:'DejaVu Sans Mono','IBM Plex Mono',monospace;font-family:'Inter',var(--sans);}
   .briefing .reader-panel{background:#fff;max-width:860px;color:var(--rb-ink);}
-  .briefing .rb-head{display:flex;align-items:center;gap:12px;border-bottom:1px solid #D5D5D3;padding-bottom:14px;font-family:var(--rb-m);font-size:12px;color:#5B5A57;}
+  .briefing .rb-head{display:grid;grid-template-columns:auto 1fr;align-items:center;justify-items:start;gap:7px 12px;border-bottom:1px solid #D5D5D3;padding-bottom:14px;font-family:var(--rb-m);font-size:12px;color:#5B5A57;}
   .rb-head .rb-word{display:flex;align-items:flex-end;gap:2px;margin:0;padding:0;}
   .rb-head img{height:30px;width:auto;display:block;}
   .rb-head b{font:700 28px/30px 'Inter',var(--sans);color:var(--rb-ink);position:relative;top:4px;}
-  .rb-head i{font-style:normal;font-weight:700;color:#C24E0A;white-space:nowrap;}
+  .rb-head em{grid-area:2/1;font:600 11px/1.1 'Inter',var(--sans);letter-spacing:.04em;text-transform:uppercase;color:#C24E0A;white-space:nowrap;}
+  .rb-head>span:last-child{grid-area:1/2/span 2/auto;}
   .rb-head span{margin-left:auto;padding-right:16px;white-space:nowrap;}
   .briefing .reader-close{margin:-28px -44px 0 0;}
   .briefing .cat{background:none;padding:0;margin-top:20px;color:#C24E0A;font-family:var(--rb-m);font-size:13px;font-weight:700;letter-spacing:0;word-spacing:.5em;}
@@ -405,7 +406,6 @@
     .rb-cols>div:first-child{padding-right:0;}
     .briefing .reader-close{margin:-20px -14px 0 8px;}
     .rb-head>span:last-child{display:none;}
-    .briefing .rb-head{gap:8px;}
     .rb-head img{height:26px;}
     .rb-head b{font-size:24px;line-height:26px;top:3px;}
     .briefing .body p.rb-formula,.briefing .body p.rb-quote{margin-left:0;}
@@ -1926,7 +1926,7 @@ header.is-scrolled{box-shadow:0 8px 24px -16px rgba(11,11,13,0.45);background:rg
 <div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
   <div class="reader-panel" id="readerPanel">
     <button class="reader-close" id="readerClose" type="button" aria-label="Cerrar" data-en-aria="Close">&times;</button>
-    <div class="rb-head"><span class="rb-word" role="img" aria-label="Aqsiona"><img id="rbLogo" alt=""><b>qsiona</b></span><i>/ INSIGHTS</i><span>RESEARCH BRIEFING</span></div>
+    <div class="rb-head"><span class="rb-word" role="img" aria-label="Aqsiona"><img id="rbLogo" alt=""><b>qsiona</b></span><em data-en="Change doesn&#x27;t wait">El cambio no espera</em><span>RESEARCH BRIEFING</span></div>
     <span class="cat" id="readerCat"></span>
     <h1 id="readerTitle"></h1>
     <div class="byline" id="readerBy"></div>
