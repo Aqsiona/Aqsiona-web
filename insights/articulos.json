@@ -1,5 +1,554 @@
 [
  {
+  "id": "arg261214b",
+  "section": "ar",
+  "date": "2026-12-14",
+  "min": 6,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Inversión",
+   "eyebrow": "INVERSIÓN / ARGENTINA / 14.12.2026",
+   "title": "Riesgo país e inversión: cuando un proyecto rentable deja de crear valor",
+   "summary": "El incremento del riesgo país no solo encarece el financiamiento: también modifica las condiciones de viabilidad económica de los proyectos y condiciona las decisiones estratégicas empresariales.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El riesgo país argentino cerró el lunes 14 de diciembre en 971 puntos básicos, 31 puntos por encima del cierre del viernes anterior. El 10 de julio de 2026, este indicador se ubicaba en 402 puntos básicos, lo que representa un incremento del 141,5% en poco más de cinco meses.",
+       "Para una empresa que evalúa una inversión, este incremento de 569 puntos básicos no constituye simplemente una noticia financiera. Implica un deterioro de las condiciones bajo las cuales se asigna el capital, incrementando la rentabilidad mínima exigida a los proyectos de inversión.",
+       "En este contexto, un proyecto económicamente viable hace cinco meses podría dejar de serlo en la actualidad, aun cuando sus proyecciones de ingresos, costos y niveles de producción permanezcan inalteradas."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "971 p.b.",
+        "Riesgo país al 14/12"
+       ],
+       [
+        "618 p.b.",
+        "Umbral de equilibrio"
+       ],
+       [
+        "US$ 131.093",
+        "Reducción del VAN"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "Del riesgo país a la tasa de descuento"
+    ],
+    [
+     "p",
+     "La tasa de descuento representa el costo de oportunidad del capital y refleja el rendimiento mínimo exigido a una inversión en función de los riesgos asumidos. Una aproximación simplificada al costo del capital propio en dólares considera tres componentes:"
+    ],
+    [
+     "p",
+     "Tasa de referencia libre de riesgo (4,86%): rendimiento del bono del Tesoro de Estados Unidos a diez años, al 14 de diciembre de 2026."
+    ],
+    [
+     "p",
+     "Prima de riesgo de mercado maduro (4,20%): estimación de Aswath Damodaran correspondiente a julio de 2026."
+    ],
+    [
+     "p",
+     "Prima de riesgo país: se utiliza el diferencial soberano como aproximación a la exposición del proyecto al riesgo país."
+    ],
+    [
+     "formula",
+     "Tasa de descuento (%) = 4,86 + 4,20 + riesgo país / 100"
+    ],
+    [
+     "cap",
+     "En la expresión, el riesgo país se introduce en puntos básicos y la tasa resultante se expresa en porcentaje."
+    ],
+    [
+     "p",
+     "El modelo supone una beta igual a uno, financiamiento exclusivamente con capital propio y exposición a la totalidad del diferencial soberano. La tasa de descuento pasa del 13,08% al 18,77%. Para aislar el efecto del riesgo país, se mantienen constantes los otros componentes y la tasa de cada escenario durante todo el horizonte de evaluación."
+    ],
+    [
+     "h",
+     "Un mismo proyecto, diferentes resultados económicos"
+    ],
+    [
+     "p",
+     "Consideremos un proyecto hipotético con una inversión inicial de US$ 1.000.000, flujos netos de fondos de US$ 300.000 al final de cada año durante cinco años y valor residual nulo. Su tasa interna de retorno (TIR) es del 15,24%."
+    ],
+    [
+     "p",
+     "La TIR refleja la rentabilidad de los flujos del proyecto y permanece constante mientras estos no se modifiquen. En cambio, el valor actual neto (VAN), que mide la capacidad de generar valor por encima del rendimiento exigido al capital, resulta sensible a las variaciones de la tasa de descuento."
+    ],
+    [
+     "ex",
+     "TABLA 1. SENSIBILIDAD DEL VAN ANTE VARIACIONES DEL RIESGO PAÍS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Riesgo país (p.b.)",
+       "Tasa de descuento",
+       "VAN del proyecto"
+      ],
+      "rows": [
+       [
+        "402 (10 de julio)",
+        "13,08%",
+        "+US$ 53.113"
+       ],
+       [
+        "500",
+        "14,06%",
+        "+US$ 28.441"
+       ],
+       [
+        "618 (equilibrio aprox.)",
+        "15,24%",
+        "≈ US$ 0¹"
+       ],
+       [
+        "750",
+        "16,56%",
+        "−US$ 30.408"
+       ],
+       [
+        "971 (14 de diciembre)",
+        "18,77%",
+        "−US$ 77.980"
+       ],
+       [
+        "1.094 (24 de noviembre)",
+        "20,00%",
+        "−US$ 102.816"
+       ]
+      ],
+      "bold": [
+       2
+      ],
+      "hot": [
+       4
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, elaboración propia. ¹ El equilibrio exacto es de 617,82 p.b.; con 618 p.b., el VAN es de −US$ 42 por efecto del redondeo."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. SENSIBILIDAD DEL VAN"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261214b-1-es.png",
+      "alt": "Línea descendente: el VAN pasa de +53,1 mil dólares con 402 p.b. a −102,8 mil con 1.094 p.b.; cruza cero cerca de 618 p.b."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, elaboración propia."
+    ],
+    [
+     "p",
+     "El proyecto genera valor hasta un riesgo país de aproximadamente 618 puntos básicos. Entre los escenarios de julio y diciembre, el VAN se reduce en US$ 131.093, equivalente al 13,1% de la inversión inicial, sin modificar las condiciones operativas."
+    ],
+    [
+     "p",
+     "Para recuperar su viabilidad económica con un riesgo país de 971 puntos básicos, el proyecto debería generar flujos netos anuales de US$ 325.372, un 8,5% más que los originalmente proyectados."
+    ],
+    [
+     "h",
+     "El horizonte temporal como amplificador del riesgo"
+    ],
+    [
+     "p",
+     "La sensibilidad del valor económico de un proyecto ante cambios en la tasa de descuento depende, entre otros factores, de la distribución temporal de sus flujos de fondos."
+    ],
+    [
+     "p",
+     "Consideremos un segundo proyecto con una inversión inicial de US$ 1 millón y un horizonte de diez años. Sus flujos anuales constantes se calibran en aproximadamente US$ 194.699, de modo que presente el mismo VAN inicial que el proyecto de cinco años."
+    ],
+    [
+     "p",
+     "Ante el incremento del riesgo país de 402 a 971 puntos básicos, su VAN pasaría de US$ 53.113 a −US$ 148.422. La reducción de valor económico sería de US$ 201.535, frente a los US$ 131.093 del proyecto de menor duración."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. IMPACTO SEGÚN EL HORIZONTE DE INVERSIÓN"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261214b-2-es.png",
+      "alt": "Barras: con 402 p.b. ambos proyectos tienen un VAN de +53,1 mil dólares; con 971 p.b. el de 5 años cae a −78,0 mil y el de 10 años a −148,4 mil."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, elaboración propia. Flujos anuales constantes; valor residual nulo."
+    ],
+    [
+     "p",
+     "Esta mayor sensibilidad resulta particularmente relevante para sectores intensivos en capital, como la minería, la energía, la infraestructura y determinadas actividades industriales, cuyos proyectos presentan elevados desembolsos iniciales y períodos prolongados de recuperación de la inversión."
+    ],
+    [
+     "p",
+     "Cuanto más alejados en el tiempo se encuentren los flujos de fondos, mayor será, en términos generales y manteniendo constantes las demás condiciones, el impacto de un incremento en la tasa de descuento sobre su valor presente."
+    ],
+    [
+     "h",
+     "El impacto sobre el financiamiento empresarial"
+    ],
+    [
+     "p",
+     "El aumento del riesgo país también puede afectar el acceso al financiamiento, tanto en términos de disponibilidad de capital como de tasas de interés, plazos y garantías exigidas. Las colocaciones de deuda de empresas y provincias argentinas pasaron de más de US$ 1.000 millones en octubre a aproximadamente US$ 200 millones en noviembre de 2026, una contracción superior al 80%."
+    ],
+    [
+     "p",
+     "Si bien esta evolución responde a múltiples factores, el aumento del riesgo soberano puede contribuir a restringir el crédito y elevar su costo. Para las PyMEs, el impacto puede transmitirse indirectamente a través de restricciones crediticias, menores plazos de financiamiento, postergación de inversiones de grandes empresas y cambios en las condiciones comerciales de sus cadenas de valor."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona: incorporar el riesgo a la estrategia empresarial"
+    ],
+    [
+     "p",
+     "Un riesgo país elevado no implica necesariamente que las empresas deban detener sus inversiones. Implica fortalecer los procesos de evaluación económica, gestión de riesgos y planificación estratégica. Cinco interrogantes resultan fundamentales antes de comprometer recursos:"
+    ],
+    [
+     "cols",
+     [
+      [
+       [
+        "1. ¿Cuál es el riesgo país de equilibrio del proyecto?",
+        "Identificar el umbral a partir del cual el VAN se vuelve negativo permite determinar el margen de tolerancia frente a un deterioro del contexto macroeconómico."
+       ],
+       [
+        "2. ¿Qué capacidad tiene el proyecto para absorber un mayor costo del capital?",
+        "Evaluar escenarios alternativos de ingresos, costos, productividad y niveles de inversión permite identificar las variables sobre las cuales la empresa puede intervenir para preservar la generación de valor."
+       ],
+       [
+        "3. ¿Es posible estructurar la inversión por etapas?",
+        "La ejecución gradual puede reducir la exposición inicial del capital y preservar la flexibilidad para expandir, postergar o redimensionar el proyecto."
+       ]
+      ],
+      [
+       [
+        "4. ¿Cuál es la exposición efectiva del proyecto al riesgo país?",
+        "El riesgo soberano no afecta de manera homogénea a todas las actividades. Una empresa exportadora con ingresos en dólares puede presentar una exposición diferente a la de una empresa orientada al mercado interno. Incorporar todo el diferencial soberano es un supuesto simplificador: no equivale necesariamente a la prima de riesgo país del capital propio."
+       ],
+       [
+        "5. ¿Cómo impacta la estructura de financiamiento sobre la viabilidad económica?",
+        "La combinación de capital propio y deuda, las monedas, los plazos y las tasas de interés pueden modificar el costo promedio ponderado del capital (WACC). Su estimación resulta fundamental cuando existen distintas fuentes de financiamiento."
+       ]
+      ]
+     ]
+    ],
+    [
+     "h",
+     "De la información macroeconómica a la decisión empresarial"
+    ],
+    [
+     "p",
+     "El riesgo país es una variable del entorno macroeconómico capaz de modificar la valoración de los activos, las condiciones de financiamiento y las decisiones de asignación de capital. En economías caracterizadas por la incertidumbre y la volatilidad, la evaluación de inversiones debe concebirse como un proceso dinámico de análisis, actualización y construcción de escenarios."
+    ],
+    [
+     "quote",
+     "La pregunta estratégica no es solamente cuánto puede rendir una inversión, sino cuán robusta es su capacidad de generar valor frente a diferentes escenarios económicos."
+    ],
+    [
+     "p",
+     "En Aqsiona integramos el análisis macroeconómico, la evaluación económica de proyectos y el análisis de riesgos para transformar la información económica en herramientas concretas para la toma de decisiones empresariales."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "Fuentes y referencias metodológicas. J.P. Morgan (EMBI, serie histórica de riesgo país, publicada por Ámbito); U.S. Department of the Treasury (Daily Treasury Par Yield Curve Rates, 14/12/2026); Damodaran, A. (2026), prima de riesgo de mercado maduro, julio de 2026; Diario Neuquino e Infobae (emisiones de deuda corporativa y provincial). Elaboración y cálculos propios de Aqsiona.",
+      "Los proyectos son hipotéticos y tienen fines ilustrativos. Las tasas representan escenarios comparativos, no estimaciones históricas completas del costo de capital. El análisis no constituye una recomendación de inversión."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Investment",
+   "eyebrow": "INVESTMENT / ARGENTINA / 12.14.2026",
+   "title": "Country risk and investment: when a profitable project stops creating value",
+   "summary": "Rising country risk does not only make financing more expensive: it also changes the conditions for projects' economic viability and shapes companies' strategic decisions.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Argentina's country risk closed on Monday, December 14 at 971 basis points, 31 points above the previous Friday's close. On July 10, 2026, the indicator stood at 402 basis points, which represents an increase of 141.5% in just over five months.",
+       "For a company evaluating an investment, this 569-basis-point increase is not simply a piece of financial news. It implies a deterioration in the conditions under which capital is allocated, raising the minimum return required of investment projects.",
+       "In this context, a project that was economically viable five months ago might no longer be so today, even if its projected revenues, costs and production levels remain unchanged."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "971 bps",
+        "Country risk on Dec 14"
+       ],
+       [
+        "618 bps",
+        "Break-even threshold"
+       ],
+       [
+        "US$ 131,093",
+        "Reduction in NPV"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "From country risk to the discount rate"
+    ],
+    [
+     "p",
+     "The discount rate represents the opportunity cost of capital and reflects the minimum return required of an investment given the risks assumed. A simplified approximation to the cost of equity in dollars considers three components:"
+    ],
+    [
+     "p",
+     "Risk-free reference rate (4.86%): yield on the ten-year United States Treasury bond as of December 14, 2026."
+    ],
+    [
+     "p",
+     "Mature market risk premium (4.20%): Aswath Damodaran's estimate for July 2026."
+    ],
+    [
+     "p",
+     "Country risk premium: the sovereign spread is used as an approximation of the project's exposure to country risk."
+    ],
+    [
+     "formula",
+     "Discount rate (%) = 4.86 + 4.20 + country risk / 100"
+    ],
+    [
+     "cap",
+     "In the expression, country risk is entered in basis points and the resulting rate is expressed as a percentage."
+    ],
+    [
+     "p",
+     "The model assumes a beta equal to one, financing exclusively with equity and exposure to the full sovereign spread. The discount rate rises from 13.08% to 18.77%. To isolate the effect of country risk, the other components and each scenario's rate are held constant over the entire evaluation horizon."
+    ],
+    [
+     "h",
+     "One project, different economic results"
+    ],
+    [
+     "p",
+     "Consider a hypothetical project with an initial investment of US$ 1,000,000, net cash flows of US$ 300,000 at the end of each year for five years and zero residual value. Its internal rate of return (IRR) is 15.24%."
+    ],
+    [
+     "p",
+     "The IRR reflects the profitability of the project's cash flows and remains constant as long as they do not change. By contrast, net present value (NPV), which measures the ability to generate value above the return required on capital, is sensitive to changes in the discount rate."
+    ],
+    [
+     "ex",
+     "TABLE 1. NPV SENSITIVITY TO CHANGES IN COUNTRY RISK"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Country risk (bps)",
+       "Discount rate",
+       "Project NPV"
+      ],
+      "rows": [
+       [
+        "402 (July 10)",
+        "13.08%",
+        "+US$ 53,113"
+       ],
+       [
+        "500",
+        "14.06%",
+        "+US$ 28,441"
+       ],
+       [
+        "618 (approx. break-even)",
+        "15.24%",
+        "≈ US$ 0¹"
+       ],
+       [
+        "750",
+        "16.56%",
+        "−US$ 30,408"
+       ],
+       [
+        "971 (December 14)",
+        "18.77%",
+        "−US$ 77,980"
+       ],
+       [
+        "1,094 (November 24)",
+        "20.00%",
+        "−US$ 102,816"
+       ]
+      ],
+      "bold": [
+       2
+      ],
+      "hot": [
+       4
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, own calculations. ¹ The exact break-even is 617.82 bps; at 618 bps, the NPV is −US$ 42 due to rounding."
+    ],
+    [
+     "ex",
+     "CHART 1. NPV SENSITIVITY"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261214b-1-en.png",
+      "alt": "Downward line: NPV goes from +53.1 thousand dollars at 402 bps to −102.8 thousand at 1,094 bps, crossing zero near 618 bps."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, own calculations."
+    ],
+    [
+     "p",
+     "The project generates value up to a country risk of approximately 618 basis points. Between the July and December scenarios, NPV falls by US$ 131,093, equivalent to 13.1% of the initial investment, with no change in operating conditions."
+    ],
+    [
+     "p",
+     "To recover its economic viability with country risk at 971 basis points, the project would need to generate annual net cash flows of US$ 325,372, 8.5% more than originally projected."
+    ],
+    [
+     "h",
+     "The time horizon as a risk amplifier"
+    ],
+    [
+     "p",
+     "The sensitivity of a project's economic value to changes in the discount rate depends, among other factors, on how its cash flows are distributed over time."
+    ],
+    [
+     "p",
+     "Consider a second project with an initial investment of US$ 1 million and a ten-year horizon. Its constant annual cash flows are calibrated at approximately US$ 194,699, so that it has the same initial NPV as the five-year project."
+    ],
+    [
+     "p",
+     "With country risk rising from 402 to 971 basis points, its NPV would go from US$ 53,113 to −US$ 148,422. The reduction in economic value would be US$ 201,535, compared with US$ 131,093 for the shorter project."
+    ],
+    [
+     "ex",
+     "CHART 2. IMPACT BY INVESTMENT HORIZON"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261214b-2-en.png",
+      "alt": "Bars: at 402 bps both projects have an NPV of +53.1 thousand dollars; at 971 bps the 5-year project falls to −78.0 thousand and the 10-year project to −148.4 thousand."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, own calculations. Constant annual cash flows; zero residual value."
+    ],
+    [
+     "p",
+     "This greater sensitivity is particularly relevant for capital-intensive sectors such as mining, energy, infrastructure and certain industrial activities, whose projects involve high upfront outlays and long investment recovery periods."
+    ],
+    [
+     "p",
+     "The further away in time the cash flows are, the greater, in general terms and holding all other conditions constant, the impact of a higher discount rate on their present value."
+    ],
+    [
+     "h",
+     "The impact on corporate financing"
+    ],
+    [
+     "p",
+     "Rising country risk can also affect access to financing, in terms of both capital availability and the interest rates, maturities and guarantees required. Debt placements by Argentine companies and provinces went from more than US$ 1,000 million in October to approximately US$ 200 million in November 2026, a contraction of more than 80%."
+    ],
+    [
+     "p",
+     "Although this trend responds to multiple factors, higher sovereign risk can contribute to restricting credit and raising its cost. For SMEs, the impact can be transmitted indirectly through credit restrictions, shorter financing terms, postponed investments by large companies and changes in the commercial conditions of their value chains."
+    ],
+    [
+     "h",
+     "Aqsiona's take: building risk into corporate strategy"
+    ],
+    [
+     "p",
+     "High country risk does not necessarily mean that companies should halt their investments. It means strengthening the processes of economic evaluation, risk management and strategic planning. Five questions are fundamental before committing resources:"
+    ],
+    [
+     "cols",
+     [
+      [
+       [
+        "1. What is the project's break-even country risk?",
+        "Identifying the threshold beyond which NPV turns negative makes it possible to determine the margin of tolerance to a deterioration in the macroeconomic context."
+       ],
+       [
+        "2. How much capacity does the project have to absorb a higher cost of capital?",
+        "Evaluating alternative scenarios for revenues, costs, productivity and investment levels makes it possible to identify the variables on which the company can act to preserve value creation."
+       ],
+       [
+        "3. Can the investment be structured in stages?",
+        "Gradual execution can reduce the initial exposure of capital and preserve the flexibility to expand, postpone or resize the project."
+       ]
+      ],
+      [
+       [
+        "4. What is the project's effective exposure to country risk?",
+        "Sovereign risk does not affect all activities uniformly. An exporting company with dollar revenues may have a different exposure from that of a company focused on the domestic market. Including the full sovereign spread is a simplifying assumption: it is not necessarily equivalent to the country risk premium on equity."
+       ],
+       [
+        "5. How does the financing structure affect economic viability?",
+        "The combination of equity and debt, currencies, maturities and interest rates can change the weighted average cost of capital (WACC). Estimating it is essential when there are different sources of financing."
+       ]
+      ]
+     ]
+    ],
+    [
+     "h",
+     "From macroeconomic information to business decisions"
+    ],
+    [
+     "p",
+     "Country risk is a variable of the macroeconomic environment capable of changing asset valuations, financing conditions and capital allocation decisions. In economies characterized by uncertainty and volatility, investment evaluation must be conceived as a dynamic process of analysis, updating and scenario building."
+    ],
+    [
+     "quote",
+     "The strategic question is not only how much an investment can yield, but how robust its capacity to generate value is under different economic scenarios."
+    ],
+    [
+     "p",
+     "At Aqsiona we integrate macroeconomic analysis, economic project evaluation and risk analysis to turn economic information into concrete tools for business decision-making."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "Sources and methodological references. J.P. Morgan (EMBI, historical country risk series, published by Ámbito); U.S. Department of the Treasury (Daily Treasury Par Yield Curve Rates, 12/14/2026); Damodaran, A. (2026), mature market risk premium, July 2026; Diario Neuquino and Infobae (corporate and provincial debt issuance). Aqsiona's own elaboration and calculations.",
+      "The projects are hypothetical and for illustrative purposes. The rates represent comparative scenarios, not complete historical estimates of the cost of capital. The analysis does not constitute an investment recommendation."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261214",
   "section": "ar",
   "date": "2026-12-14",

@@ -9,6 +9,20 @@ Uso:  python scripts/build_insights.py [index.html] [insights/articulos.json]
   y se pueden abrir desde el botón "Ver anteriores" de cada sección.
 - Para publicar un informe nuevo: agregarlo al principio del JSON (con su
   fecha) y volver a correr este script.
+
+PLANTILLA PARA ARTÍCULOS NUEVOS: "Research Briefing" (modelo: arg261214b).
+  Campos: id, section, date, min, "tpl": "briefing", y "es" / "en" con
+  cat, eyebrow ("TEMA / PAÍS / DD.MM.AAAA"), title, summary (bajada) y blocks.
+  El encabezado (logo + aqsiona / INSIGHTS) y el pie se agregan solos.
+  Bloques, en el orden habitual:
+    ["split", {"text": [párrafos], "title": "HALLAZGOS CLAVE", "metrics": [[dato, etiqueta] x3]}]
+    ["h", título]  ["p", párrafo, admite **negrita**]  ["formula", texto]  ["cap", nota o fuente]
+    ["ex", "TABLA 1. ..." o "GRÁFICO 1. ..."]
+    ["dt", {"head": [], "rows": [[]], "bold": [filas], "hot": [filas en naranja]}]
+    ["img", {"src": "insights/img/ID-1-es.png", "alt": descripción}]
+    ["cols", [[[pregunta, respuesta], ...], [[pregunta, respuesta], ...]]]
+    ["quote", frase destacada]  ["sign", firma]  ["ref", [fuentes, aclaración]]
+  Gráficos: PNG de unos 1440 px de ancho, fondo blanco, naranja #E46315 y gris #777C7F.
 """
 import html
 import json
