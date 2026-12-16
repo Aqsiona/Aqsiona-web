@@ -1,5 +1,283 @@
 [
  {
+  "id": "arg261216",
+  "section": "ar",
+  "date": "2026-12-16",
+  "min": 4,
+  "es": {
+   "cat": "FMI",
+   "title": "El FMI aprobó la tercera revisión: llegan US$900 millones, pero lo importante es lo que pide",
+   "summary": "No es un acuerdo nuevo: es el control del programa de abril de 2025. Qué metas se cumplieron, qué proyecta el FMI para 2027 y qué le toca a tu empresa.",
+   "blocks": [
+    [
+     "p",
+     "El Directorio del FMI aprobó el 15 de diciembre la **tercera revisión** del acuerdo con la Argentina y habilitó un desembolso inmediato de unos **US$900 millones**. No es un acuerdo nuevo: es el control periódico del programa de 48 meses que se aprobó el 11 de abril de 2025, por unos US$20.000 millones en ese momento."
+    ],
+    [
+     "p",
+     "Con esta cuota, ya llegaron unos US$16.700 millones, el **75% del programa**. Pero la plata es lo de menos. Lo más útil es leer qué dice el FMI de la economía y qué le pide al Gobierno."
+    ],
+    [
+     "h",
+     "Cómo le fue en las metas"
+    ],
+    [
+     "p",
+     "Las reservas internacionales netas superaron «sustancialmente» la meta de fin de junio, según el FMI. La meta de resultado primario de esa fecha, en cambio, no se cumplió, y el Directorio aprobó un *waiver*: una dispensa por ese incumplimiento."
+    ],
+    [
+     "p",
+     "El FMI también advierte, en el resumen de su informe técnico, que la cobertura de reservas sigue siendo insuficiente, que las necesidades de financiamiento son importantes y que la Argentina todavía no logró un acceso duradero a los mercados."
+    ],
+    [
+     "h",
+     "Los números del FMI"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicador",
+       "2025",
+       "2026",
+       "2027"
+      ],
+      "rows": [
+       [
+        "Crecimiento del PBI",
+        "4,5%",
+        "1,0%",
+        "3,0%"
+       ],
+       [
+        "Inflación (dic. a dic.)",
+        "31,5%",
+        "30,0%",
+        "20,0%"
+       ],
+       [
+        "Desempleo",
+        "7,4%",
+        "7,6%",
+        "7,1%"
+       ],
+       [
+        "Resultado primario (% del PBI)",
+        "1,4%",
+        "1,4%",
+        "1,4%"
+       ],
+       [
+        "Ingresos federales (% del PBI)",
+        "15,9%",
+        "15,4%",
+        "15,7%"
+       ],
+       [
+        "Gasto primario (% del PBI)",
+        "14,5%",
+        "14,0%",
+        "14,2%"
+       ],
+       [
+        "Deuda del Gobierno federal (% del PBI)",
+        "80,1%",
+        "69,4%",
+        "69,7%"
+       ],
+       [
+        "Crédito privado, variación real",
+        "32,3%",
+        "3,6%",
+        "10,7%"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "2026 y 2027 son proyecciones del FMI."
+    ],
+    [
+     "h",
+     "El superávit se sostiene con menos gasto"
+    ],
+    [
+     "p",
+     "El FMI proyecta un superávit primario de 1,4% del PBI en los tres años. En 2026, los ingresos bajan medio punto del PBI (de 15,9% a 15,4%) y el gasto primario baja lo mismo (de 14,5% a 14,0%). Para 2027 pide sostener la recaudación y avanzar, con el tiempo, en reformas tributarias, previsionales y del marco fiscal."
+    ],
+    [
+     "h",
+     "Inflación: el FMI apuesta a 20% en 2027"
+    ],
+    [
+     "p",
+     "Para 2026 el FMI estima 30,0% de inflación y para 2027, 20,0%. Es casi el ritmo actual: el 1,5% de noviembre, llevado a un año, da 19,6%. El desafío es que ese ritmo se sostenga durante doce meses seguidos."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "**Dólar:** el FMI insiste en que el tipo de cambio flote y que el BCRA intervenga solo si el mercado se desordena. Para presupuestar, conviene trabajar con escenarios y no con un precio fijo."
+    ],
+    [
+     "p",
+     "**Crédito:** después de crecer 32,3% real en 2025, el crédito al sector privado sube apenas 3,6% este año. El FMI espera 10,7% en 2027. Si tu empresa piensa financiarse, el 2027 podría traer más oferta, aunque no está garantizado."
+    ],
+    [
+     "p",
+     "**Impuestos:** el FMI pide sostener la recaudación y reformar impuestos y jubilaciones. Mejor no contar con bajas de impuestos rápidas."
+    ],
+    [
+     "p",
+     "**Inversiones:** según el informe del FMI, los proyectos aprobados del RIGI suman US$130.000 millones. Si tu empresa provee a minería, energía o infraestructura, ahí puede haber oportunidades."
+    ],
+    [
+     "p",
+     "Fuentes: FMI, comunicado de prensa 26/412 (15 de diciembre de 2026) e informe técnico de la tercera revisión (resumen); comunicado 25/101 (abril de 2025); INDEC, IPC de noviembre de 2026. Cálculos propios. Este análisis es informativo y no constituye una recomendación de inversión."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "IMF",
+   "title": "The IMF approved the third review: US$900 million arrive, but what it asks for matters more",
+   "summary": "Not a new agreement: it is the check-up of the April 2025 program. Which targets were met, what the IMF projects for 2027 and what it means for your company.",
+   "blocks": [
+    [
+     "p",
+     "On December 15 the IMF Executive Board approved the **third review** of Argentina's arrangement, enabling an immediate disbursement of about **US$900 million**. It is not a new agreement: it is the regular check-up of the 48-month program approved on April 11, 2025, worth about US$20 billion at the time."
+    ],
+    [
+     "p",
+     "With this tranche, about US$16.7 billion have been disbursed, **75% of the program**. But the money is the least of it. The useful part is what the IMF says about the economy and what it asks of the government."
+    ],
+    [
+     "h",
+     "How the targets went"
+    ],
+    [
+     "p",
+     "Net international reserves \"substantially\" exceeded the end-June target, according to the IMF. The end-June primary balance target, however, was missed, and the Board approved a waiver for it."
+    ],
+    [
+     "p",
+     "In the summary of its staff report, the IMF also warns that reserve coverage remains insufficient, financing needs are substantial and Argentina has not yet secured durable market access."
+    ],
+    [
+     "h",
+     "The IMF's numbers"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicator",
+       "2025",
+       "2026",
+       "2027"
+      ],
+      "rows": [
+       [
+        "Real GDP growth",
+        "4.5%",
+        "1.0%",
+        "3.0%"
+       ],
+       [
+        "Inflation (Dec. to Dec.)",
+        "31.5%",
+        "30.0%",
+        "20.0%"
+       ],
+       [
+        "Unemployment",
+        "7.4%",
+        "7.6%",
+        "7.1%"
+       ],
+       [
+        "Primary balance (% of GDP)",
+        "1.4%",
+        "1.4%",
+        "1.4%"
+       ],
+       [
+        "Federal revenues (% of GDP)",
+        "15.9%",
+        "15.4%",
+        "15.7%"
+       ],
+       [
+        "Primary expenditure (% of GDP)",
+        "14.5%",
+        "14.0%",
+        "14.2%"
+       ],
+       [
+        "Federal government debt (% of GDP)",
+        "80.1%",
+        "69.4%",
+        "69.7%"
+       ],
+       [
+        "Private credit, real change",
+        "32.3%",
+        "3.6%",
+        "10.7%"
+       ]
+      ]
+     }
+    ],
+    [
+     "p",
+     "2026 and 2027 are IMF projections."
+    ],
+    [
+     "h",
+     "The surplus rests on lower spending"
+    ],
+    [
+     "p",
+     "The IMF projects a primary surplus of 1.4% of GDP in all three years. In 2026 revenues fall half a point of GDP (from 15.9% to 15.4%) and primary spending falls by the same amount (from 14.5% to 14.0%). For 2027 it asks to sustain revenue and, over time, to reform the tax, pension and fiscal frameworks."
+    ],
+    [
+     "h",
+     "Inflation: the IMF bets on 20% in 2027"
+    ],
+    [
+     "p",
+     "The IMF estimates 30.0% inflation for 2026 and 20.0% for 2027. That is close to today's pace: November's 1.5%, annualized, gives 19.6%. The challenge is holding that pace for twelve months in a row."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "**Exchange rate:** the IMF insists the peso should float and the central bank should intervene only in disorderly markets. For budgeting, it is better to work with scenarios than with a fixed price."
+    ],
+    [
+     "p",
+     "**Credit:** after growing 32.3% in real terms in 2025, private credit rises only 3.6% this year. The IMF expects 10.7% in 2027. If your company plans to borrow, 2027 could bring more supply, though it is not guaranteed."
+    ],
+    [
+     "p",
+     "**Taxes:** the IMF asks to sustain revenue and reform taxes and pensions. Do not count on quick tax cuts."
+    ],
+    [
+     "p",
+     "**Investment:** according to the IMF report, approved RIGI projects add up to US$130 billion. If your company supplies mining, energy or infrastructure, there may be opportunities there."
+    ],
+    [
+     "p",
+     "Sources: IMF, press release 26/412 (December 15, 2026) and third review staff report (summary); press release 25/101 (April 2025); INDEC, November 2026 CPI. Own calculations. This analysis is for information only and is not investment advice."
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261215b",
   "section": "ar",
   "date": "2026-12-15",
