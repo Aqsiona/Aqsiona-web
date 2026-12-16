@@ -1,5 +1,285 @@
 [
  {
+  "id": "arg261215b",
+  "section": "ar",
+  "date": "2026-12-15",
+  "min": 4,
+  "es": {
+   "cat": "Inflación",
+   "title": "Inflación de 1,5%: la más baja en 18 meses, pero con dos velocidades",
+   "summary": "Los alimentos casi no se movieron y los servicios subieron 2,8%. Qué hay detrás del dato de noviembre y cómo usarlo en precios, contratos y financiamiento.",
+   "blocks": [
+    [
+     "p",
+     "Los precios al consumidor subieron **1,5%** en noviembre, informó el INDEC el 15 de diciembre. Es la variación más baja desde mayo de 2025 y quedó por debajo del 1,8% que esperaban los analistas del Relevamiento de Expectativas de Mercado (REM) del Banco Central. La inflación acumulada en 2026 llegó a 28,3% y la interanual bajó de 33,1% a 31,9%."
+    ],
+    [
+     "p",
+     "El dato es bueno, pero el promedio esconde una diferencia que importa a la hora de manejar una empresa: los bienes aumentaron 0,8% y los servicios, 2,8%."
+    ],
+    [
+     "h",
+     "Los números"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicador",
+       "Noviembre",
+       "Lectura"
+      ],
+      "rows": [
+       [
+        "Nivel general",
+        "1,5%",
+        "Octubre: 2,2%"
+       ],
+       [
+        "Núcleo",
+        "1,4%",
+        "Octubre: 1,5%"
+       ],
+       [
+        "Regulados",
+        "2,6%",
+        "Octubre: 2,9%. Subieron el gas y el transporte automotor"
+       ],
+       [
+        "Estacionales",
+        "–0,4%",
+        "Octubre: 5,5%. Bajaron las verduras"
+       ],
+       [
+        "Bienes",
+        "0,8%",
+        "23,7% acumulado en 2026"
+       ],
+       [
+        "Servicios",
+        "2,8%",
+        "37,5% acumulado en 2026"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "Qué bajó y qué no"
+    ],
+    [
+     "p",
+     "La mayor parte del alivio vino de los precios más volátiles. Los estacionales pasaron de subir 5,5% en octubre a bajar 0,4% en noviembre, y los alimentos y bebidas no alcohólicas aumentaron apenas 0,1%. Son rubros que pueden revertirse rápido."
+    ],
+    [
+     "p",
+     "La inflación núcleo, que excluye los precios regulados y los estacionales, se movió mucho menos: de 1,5% a 1,4%. La mejora de fondo existe, pero es más gradual que la que sugiere el titular."
+    ],
+    [
+     "p",
+     "En el otro extremo, vivienda, agua, electricidad y gas subió 3,5%, por las tarifas de gas. Le siguieron recreación y cultura (2,7%) y equipamiento del hogar (2,6%)."
+    ],
+    [
+     "h",
+     "Una posible causa: la actividad débil"
+    ],
+    [
+     "p",
+     "La actividad económica cayó 1,2% interanual en septiembre, con un retroceso de 2,2% en el comercio, y la producción industrial bajó 2,7% en octubre. Cuando se vende menos, a las empresas les cuesta más trasladar los costos a los precios, lo que puede ayudar a explicar por qué los bienes subieron apenas 0,8%."
+    ],
+    [
+     "p",
+     "Es una explicación posible, no la única: todavía no hay datos de actividad de noviembre y en la comparación mensual hubo mejoras, de 1,1% en la actividad de septiembre y de 0,7% en la industria de octubre."
+    ],
+    [
+     "h",
+     "Servicios cada vez más caros frente a los bienes"
+    ],
+    [
+     "p",
+     "En once meses, los servicios aumentaron 37,5% y los bienes, 23,7%. Eso significa que los servicios se encarecieron **11% en relación con los bienes**. Una empresa que vende productos y paga alquileres, energía, fletes y honorarios puede estar perdiendo margen aunque ajuste sus precios según la inflación general."
+    ],
+    [
+     "h",
+     "No fue igual en todo el país"
+    ],
+    [
+     "p",
+     "La Patagonia tuvo la mayor suba, con 2,2%, y el Gran Buenos Aires registró 1,8%. Cuyo marcó 1,6%, la región Pampeana 1,4%, y el Noreste y el Noroeste, 0,6%. Para una empresa con operaciones en varias provincias, el promedio nacional puede ser una referencia engañosa."
+    ],
+    [
+     "h",
+     "Cómo puede cerrar el año"
+    ],
+    [
+     "p",
+     "Si diciembre resulta como espera el REM (1,9%), 2026 terminaría con una inflación de 30,7%. Para quedar por debajo del 31,5% de 2025, alcanza con que el último mes no supere 2,4%. La desinflación anual sería, entonces, muy modesta, aunque el ritmo de los últimos meses sea bastante menor que el 3,4% de marzo."
+    ],
+    [
+     "p",
+     "El principal factor para seguir es el dólar: el mayorista subió 5,3% entre el 13 de noviembre y el 14 de diciembre. Si una parte se traslada a los precios, debería notarse primero en los bienes, justamente el componente que hoy contiene el índice."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona"
+    ],
+    [
+     "p",
+     "**Precios:** conviene seguir los costos propios y no solo el índice general. Con esta brecha entre bienes y servicios, dos empresas pueden enfrentar inflaciones muy distintas."
+    ],
+    [
+     "p",
+     "**Contratos:** los alquileres, abonos y servicios que se renuevan en el verano merecen una revisión de la cláusula de ajuste. La inflación pasada (31,9%) y la que hoy marca el ritmo mensual son muy diferentes: 1,5% por mes equivale a 19,6% anual."
+    ],
+    [
+     "p",
+     "**Financiamiento:** la tasa BADLAR, de 22,9% nominal anual, equivale a cerca de 1,9% por mes y ya supera a la inflación de noviembre. Para muchas empresas el crédito cuesta más que esa tasa de referencia, de modo que endeudarse en pesos esperando que la inflación licúe la deuda es cada vez más riesgoso."
+    ],
+    [
+     "p",
+     "Fuentes: INDEC (informe técnico del IPC de noviembre de 2026, difundido el 15 de diciembre; los datos de octubre por categoría, según Infobae), EMAE de septiembre e IPI manufacturero de octubre; BCRA (tipo de cambio mayorista, BADLAR y REM). Cálculos propios. Este análisis es informativo y no constituye una recomendación de inversión."
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Inflation",
+   "title": "Inflation at 1.5%: the lowest in 18 months, but moving at two speeds",
+   "summary": "Food prices barely moved while services rose 2.8%. What lies behind Argentina's November figure and how to use it in pricing, contracts and financing.",
+   "blocks": [
+    [
+     "p",
+     "Argentina's consumer prices rose **1.5%** in November, INDEC reported on December 15. It is the lowest reading since May 2025 and came in below the 1.8% expected by analysts in the Central Bank's Market Expectations Survey (REM). Cumulative inflation in 2026 reached 28.3% and the year-on-year rate fell from 33.1% to 31.9%."
+    ],
+    [
+     "p",
+     "It is a good figure, but the average hides a difference that matters when running a company: goods rose 0.8% and services, 2.8%."
+    ],
+    [
+     "h",
+     "The numbers"
+    ],
+    [
+     "t",
+     {
+      "head": [
+       "Indicator",
+       "November",
+       "Reading"
+      ],
+      "rows": [
+       [
+        "Headline",
+        "1.5%",
+        "October: 2.2%"
+       ],
+       [
+        "Core",
+        "1.4%",
+        "October: 1.5%"
+       ],
+       [
+        "Regulated",
+        "2.6%",
+        "October: 2.9%. Gas and road transport rose"
+       ],
+       [
+        "Seasonal",
+        "–0.4%",
+        "October: 5.5%. Vegetables fell"
+       ],
+       [
+        "Goods",
+        "0.8%",
+        "23.7% so far in 2026"
+       ],
+       [
+        "Services",
+        "2.8%",
+        "37.5% so far in 2026"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "What fell and what did not"
+    ],
+    [
+     "p",
+     "Most of the relief came from the most volatile prices. Seasonal items went from rising 5.5% in October to falling 0.4% in November, and food and non-alcoholic beverages rose just 0.1%. These categories can reverse quickly."
+    ],
+    [
+     "p",
+     "Core inflation, which excludes regulated and seasonal prices, moved much less: from 1.5% to 1.4%. The underlying improvement is real, but more gradual than the headline suggests."
+    ],
+    [
+     "p",
+     "At the other end, housing, water, electricity and gas rose 3.5%, driven by gas rates. Recreation and culture (2.7%) and household equipment (2.6%) came next."
+    ],
+    [
+     "h",
+     "A possible cause: weak activity"
+    ],
+    [
+     "p",
+     "Economic activity fell 1.2% year on year in September, with trade down 2.2%, and industrial output dropped 2.7% in October. When sales weaken, companies find it harder to pass costs on to prices, which may help explain why goods rose just 0.8%."
+    ],
+    [
+     "p",
+     "It is a possible explanation, not the only one: there is no activity data for November yet, and month-on-month figures improved, by 1.1% for activity in September and 0.7% for industry in October."
+    ],
+    [
+     "h",
+     "Services keep getting more expensive relative to goods"
+    ],
+    [
+     "p",
+     "Over eleven months, services rose 37.5% and goods 23.7%. That means services became **11% more expensive relative to goods**. A company that sells products and pays for rent, energy, freight and professional fees may be losing margin even if it adjusts its prices in line with headline inflation."
+    ],
+    [
+     "h",
+     "Not the same across the country"
+    ],
+    [
+     "p",
+     "Patagonia had the largest increase, at 2.2%, and Greater Buenos Aires recorded 1.8%. Cuyo came in at 1.6%, the Pampas region at 1.4%, and the Northeast and Northwest at 0.6%. For a company operating in several provinces, the national average can be a misleading guide."
+    ],
+    [
+     "h",
+     "How the year could end"
+    ],
+    [
+     "p",
+     "If December matches the REM forecast (1.9%), 2026 would end with inflation of 30.7%. To finish below 2025's 31.5%, the last month only needs to stay at or below 2.4%. Annual disinflation would therefore be very modest, even though the recent monthly pace is well below March's 3.4%."
+    ],
+    [
+     "p",
+     "The main factor to watch is the dollar: the wholesale rate rose 5.3% between November 13 and December 14. If part of that passes through to prices, it should show up first in goods, precisely the component now holding the index down."
+    ],
+    [
+     "h",
+     "Aqsiona's take"
+    ],
+    [
+     "p",
+     "**Pricing:** track your own costs, not just the headline index. With this gap between goods and services, two companies can face very different inflation rates."
+    ],
+    [
+     "p",
+     "**Contracts:** rents, retainers and services up for renewal over the summer deserve a review of their adjustment clause. Past inflation (31.9%) and the current monthly pace are very different: 1.5% a month is equivalent to 19.6% a year."
+    ],
+    [
+     "p",
+     "**Financing:** the BADLAR rate, at 22.9% nominal a year, is equivalent to about 1.9% a month and already exceeds November inflation. For many companies credit costs more than that benchmark, so borrowing in pesos in the hope that inflation will erode the debt is increasingly risky."
+    ],
+    [
+     "p",
+     "Sources: INDEC (November 2026 CPI technical report, released December 15; October figures by category as reported by Infobae), September EMAE and October manufacturing index; BCRA (wholesale exchange rate, BADLAR and REM). Aqsiona calculations. This analysis is for information only and is not an investment recommendation."
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261214b",
   "section": "ar",
   "date": "2026-12-14",
