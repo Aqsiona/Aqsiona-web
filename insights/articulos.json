@@ -1,5 +1,434 @@
 [
  {
+  "id": "arg261216b",
+  "section": "ar",
+  "date": "2026-12-16",
+  "min": 5,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Actividad",
+   "eyebrow": "ACTIVIDAD / ARGENTINA / 16.12.2026",
+   "title": "Recesión técnica confirmada: cae la inversión y el consumo no alcanza a compensar",
+   "summary": "El PBI bajó 1,6% en el tercer trimestre, su segunda caída consecutiva. El golpe vino de la inversión y las exportaciones, con grandes diferencias entre sectores.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El producto bruto interno (PBI) cayó 1,6% en el tercer trimestre de 2026 frente al segundo, sin estacionalidad, según la estimación preliminar que el INDEC difundió el 16 de diciembre. Contra el mismo trimestre de 2025, la baja fue de 1,3%.",
+       "Es la segunda caída trimestral seguida, la condición que habitualmente se llama recesión técnica. Además, el INDEC revisó el dato del segundo trimestre: el retroceso fue de 1,0% y no de 0,6%, como había informado en septiembre. Entre ambos trimestres, la economía se achicó alrededor de 2,6%.",
+       "El resultado fue algo menos negativo que el 1,8% que anticipaban las estimaciones privadas. Lo más útil para una empresa, sin embargo, no es el promedio sino su composición."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "−1,6%",
+        "PBI frente al trimestre anterior"
+       ],
+       [
+        "−4,1%",
+        "Inversión frente al trimestre anterior"
+       ],
+       [
+        "+0,9%",
+        "Consumo privado frente al trimestre anterior"
+       ]
+      ]
+     }
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. PBI: VARIACIÓN FRENTE AL TRIMESTRE ANTERIOR"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261216b-1-es.png",
+      "alt": "Barras: el PBI creció 0,9% en el tercer trimestre de 2025, 0,7% en el cuarto y 0,7% en el primero de 2026; cayó 1,0% en el segundo y 1,6% en el tercero."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, en base a INDEC. Serie sin estacionalidad."
+    ],
+    [
+     "h",
+     "La inversión y las exportaciones explican la baja"
+    ],
+    [
+     "p",
+     "Frente al segundo trimestre, la inversión cayó 4,1% y las exportaciones, 3,0%. El consumo privado, en cambio, subió 0,9%, pero no alcanzó a recuperar la baja de 2,5% del trimestre previo y sigue 0,8% por debajo de un año atrás."
+    ],
+    [
+     "ex",
+     "TABLA 1. COMPONENTES DE LA DEMANDA, TERCER TRIMESTRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Componente",
+       "Frente al trimestre anterior",
+       "Frente a un año atrás"
+      ],
+      "rows": [
+       [
+        "Inversión",
+        "−4,1%",
+        "−11,3%"
+       ],
+       [
+        "Exportaciones",
+        "−3,0%",
+        "+1,2%"
+       ],
+       [
+        "Consumo público",
+        "+0,2%",
+        "−3,9%"
+       ],
+       [
+        "Consumo privado",
+        "+0,9%",
+        "−0,8%"
+       ],
+       [
+        "Importaciones",
+        "+0,1%",
+        "−6,9%"
+       ],
+       [
+        "PBI",
+        "−1,6%",
+        "−1,3%"
+       ]
+      ],
+      "bold": [
+       5
+      ],
+      "hot": [
+       0
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, en base a INDEC. La comparación trimestral no incluye efectos estacionales."
+    ],
+    [
+     "p",
+     "La inversión lleva **cinco trimestres seguidos en baja** frente al trimestre anterior. Contra un año atrás, el retroceso se concentra en lo que las empresas usan para producir: maquinaria y equipo bajó 16,1% y equipo de transporte, 20,4%. La maquinaria nacional cayó 24,5%, más del doble que la importada (11,6%). La inversión en construcciones resistió mejor, con una baja de 1,7%."
+    ],
+    [
+     "p",
+     "Este punto importa más allá del trimestre. La inversión de hoy es la capacidad productiva de los próximos años, y su debilidad puede limitar la velocidad de la recuperación."
+    ],
+    [
+     "h",
+     "Dos economías en un mismo promedio"
+    ],
+    [
+     "p",
+     "La minería creció 10,3% interanual y los hoteles y restaurantes, 8,4%. En el otro extremo, la intermediación financiera cayó 5,8%, la industria 3,7% y el comercio 2,3%."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. ACTIVIDAD POR SECTOR, FRENTE A UN AÑO ATRÁS"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261216b-2-es.png",
+      "alt": "Barras por sector: suben pesca 10,5%, minas y canteras 10,3%, hoteles y restaurantes 8,4% y electricidad, gas y agua 3,6%; construcción sin cambios; caen agropecuario 0,1%, comercio 2,3%, transporte y comunicaciones 2,4%, industria 3,7% e intermediación financiera 5,8%."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, en base a INDEC. Tercer trimestre de 2026. Selección de sectores."
+    ],
+    [
+     "h",
+     "Qué relación tiene con la inflación"
+    ],
+    [
+     "p",
+     "La inflación de noviembre fue de 1,5%, la más baja en 18 meses. Una demanda más débil que hace un año limita la posibilidad de trasladar costos a precios y puede explicar una parte de esa desaceleración, sobre todo en los bienes, que subieron 0,8%."
+    ],
+    [
+     "p",
+     "No es una relación automática. El consumo privado mejoró en el tercer trimestre y noviembre también tuvo factores propios, como la baja de las verduras. La actividad débil es una causa posible, no la única."
+    ],
+    [
+     "h",
+     "¿Puede terminar pronto?"
+    ],
+    [
+     "p",
+     "Hay un dato a favor: la actividad mejoró 1,1% en septiembre y dejó un piso más alto para el cuarto trimestre. Si entre octubre y diciembre se mantuviera en el nivel de septiembre, el cuarto trimestre crecería cerca de 0,9%, y la racha de caídas se cortaría."
+    ],
+    [
+     "p",
+     "Las señales de octubre fueron mixtas: la industria subió 0,7% frente a septiembre y la construcción bajó 4,3%. El 21 de diciembre el INDEC publica el dato de actividad de ese mes, que va a dar la primera respuesta. Salir de la recesión técnica, de todos modos, no equivale a recuperar lo perdido."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona: cuatro preguntas para tu empresa"
+    ],
+    [
+     "cols",
+     [
+      [
+       [
+        "1. ¿A qué sector le vendés?",
+        "El promedio dice poco. Un proveedor de la minería y uno de la industria enfrentan mercados que se mueven en direcciones opuestas."
+       ],
+       [
+        "2. ¿Dependés de la inversión de otros?",
+        "Si vendés maquinaria, equipos o servicios para proyectos, la demanda puede tardar más en recuperarse que el consumo."
+       ]
+      ],
+      [
+       [
+        "3. ¿Tu caja resiste un trimestre más flojo?",
+        "Conviene proyectar un escenario con menores ventas y cobranzas más lentas antes de tomar deuda o ampliar el stock."
+       ],
+       [
+        "4. ¿Qué inversión conviene adelantar?",
+        "Con menos demanda de equipos puede haber margen para negociar precio y plazo, siempre que el proyecto cierre con el costo actual del capital."
+       ]
+      ]
+     ]
+    ],
+    [
+     "quote",
+     "En una recesión técnica, la pregunta no es solo cuánto cae la economía, sino qué parte de ella es tu mercado."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "Fuentes. INDEC: Informe de avance del nivel de actividad, tercer trimestre de 2026 (16/12/2026); EMAE de septiembre, IPI manufacturero e ISAC de octubre, e IPC de noviembre de 2026. Cálculos propios de Aqsiona para la caída acumulada y el escenario del cuarto trimestre.",
+      "Los datos del tercer trimestre son preliminares y pueden revisarse. El INDEC aclara que no le corresponde determinar si la economía está en recesión. Este análisis es informativo y no constituye una recomendación de inversión."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Activity",
+   "eyebrow": "ACTIVITY / ARGENTINA / 12.16.2026",
+   "title": "Technical recession confirmed: investment falls and consumption cannot make up for it",
+   "summary": "GDP fell 1.6% in the third quarter, its second consecutive decline. Investment and exports took the hit, with wide differences across sectors.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Argentina's gross domestic product (GDP) fell 1.6% in the third quarter of 2026 from the second, seasonally adjusted, according to the preliminary estimate INDEC released on December 16. Compared with the same quarter of 2025, it was down 1.3%.",
+       "It is the second quarterly decline in a row, the condition usually called a technical recession. INDEC also revised the second-quarter figure: the drop was 1.0%, not the 0.6% reported in September. Over the two quarters, the economy shrank by about 2.6%.",
+       "The result was slightly less negative than the 1.8% private estimates had anticipated. What is most useful for a company, however, is not the average but its composition."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "−1.6%",
+        "GDP vs. previous quarter"
+       ],
+       [
+        "−4.1%",
+        "Investment vs. previous quarter"
+       ],
+       [
+        "+0.9%",
+        "Private consumption vs. previous quarter"
+       ]
+      ]
+     }
+    ],
+    [
+     "ex",
+     "CHART 1. GDP: CHANGE FROM THE PREVIOUS QUARTER"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261216b-1-en.png",
+      "alt": "Bars: GDP grew 0.9% in Q3 2025, 0.7% in Q4 and 0.7% in Q1 2026; it fell 1.0% in Q2 and 1.6% in Q3."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on INDEC. Seasonally adjusted."
+    ],
+    [
+     "h",
+     "Investment and exports explain the decline"
+    ],
+    [
+     "p",
+     "Compared with the second quarter, investment fell 4.1% and exports 3.0%. Private consumption rose 0.9%, but that did not make up for the previous quarter's 2.5% drop, and it remains 0.8% below its level a year ago."
+    ],
+    [
+     "ex",
+     "TABLE 1. DEMAND COMPONENTS, THIRD QUARTER OF 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Component",
+       "vs. previous quarter",
+       "vs. a year ago"
+      ],
+      "rows": [
+       [
+        "Investment",
+        "−4.1%",
+        "−11.3%"
+       ],
+       [
+        "Exports",
+        "−3.0%",
+        "+1.2%"
+       ],
+       [
+        "Public consumption",
+        "+0.2%",
+        "−3.9%"
+       ],
+       [
+        "Private consumption",
+        "+0.9%",
+        "−0.8%"
+       ],
+       [
+        "Imports",
+        "+0.1%",
+        "−6.9%"
+       ],
+       [
+        "GDP",
+        "−1.6%",
+        "−1.3%"
+       ]
+      ],
+      "bold": [
+       5
+      ],
+      "hot": [
+       0
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on INDEC. The quarterly comparison is seasonally adjusted."
+    ],
+    [
+     "p",
+     "Investment has now fallen for **five straight quarters** against the previous quarter. Compared with a year ago, the drop is concentrated in what companies use to produce: machinery and equipment fell 16.1% and transport equipment 20.4%. Domestic machinery fell 24.5%, more than twice as much as imported machinery (11.6%). Investment in buildings held up better, down 1.7%."
+    ],
+    [
+     "p",
+     "This matters beyond the quarter. Today's investment is the productive capacity of the coming years, and its weakness may limit the speed of the recovery."
+    ],
+    [
+     "h",
+     "Two economies in one average"
+    ],
+    [
+     "p",
+     "Mining grew 10.3% year on year and hotels and restaurants 8.4%. At the other end, financial intermediation fell 5.8%, manufacturing 3.7% and trade 2.3%."
+    ],
+    [
+     "ex",
+     "CHART 2. ACTIVITY BY SECTOR, VS. A YEAR AGO"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261216b-2-en.png",
+      "alt": "Bars by sector: fishing up 10.5%, mining 10.3%, hotels and restaurants 8.4%, electricity, gas and water 3.6%; construction unchanged; agriculture down 0.1%, trade 2.3%, transport and communications 2.4%, manufacturing 3.7% and financial intermediation 5.8%."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on INDEC. Third quarter of 2026. Selected sectors."
+    ],
+    [
+     "h",
+     "How it relates to inflation"
+    ],
+    [
+     "p",
+     "November inflation was 1.5%, the lowest in 18 months. Demand that is weaker than a year ago limits companies' ability to pass costs on to prices and may explain part of that slowdown, especially in goods, which rose 0.8%."
+    ],
+    [
+     "p",
+     "The link is not automatic. Private consumption improved in the third quarter, and November also had factors of its own, such as falling vegetable prices. Weak activity is a possible cause, not the only one."
+    ],
+    [
+     "h",
+     "Could it end soon?"
+    ],
+    [
+     "p",
+     "One figure helps: activity rose 1.1% in September and left a higher floor for the fourth quarter. If it simply held at September's level from October to December, the fourth quarter would grow by about 0.9%, ending the run of declines."
+    ],
+    [
+     "p",
+     "October's signals were mixed: manufacturing rose 0.7% from September and construction fell 4.3%. On December 21 INDEC publishes that month's activity figure, which will give a first answer. Leaving technical recession, in any case, is not the same as recovering what was lost."
+    ],
+    [
+     "h",
+     "Aqsiona's take: four questions for your company"
+    ],
+    [
+     "cols",
+     [
+      [
+       [
+        "1. Which sector do you sell to?",
+        "The average says little. A supplier to mining and one to manufacturing face markets moving in opposite directions."
+       ],
+       [
+        "2. Do you depend on other companies' investment?",
+        "If you sell machinery, equipment or project services, demand may take longer to recover than consumption."
+       ]
+      ],
+      [
+       [
+        "3. Can your cash flow withstand another weak quarter?",
+        "Model a scenario with lower sales and slower collections before taking on debt or building up stock."
+       ],
+       [
+        "4. Which investment is worth bringing forward?",
+        "With less demand for equipment there may be room to negotiate price and terms, provided the project works at today's cost of capital."
+       ]
+      ]
+     ]
+    ],
+    [
+     "quote",
+     "In a technical recession, the question is not only how much the economy falls, but which part of it is your market."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic insight that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "Sources. INDEC: Activity level progress report, third quarter of 2026 (12/16/2026); September EMAE, October manufacturing and construction indices, and November 2026 CPI. Aqsiona calculations for the cumulative decline and the fourth-quarter scenario.",
+      "Third-quarter figures are preliminary and subject to revision. INDEC notes that it is not its role to determine whether the economy is in recession. This analysis is for information only and is not an investment recommendation."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261216",
   "section": "ar",
   "date": "2026-12-16",
