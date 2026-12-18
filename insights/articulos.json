@@ -1,5 +1,356 @@
 [
  {
+  "id": "arg261218",
+  "section": "ar",
+  "date": "2026-12-18",
+  "min": 4,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Finanzas",
+   "eyebrow": "RIESGO PAÍS / ARGENTINA / 18.12.2026",
+   "title": "El riesgo país bajó a 816 puntos: casi 300 menos que en noviembre, pero todavía el doble que en julio",
+   "summary": "El indicador cayó 7% en un día y quedó en su nivel más bajo en seis semanas. Qué lo empujó para abajo, por qué sigue alto y qué significa para el costo de financiarse en dólares.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El riesgo país cerró el jueves 17 de diciembre en **816 puntos básicos**, con una baja de **7%** en un solo día. Es el nivel más bajo en seis semanas. Los bonos en dólares subieron por tercera rueda seguida y las acciones argentinas en Wall Street ganaron hasta 8%.",
+       "La baja es fuerte, pero se entiende mejor mirando todo el año. En julio el indicador había tocado **403 puntos**, el mínimo desde 2018. Desde ahí subió casi sin pausa hasta pasar los **1.100 puntos** a fines de noviembre, el nivel más alto desde septiembre de 2025. En diciembre empezó a bajar, y esta semana aceleró."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "816",
+        "Riesgo país al cierre del 17 de diciembre (puntos básicos)"
+       ],
+       [
+        "−7%",
+        "Baja en una sola rueda"
+       ],
+       [
+        "2×",
+        "Frente al mínimo de julio (403 puntos)"
+       ]
+      ]
+     }
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. RIESGO PAÍS EN 2026 (PUNTOS BÁSICOS)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261218-1-es.png",
+      "alt": "Barras del riesgo país: 571 puntos a inicio de 2026, 403 el 10 de julio, 787 a fin de octubre, más de 1.100 el 25 de noviembre, 985 a fin de noviembre, 877 el 16 de diciembre y 816 el 17 de diciembre."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, en base al índice de JP Morgan publicado por Perfil, Forbes Argentina, Rava Bursátil y Noticias Argentinas. Cierres diarios, salvo el pico de noviembre (durante la rueda)."
+    ],
+    [
+     "h",
+     "Qué mide el riesgo país"
+    ],
+    [
+     "p",
+     "Es la tasa extra que piden los inversores para prestarle a la Argentina en dólares, frente a lo que paga el Tesoro de Estados Unidos. 816 puntos básicos equivalen a **8,16 puntos porcentuales** por encima. Hoy los bonos argentinos con ley extranjera rinden entre 12% y 16% anual. Y esa tasa es el piso para cualquier empresa o provincia que quiera endeudarse en dólares."
+    ],
+    [
+     "h",
+     "Por qué bajó"
+    ],
+    [
+     "p",
+     "En la misma semana se juntaron varias noticias que bajan la duda sobre los dólares para pagar la deuda. El FMI aprobó el 15 de diciembre la tercera revisión del programa, con un desembolso de casi US$ 900 millones. Estados Unidos renovó por un año el swap de monedas por US$ 20.000 millones. Y el Banco Central compró dólares tres ruedas seguidas: lleva casi US$ 17.000 millones en el año, y las reservas brutas quedaron por encima de los US$ 50.000 millones."
+    ],
+    [
+     "p",
+     "También ayudó el clima de afuera: el jueves las acciones tecnológicas subieron fuerte en Nueva York, y eso empujó a todos los activos de riesgo, los argentinos incluidos."
+    ],
+    [
+     "ex",
+     "TABLA 1. EL RECORRIDO DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Momento",
+       "Riesgo país (puntos básicos)"
+      ],
+      "rows": [
+       [
+        "Inicio de 2026",
+        "571"
+       ],
+       [
+        "10 de julio (mínimo del año)",
+        "403"
+       ],
+       [
+        "Fin de octubre",
+        "787"
+       ],
+       [
+        "25 de noviembre (pico, durante la rueda)",
+        "más de 1.100"
+       ],
+       [
+        "Fin de noviembre",
+        "985"
+       ],
+       [
+        "16 de diciembre",
+        "877"
+       ],
+       [
+        "17 de diciembre",
+        "816"
+       ]
+      ],
+      "bold": [
+       6
+      ],
+      "hot": [
+       6
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, en base al índice de JP Morgan publicado por la prensa y Rava Bursátil."
+    ],
+    [
+     "h",
+     "Por qué todavía está alto"
+    ],
+    [
+     "p",
+     "Con 816 puntos, el riesgo país **duplica el mínimo de julio** y está **43% arriba** de cómo empezó el año. Lo que lo hizo subir entre julio y noviembre fueron las dudas sobre cómo se pagan los vencimientos de 2027 y sobre la continuidad del programa en un año electoral. En noviembre, JP Morgan estimó que los precios de los bonos reflejaban una probabilidad cercana al 50% de un cambio de rumbo económico. Esas dudas no se resuelven en una semana."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona: cuatro preguntas para tu empresa"
+    ],
+    [
+     "cols",
+     [
+      [
+       [
+        "1. ¿Te financiás en dólares?",
+        "Cada 100 puntos menos es un punto menos de tasa. Pasar de 1.100 a 816 son casi 3 puntos: en una deuda de US$ 10 millones, unos US$ 300.000 menos de intereses por año. Si estabas pensando en una obligación negociable, la ventana mejora, pero no conviene decidir por un solo día."
+       ],
+       [
+        "2. ¿Tenés bonos argentinos?",
+        "La suba de diciembre ya recuperó una parte, pero los Globales todavía pierden entre 6,5% y 13,6% en el año. Es un activo que se mueve mucho con cada noticia."
+       ]
+      ],
+      [
+       [
+        "3. ¿Estás armando el presupuesto 2027?",
+        "Trabajá con escenarios. El riesgo país va a seguir reaccionando a la política y al calendario electoral, y con él el costo del crédito y el dólar."
+       ],
+       [
+        "4. ¿Qué mirar ahora?",
+        "Si la baja se sostiene la semana que viene, si el Banco Central sigue comprando dólares, y el pago de los bonos del 9 de enero."
+       ]
+      ]
+     ]
+    ],
+    [
+     "quote",
+     "¿Es una buena noticia? Sí. ¿Alcanza para hablar de un cambio de tendencia? Todavía no."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "Fuentes. Índice de riesgo país de JP Morgan, según Noticias Argentinas, Infobae, El Cronista, Perfil, Forbes Argentina y Rava Bursátil; FMI, comunicado de prensa 26/412 (15/12/2026). Cálculos propios de Aqsiona.",
+      "Las fuentes difieren levemente en el cierre del 17 de diciembre; se usa el valor que informan la mayoría. Este análisis es informativo y no constituye una recomendación de inversión."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Finance",
+   "eyebrow": "COUNTRY RISK / ARGENTINA / 12.18.2026",
+   "title": "Country risk falls to 816 points: almost 300 below November, but still double July's low",
+   "summary": "The index dropped 7% in a day to its lowest level in six weeks. What pushed it down, why it is still high, and what it means for the cost of borrowing in dollars.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Argentina's country risk closed on Thursday, December 17, at **816 basis points**, down **7%** in a single day. It is the lowest level in six weeks. Dollar bonds rose for a third session in a row and Argentine shares on Wall Street gained up to 8%.",
+       "The drop is large, but it makes more sense in the context of the whole year. In July the index touched **403 points**, the lowest since 2018. From there it rose almost without pause to above **1,100 points** in late November, its highest level since September 2025. In December it started to come down, and this week the fall accelerated."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "816",
+        "Country risk at the December 17 close (basis points)"
+       ],
+       [
+        "−7%",
+        "Drop in a single session"
+       ],
+       [
+        "2×",
+        "Versus the July low (403 points)"
+       ]
+      ]
+     }
+    ],
+    [
+     "ex",
+     "CHART 1. COUNTRY RISK IN 2026 (BASIS POINTS)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261218-1-en.png",
+      "alt": "Country risk bars: 571 points at the start of 2026, 403 on July 10, 787 at the end of October, over 1,100 on November 25, 985 at the end of November, 877 on December 16 and 816 on December 17."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on the JP Morgan index as reported by Perfil, Forbes Argentina, Rava Bursátil and Noticias Argentinas. Daily closes, except the November peak (intraday)."
+    ],
+    [
+     "h",
+     "What country risk measures"
+    ],
+    [
+     "p",
+     "It is the extra yield investors demand to lend to Argentina in dollars, compared with what the US Treasury pays. 816 basis points means **8.16 percentage points** above. Argentine foreign-law bonds currently yield between 12% and 16% a year. That rate is the floor for any company or province that wants to borrow in dollars."
+    ],
+    [
+     "h",
+     "Why it fell"
+    ],
+    [
+     "p",
+     "Several pieces of news came together in the same week, all easing doubts about the dollars needed to pay the debt. On December 15 the IMF approved the third review of the program, with a disbursement of almost US$900 million. The United States renewed its US$20 billion currency swap for one year. And the Central Bank bought dollars for three sessions in a row: it has bought almost US$17 billion this year, and gross reserves are above US$50 billion."
+    ],
+    [
+     "p",
+     "The global mood helped too: on Thursday tech stocks rallied strongly in New York, lifting all risk assets, Argentine ones included."
+    ],
+    [
+     "ex",
+     "TABLE 1. 2026 SO FAR"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Date",
+       "Country risk (basis points)"
+      ],
+      "rows": [
+       [
+        "Start of 2026",
+        "571"
+       ],
+       [
+        "July 10 (low of the year)",
+        "403"
+       ],
+       [
+        "End of October",
+        "787"
+       ],
+       [
+        "November 25 (peak, intraday)",
+        "over 1,100"
+       ],
+       [
+        "End of November",
+        "985"
+       ],
+       [
+        "December 16",
+        "877"
+       ],
+       [
+        "December 17",
+        "816"
+       ]
+      ],
+      "bold": [
+       6
+      ],
+      "hot": [
+       6
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on the JP Morgan index as reported in the press and by Rava Bursátil."
+    ],
+    [
+     "h",
+     "Why it is still high"
+    ],
+    [
+     "p",
+     "At 816 points, country risk is **double its July low** and **43% above** where it started the year. What pushed it up between July and November were doubts about how 2027 debt payments will be met and about the continuity of the program in an election year. In November, JP Morgan estimated that bond prices reflected a probability close to 50% of a change in economic direction. Those doubts will not be settled in a week."
+    ],
+    [
+     "h",
+     "Aqsiona's take: four questions for your company"
+    ],
+    [
+     "cols",
+     [
+      [
+       [
+        "1. Do you borrow in dollars?",
+        "Every 100 points less is one point less of interest. Going from 1,100 to 816 is almost 3 points: on US$10 million of debt, about US$300,000 less in interest a year. If you were considering a corporate bond issue, the window is improving, but it is not wise to decide on the basis of a single day."
+       ],
+       [
+        "2. Do you hold Argentine bonds?",
+        "The December rally has recovered part of the losses, but Globales are still down between 6.5% and 13.6% this year. It is an asset that moves a lot with every piece of news."
+       ]
+      ],
+      [
+       [
+        "3. Are you preparing your 2027 budget?",
+        "Work with scenarios. Country risk will keep reacting to politics and the election calendar, and so will the cost of credit and the exchange rate."
+       ],
+       [
+        "4. What to watch now?",
+        "Whether the fall holds next week, whether the Central Bank keeps buying dollars, and the bond payment due on January 9."
+       ]
+      ]
+     ]
+    ],
+    [
+     "quote",
+     "Is it good news? Yes. Is it enough to speak of a change in trend? Not yet."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic insight that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "Sources. JP Morgan country risk index, as reported by Noticias Argentinas, Infobae, El Cronista, Perfil, Forbes Argentina and Rava Bursátil; IMF, press release 26/412 (12/15/2026). Aqsiona calculations.",
+      "Sources differ slightly on the December 17 close; the value reported by most is used. This analysis is for information only and is not an investment recommendation."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261216b",
   "section": "ar",
   "date": "2026-12-16",
