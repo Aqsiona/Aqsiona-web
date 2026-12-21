@@ -1,5 +1,332 @@
 [
  {
+  "id": "arg261221",
+  "section": "ar",
+  "date": "2026-12-21",
+  "min": 4,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Finanzas",
+   "eyebrow": "RESERVAS / ARGENTINA / 21.12.2026",
+   "title": "Reservas en máximos desde 2019: qué hay detrás y qué falta",
+   "summary": "Las reservas brutas del BCRA cerraron en US$ 51.822 millones y el Banco Central ya compró más de US$ 17.000 millones en el año, el techo de su programa. Por qué todavía no alcanza y qué significa para las empresas.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Las reservas brutas del Banco Central cerraron el viernes 18 de diciembre en **US$ 51.822 millones**, el nivel más alto desde septiembre de 2019. En la semana subieron US$ 2.140 millones y en lo que va del mes, US$ 4.386 millones (**+9,2%** respecto del cierre de noviembre, US$ 47.436 millones).",
+       "A fines de 2025 el BCRA anunció un programa de acumulación para 2026 con compras de entre **US$ 10.000 y US$ 17.000 millones**, según la demanda de dinero. Al 18 de diciembre, el saldo acumulado de compras superó los **US$ 17.000 millones**: llegó al techo con varias ruedas todavía por delante."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "US$ 51.822 M",
+        "Reservas brutas al 18 de diciembre, máximo desde septiembre de 2019"
+       ],
+       [
+        "+US$ 17.000 M",
+        "Compras del BCRA en 2026, el techo de su programa"
+       ],
+       [
+        "< 45%",
+        "Cobertura del nivel adecuado según el FMI a fin de 2026"
+       ]
+      ]
+     }
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. COMPRAS DEL BCRA EN EL MERCADO DE CAMBIOS, 2026 (US$ MILLONES)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261221-1-es.png",
+      "alt": "Barras de compras mensuales del BCRA en 2026: 1.158 en enero, 1.557 en febrero, 1.671 en marzo, 2.769 en abril, 2.596 en mayo, 1.418 en junio, 2.162 en julio, 768 en agosto, 473 en septiembre, 1.396 en octubre, 517 en noviembre y 542 en diciembre hasta el día 18."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, en base a datos del BCRA publicados por Infobae y MDZ. *Diciembre, al 18."
+    ],
+    [
+     "h",
+     "El ritmo de compras se moderó"
+    ],
+    [
+     "p",
+     "Abril y mayo superaron los US$ 2.500 millones cada uno. En cambio, septiembre (US$ 473 millones) y noviembre (US$ 517 millones) fueron los meses más flojos: entre agosto y diciembre se compró en promedio menos de la mitad que entre marzo y julio."
+    ],
+    [
+     "h",
+     "No todo es compra"
+    ],
+    [
+     "p",
+     "El salto de diciembre tiene dos impulsos adicionales: el desembolso del FMI por **US$ 845 millones** del jueves 17, tras la aprobación de la tercera revisión del programa, y la suba del precio del oro. Además, parte de los dólares comprados se transfirió al Tesoro para pagar deuda, por eso la suba de reservas no refleja uno a uno las compras."
+    ],
+    [
+     "ex",
+     "TABLA 1. LAS RESERVAS EN PERSPECTIVA"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dato",
+       "US$ millones"
+      ],
+      "rows": [
+       [
+        "Máximo histórico (abril de 2019)",
+        "77.478"
+       ],
+       [
+        "Cierre de noviembre de 2026",
+        "47.436"
+       ],
+       [
+        "18 de diciembre de 2026",
+        "51.822"
+       ],
+       [
+        "Distancia al máximo histórico",
+        "≈ 25.700"
+       ],
+       [
+        "Pagos del sector público hasta fin de 2027",
+        "≈ 29.900"
+       ]
+      ],
+      "bold": [
+       2
+      ],
+      "hot": [
+       2
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona, en base a BCRA, FMI (Staff Report de la tercera revisión) y prensa."
+    ],
+    [
+     "h",
+     "Por qué todavía no alcanza"
+    ],
+    [
+     "p",
+     "El dato diario es de reservas **brutas**: incluye encajes, swaps y otros pasivos que no son de libre disponibilidad. Según el Staff Report del FMI, a fines de 2026 las reservas cubrirían **menos del 45%** de su métrica de adecuación (ARA), y el sector público tiene pagos por unos **US$ 29.900 millones** hasta fines de 2027, de los cuales US$ 19.700 millones son capital."
+    ],
+    [
+     "h",
+     "La lectura de Aqsiona: qué significa para tu empresa"
+    ],
+    [
+     "cols",
+     [
+      [
+       [
+        "1. Previsibilidad cambiaria",
+        "Más reservas reducen el riesgo de un salto brusco del tipo de cambio. Eso da más previsibilidad para fijar precios, importar insumos y planificar inversiones."
+       ],
+       [
+        "2. Costo de financiamiento",
+        "Un Banco Central con más respaldo tiende a bajar el riesgo país y, con rezago, mejora las condiciones de crédito para el sector privado."
+       ]
+      ],
+      [
+       [
+        "3. Dependencia del flujo",
+        "Las compras se desaceleran cuando entran menos dólares, como en septiembre y noviembre. Conviene seguir la liquidación del agro y la cuenta financiera en los primeros meses de 2027."
+       ],
+       [
+        "4. ¿Qué mirar ahora?",
+        "Si el BCRA sostiene las compras en enero, cuánto de los vencimientos de deuda se paga con reservas propias y cómo evolucionan las reservas netas."
+       ]
+      ]
+     ]
+    ],
+    [
+     "quote",
+     "¿Es una buena noticia? Sí. ¿Significa que el frente externo está resuelto? Todavía no."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "Fuentes. BCRA, “Profundización del esquema de agregados monetarios: fase de re-monetización 2026”; Infobae y MDZ (18/12/2026), con datos del BCRA; FMI, Staff Report de la tercera revisión (citado por Infobae); El Economista (máximo de abril de 2019). Cálculos propios de Aqsiona.",
+      "Las compras mensuales surgen de datos del BCRA publicados por la prensa; el total es aproximado. Este análisis es informativo y no constituye una recomendación de inversión."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Finance",
+   "eyebrow": "RESERVES / ARGENTINA / 12.21.2026",
+   "title": "Reserves at their highest since 2019: what is behind it and what is still missing",
+   "summary": "The Central Bank's gross reserves closed at US$ 51.822 billion and it has already bought more than US$ 17 billion this year, the ceiling of its program. Why it is not enough yet and what it means for companies.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "The Central Bank's gross reserves closed on Friday, December 18, at **US$ 51.822 billion**, the highest level since September 2019. They rose US$ 2.14 billion during the week and US$ 4.386 billion so far this month (**+9.2%** from the end of November, US$ 47.436 billion).",
+       "In late 2025 the Central Bank announced an accumulation program for 2026 with purchases of **US$ 10 to 17 billion**, depending on money demand. As of December 18, cumulative purchases exceeded **US$ 17 billion**: it reached the ceiling with several trading days still to go."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "US$ 51.8 bn",
+        "Gross reserves on December 18, highest since September 2019"
+       ],
+       [
+        "+US$ 17 bn",
+        "Central Bank purchases in 2026, the ceiling of its program"
+       ],
+       [
+        "< 45%",
+        "Coverage of the adequate level at end-2026, according to the IMF"
+       ]
+      ]
+     }
+    ],
+    [
+     "ex",
+     "CHART 1. CENTRAL BANK PURCHASES IN THE FX MARKET, 2026 (US$ MILLION)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261221-1-en.png",
+      "alt": "Bars of the Central Bank's monthly purchases in 2026: 1,158 in January, 1,557 in February, 1,671 in March, 2,769 in April, 2,596 in May, 1,418 in June, 2,162 in July, 768 in August, 473 in September, 1,396 in October, 517 in November and 542 in December through the 18th."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on Central Bank data published by Infobae and MDZ. *December, through the 18th."
+    ],
+    [
+     "h",
+     "The pace of purchases slowed"
+    ],
+    [
+     "p",
+     "April and May exceeded US$ 2.5 billion each. September (US$ 473 million) and November (US$ 517 million), by contrast, were the weakest months: between August and December purchases averaged less than half of those between March and July."
+    ],
+    [
+     "h",
+     "Not everything is purchases"
+    ],
+    [
+     "p",
+     "December's jump had two additional drivers: the IMF disbursement of **US$ 845 million** on Thursday the 17th, after the approval of the program's third review, and the rise in the price of gold. In addition, part of the dollars purchased was transferred to the Treasury to pay debt, which is why the rise in reserves does not mirror purchases one to one."
+    ],
+    [
+     "ex",
+     "TABLE 1. RESERVES IN PERSPECTIVE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Item",
+       "US$ million"
+      ],
+      "rows": [
+       [
+        "All-time high (April 2019)",
+        "77,478"
+       ],
+       [
+        "End of November 2026",
+        "47,436"
+       ],
+       [
+        "December 18, 2026",
+        "51,822"
+       ],
+       [
+        "Gap to the all-time high",
+        "≈ 25,700"
+       ],
+       [
+        "Public sector payments through end-2027",
+        "≈ 29,900"
+       ]
+      ],
+      "bold": [
+       2
+      ],
+      "hot": [
+       2
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on the Central Bank, the IMF (third review Staff Report) and the press."
+    ],
+    [
+     "h",
+     "Why it is not enough yet"
+    ],
+    [
+     "p",
+     "The daily figure is **gross** reserves: it includes bank reserve requirements, swaps and other liabilities that are not freely available. According to the IMF Staff Report, at the end of 2026 reserves would cover **less than 45%** of its adequacy metric (ARA), and the public sector faces payments of about **US$ 29.9 billion** through the end of 2027, of which US$ 19.7 billion is principal."
+    ],
+    [
+     "h",
+     "Aqsiona's take: what it means for your company"
+    ],
+    [
+     "cols",
+     [
+      [
+       [
+        "1. Exchange-rate predictability",
+        "More reserves reduce the risk of a sharp jump in the exchange rate. That makes it easier to set prices, import inputs and plan investments."
+       ],
+       [
+        "2. Cost of financing",
+        "A Central Bank with more backing tends to lower country risk and, with a lag, improves credit conditions for the private sector."
+       ]
+      ],
+      [
+       [
+        "3. Dependence on inflows",
+        "Purchases slow when fewer dollars come in, as in September and November. Watch agricultural export proceeds and the financial account in early 2027."
+       ],
+       [
+        "4. What to watch now",
+        "Whether the Central Bank keeps buying in January, how much of the debt maturities is paid with its own reserves, and how net reserves evolve."
+       ]
+      ]
+     ]
+    ],
+    [
+     "quote",
+     "Is it good news? Yes. Does it mean the external front is solved? Not yet."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "Sources. Central Bank of Argentina, monetary aggregates framework: 2026 re-monetization phase; Infobae and MDZ (12/18/2026), with Central Bank data; IMF, third review Staff Report (cited by Infobae); El Economista (April 2019 high). Aqsiona calculations.",
+      "Monthly purchases come from Central Bank data published by the press; the total is approximate. This analysis is for information only and is not an investment recommendation."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261218",
   "section": "ar",
   "date": "2026-12-18",
