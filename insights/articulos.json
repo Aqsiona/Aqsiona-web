@@ -1,5 +1,596 @@
 [
  {
+  "id": "arg261222",
+  "section": "ar",
+  "date": "2026-12-22",
+  "min": 7,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Actividad",
+   "eyebrow": "ACTIVIDAD / ARGENTINA / 22.12.2026",
+   "title": "Actividad económica en Argentina: entre el estancamiento y la heterogeneidad sectorial",
+   "summary": "Evolución del EMAE, perspectivas de recuperación e implicancias para el sector empresarial.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "La economía argentina inició el cuarto trimestre de 2026 con señales de estancamiento, en un contexto caracterizado por dos trimestres consecutivos de contracción del Producto Bruto Interno (PBI). En octubre, el Estimador Mensual de Actividad Económica (EMAE) no registró variaciones respecto del mes anterior, mientras que presentó una disminución interanual del 1,8%.",
+       "La evolución sectorial evidencia una marcada heterogeneidad, con actividades vinculadas a los recursos naturales y los servicios turísticos en expansión, frente al deterioro del comercio y la industria manufacturera. Los resultados plantean interrogantes sobre la velocidad y sostenibilidad de la recuperación económica prevista para los próximos meses.",
+       "**Palabras clave:** actividad económica, crecimiento económico, ciclo económico, heterogeneidad sectorial, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "0,0%",
+        "Variación mensual de octubre"
+       ],
+       [
+        "−1,8%",
+        "Variación interanual"
+       ],
+       [
+        "+0,7%",
+        "Acumulado enero-octubre"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente de la actividad económica"
+    ],
+    [
+     "p",
+     "De acuerdo con los datos publicados por el Instituto Nacional de Estadística y Censos (INDEC), la actividad económica argentina registró en octubre de 2026 una interrupción de su dinámica contractiva mensual, aunque sin evidencias suficientes de una recuperación sostenida."
+    ],
+    [
+     "ex",
+     "TABLA 1. INDICADORES DEL EMAE, OCTUBRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Valor"
+      ],
+      "rows": [
+       [
+        "Variación mensual (desestacionalizada)",
+        "0,0%"
+       ],
+       [
+        "Variación interanual",
+        "−1,8%"
+       ],
+       [
+        "Tendencia-ciclo mensual",
+        "−0,1%"
+       ],
+       [
+        "Variación acumulada enero-octubre",
+        "+0,7%"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       1
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuente: INDEC (2026). Datos preliminares de octubre."
+    ],
+    [
+     "p",
+     "Este comportamiento adquiere particular relevancia considerando que el PBI desestacionalizado retrocedió un 1,0% durante el segundo trimestre y un 1,6% durante el tercero, configurando una situación de recesión técnica."
+    ],
+    [
+     "p",
+     "La estabilidad registrada en octubre no implica necesariamente un punto de inflexión en el ciclo económico. El componente tendencia-ciclo, que permite identificar movimientos subyacentes de la actividad, acumula siete meses consecutivos de variaciones negativas. Esta divergencia entre los indicadores sugiere que la economía atraviesa una fase de estabilización incipiente, pero todavía presenta dificultades para consolidar un proceso expansivo."
+    ],
+    [
+     "h",
+     "2. Desaceleración del crecimiento económico"
+    ],
+    [
+     "p",
+     "El análisis de las variaciones interanuales del EMAE permite identificar un progresivo deterioro del desempeño económico durante 2026. Mientras que en marzo el crecimiento acumulado alcanzaba el 2,4%, en octubre se redujo al 0,7%, lo que representa una pérdida de dinamismo de 1,7 puntos porcentuales."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. VARIACIÓN INTERANUAL DEL EMAE, JULIO-OCTUBRE DE 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261222-1-es.png",
+      "alt": "Barras de variación interanual del EMAE: −1,3% en julio, −1,5% en agosto, −1,1% en septiembre y −1,8% en octubre."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "Octubre constituye el cuarto mes consecutivo de contracción interanual y registra la mayor caída de 2026. La alternancia entre períodos de expansión y contracción mensual refleja las dificultades de la economía para establecer una trayectoria de crecimiento sostenido; el estancamiento de octubre interrumpe, además, las mejoras observadas en agosto y septiembre."
+    ],
+    [
+     "h",
+     "3. Heterogeneidad sectorial: una economía a dos velocidades"
+    ],
+    [
+     "p",
+     "Uno de los aspectos más relevantes de la coyuntura económica argentina es la creciente divergencia en el desempeño de las distintas ramas productivas. En octubre, solamente cuatro de los quince sectores relevados por el INDEC registraron tasas positivas de crecimiento interanual."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. ACTIVIDAD ECONÓMICA POR SECTOR PRODUCTIVO, OCTUBRE DE 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261222-2-es.png",
+      "alt": "Barras horizontales de variación interanual por sector: minas y canteras +11,5%, hoteles y restaurantes +8,4%, electricidad, gas y agua +2,6%, salud y servicios sociales +0,6%, industria manufacturera −2,6%, intermediación financiera −2,7%, transporte y comunicaciones −3,2% y comercio −5,6%."
+     }
+    ],
+    [
+     "cap",
+     "Variación porcentual interanual. Sectores seleccionados. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "La explotación de minas y canteras lideró el crecimiento sectorial, con una expansión interanual del 11,5%, seguida por hoteles y restaurantes, con un incremento del 8,4%. En contraposición, el comercio y la industria manufacturera registraron contracciones del 5,6% y del 2,6%, respectivamente."
+    ],
+    [
+     "p",
+     "Esta configuración evidencia una economía a dos velocidades, en la cual coexisten sectores con capacidad de expansión y actividades con dificultades para recuperar sus niveles de producción y comercialización."
+    ],
+    [
+     "h",
+     "4. Contribución sectorial al crecimiento agregado"
+    ],
+    [
+     "p",
+     "Las tasas de crecimiento sectoriales deben analizarse conjuntamente con la participación relativa de cada actividad en la estructura económica nacional. Una elevada tasa de expansión en un sector de menor peso relativo no necesariamente compensa la contracción de actividades con mayor participación en la generación de valor agregado."
+    ],
+    [
+     "ex",
+     "TABLA 2. INCIDENCIA SOBRE LA VARIACIÓN INTERANUAL DEL EMAE, OCTUBRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Sectores",
+       "Incidencia"
+      ],
+      "rows": [
+       [
+        "Minería + hoteles y restaurantes",
+        "+0,63 p.p."
+       ],
+       [
+        "Comercio + industria manufacturera",
+        "−1,15 p.p."
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       1
+      ]
+     }
+    ],
+    [
+     "cap",
+     "En puntos porcentuales. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "El crecimiento de las actividades más dinámicas resulta, por lo tanto, insuficiente para compensar la contracción de otros sectores de mayor peso en la estructura productiva."
+    ],
+    [
+     "h",
+     "5. Perspectivas de recuperación económica"
+    ],
+    [
+     "p",
+     "De acuerdo con el Relevamiento de Expectativas de Mercado (REM) de noviembre de 2026, publicado por el Banco Central de la República Argentina, los analistas proyectaban una recuperación del PBI del 1,5% para el cuarto trimestre de 2026 y del 0,9% para el primero de 2027."
+    ],
+    [
+     "ex",
+     "GRÁFICO 3. PERSPECTIVAS DE CRECIMIENTO ECONÓMICO"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261222-3-es.png",
+      "alt": "Variación trimestral desestacionalizada del PBI: observado −1,0% en el segundo trimestre y −1,6% en el tercero de 2026; proyectado por el REM +1,5% en el cuarto trimestre de 2026 y +0,9% en el primero de 2027."
+     }
+    ],
+    [
+     "cap",
+     "Variación trimestral desestacionalizada del PBI. Fuente: Aqsiona sobre la base de INDEC y REM-BCRA, noviembre de 2026."
+    ],
+    [
+     "p",
+     "No obstante, el estancamiento de octubre introduce un elemento adicional de incertidumbre sobre la materialización de dichas expectativas. Será necesario observar el desempeño de noviembre y diciembre para determinar si la actividad logra retomar una trayectoria expansiva. Debe considerarse que estas proyecciones corresponden a una encuesta de expectativas realizada antes de la publicación del EMAE de octubre y no constituyen pronósticos propios del BCRA."
+    ],
+    [
+     "h",
+     "6. Implicancias para el sector empresarial"
+    ],
+    [
+     "p",
+     "La divergencia sectorial plantea desafíos diferenciados para las empresas argentinas. La evolución de los indicadores agregados resulta insuficiente para caracterizar las perspectivas particulares de cada actividad económica."
+    ],
+    [
+     "ex",
+     "TABLA 3. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Demanda interna",
+        "Menor dinamismo comercial y mayor competencia por la demanda existente."
+       ],
+       [
+        "Capital de trabajo",
+        "Mayor relevancia de la gestión de inventarios, liquidez y costos operativos."
+       ],
+       [
+        "Inversiones",
+        "Necesidad de evaluar proyectos bajo diferentes escenarios de crecimiento."
+       ],
+       [
+        "Diversificación",
+        "Potenciales oportunidades de inserción en cadenas de valor de sectores dinámicos."
+       ],
+       [
+        "Planificación",
+        "Mayor importancia del seguimiento de indicadores sectoriales y macroeconómicos."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "En este contexto, la planificación empresarial para 2027 requiere incorporar escenarios alternativos de demanda y crecimiento, considerando tanto las perspectivas macroeconómicas como las características específicas de cada mercado."
+    ],
+    [
+     "h",
+     "7. Conclusiones"
+    ],
+    [
+     "p",
+     "Los resultados del EMAE correspondientes a octubre de 2026 permiten identificar una estabilización mensual de la actividad económica argentina, aunque todavía no aportan evidencia suficiente de una recuperación consolidada."
+    ],
+    [
+     "p",
+     "La persistencia de variaciones interanuales negativas, el deterioro de la tendencia-ciclo y la contracción de sectores relevantes como el comercio y la industria manufacturera reflejan las dificultades que enfrenta la economía para recuperar su dinamismo. Paralelamente, el crecimiento de determinadas actividades productivas evidencia oportunidades de expansión sectorial que no se manifiestan plenamente en los indicadores agregados."
+    ],
+    [
+     "quote",
+     "El principal desafío de la economía argentina no consiste únicamente en recuperar el crecimiento, sino en lograr que este sea sostenido y se extienda a una mayor proporción de su estructura productiva."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "Referencias bibliográficas. INDEC (2026). Estimador mensual de actividad económica. Octubre de 2026. INDEC (2026). Informe de avance del nivel de actividad. Tercer trimestre de 2026. BCRA (2026). Relevamiento de Expectativas de Mercado. Noviembre de 2026.",
+      "Nota metodológica: el artículo presenta un análisis descriptivo de información estadística oficial. Los datos son preliminares y pueden estar sujetos a revisiones posteriores. Las proyecciones se distinguen de los valores efectivamente observados."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Activity",
+   "eyebrow": "ACTIVITY / ARGENTINA / 12.22.2026",
+   "title": "Economic activity in Argentina: between stagnation and sectoral divergence",
+   "summary": "The monthly activity estimator (EMAE), recovery prospects and implications for businesses.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Argentina's economy entered the fourth quarter of 2026 showing signs of stagnation, after two consecutive quarters of contraction in Gross Domestic Product (GDP). In October, the Monthly Economic Activity Estimator (EMAE) was unchanged from the previous month and fell 1.8% year on year.",
+       "Sectoral performance is markedly uneven: activities linked to natural resources and tourism are expanding, while retail trade and manufacturing are deteriorating. The results raise questions about the speed and sustainability of the recovery expected for the coming months.",
+       "**Keywords:** economic activity, economic growth, business cycle, sectoral divergence, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "0.0%",
+        "Month-on-month, October"
+       ],
+       [
+        "−1.8%",
+        "Year on year"
+       ],
+       [
+        "+0.7%",
+        "January–October cumulative"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent economic activity"
+    ],
+    [
+     "p",
+     "According to data published by the National Institute of Statistics and Censuses (INDEC), Argentina's economic activity in October 2026 interrupted its monthly contraction, though without sufficient evidence of a sustained recovery."
+    ],
+    [
+     "ex",
+     "TABLE 1. EMAE INDICATORS, OCTOBER 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Month-on-month change (seasonally adjusted)",
+        "0.0%"
+       ],
+       [
+        "Year-on-year change",
+        "−1.8%"
+       ],
+       [
+        "Trend-cycle, monthly",
+        "−0.1%"
+       ],
+       [
+        "January–October cumulative change",
+        "+0.7%"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       1
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Source: INDEC (2026). Preliminary October data."
+    ],
+    [
+     "p",
+     "This is particularly relevant given that seasonally adjusted GDP fell 1.0% in the second quarter and 1.6% in the third, meeting the definition of a technical recession."
+    ],
+    [
+     "p",
+     "October's stability does not necessarily mark a turning point in the cycle. The trend-cycle component, which captures the underlying movement of activity, has posted seven consecutive monthly declines. This divergence between indicators suggests the economy is going through an incipient stabilization but still struggles to consolidate an expansion."
+    ],
+    [
+     "h",
+     "2. Slowing growth"
+    ],
+    [
+     "p",
+     "Year-on-year EMAE figures show a progressive deterioration in economic performance during 2026. While cumulative growth reached 2.4% in March, it had fallen to 0.7% by October, a loss of 1.7 percentage points of momentum."
+    ],
+    [
+     "ex",
+     "CHART 1. EMAE YEAR-ON-YEAR CHANGE, JULY–OCTOBER 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261222-1-en.png",
+      "alt": "Bars of year-on-year EMAE change: −1.3% in July, −1.5% in August, −1.1% in September and −1.8% in October."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "October was the fourth consecutive month of year-on-year contraction and the largest decline of 2026. The alternation between monthly expansion and contraction reflects the economy's difficulty in establishing a sustained growth path; October's stagnation also interrupts the improvements seen in August and September."
+    ],
+    [
+     "h",
+     "3. Sectoral divergence: a two-speed economy"
+    ],
+    [
+     "p",
+     "One of the most relevant features of Argentina's current situation is the growing divergence across productive sectors. In October, only four of the fifteen sectors tracked by INDEC posted positive year-on-year growth."
+    ],
+    [
+     "ex",
+     "CHART 2. ECONOMIC ACTIVITY BY SECTOR, OCTOBER 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261222-2-en.png",
+      "alt": "Horizontal bars of year-on-year change by sector: mining and quarrying +11.5%, hotels and restaurants +8.4%, electricity, gas and water +2.6%, health and social services +0.6%, manufacturing −2.6%, financial intermediation −2.7%, transport and communications −3.2% and retail and wholesale trade −5.6%."
+     }
+    ],
+    [
+     "cap",
+     "Year-on-year percentage change. Selected sectors. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "Mining and quarrying led sectoral growth with an 11.5% year-on-year expansion, followed by hotels and restaurants, up 8.4%. In contrast, retail and wholesale trade and manufacturing contracted 5.6% and 2.6%, respectively."
+    ],
+    [
+     "p",
+     "This configuration points to a two-speed economy, in which sectors able to expand coexist with activities struggling to recover their levels of production and sales."
+    ],
+    [
+     "h",
+     "4. Sectoral contribution to aggregate growth"
+    ],
+    [
+     "p",
+     "Sectoral growth rates must be read together with each activity's weight in the national economy. A high growth rate in a smaller sector does not necessarily offset the contraction of activities that generate a larger share of value added."
+    ],
+    [
+     "ex",
+     "TABLE 2. CONTRIBUTION TO EMAE YEAR-ON-YEAR CHANGE, OCTOBER 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Sectors",
+       "Contribution"
+      ],
+      "rows": [
+       [
+        "Mining + hotels and restaurants",
+        "+0.63 p.p."
+       ],
+       [
+        "Retail trade + manufacturing",
+        "−1.15 p.p."
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       1
+      ]
+     }
+    ],
+    [
+     "cap",
+     "In percentage points. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "Growth in the most dynamic activities is therefore insufficient to offset the contraction of sectors with a larger weight in the productive structure."
+    ],
+    [
+     "h",
+     "5. Recovery prospects"
+    ],
+    [
+     "p",
+     "According to the November 2026 Market Expectations Survey (REM) published by the Central Bank of Argentina, analysts projected GDP growth of 1.5% for the fourth quarter of 2026 and 0.9% for the first quarter of 2027."
+    ],
+    [
+     "ex",
+     "CHART 3. GROWTH OUTLOOK"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261222-3-en.png",
+      "alt": "Seasonally adjusted quarterly GDP change: observed −1.0% in Q2 and −1.6% in Q3 2026; projected by the REM +1.5% in Q4 2026 and +0.9% in Q1 2027."
+     }
+    ],
+    [
+     "cap",
+     "Seasonally adjusted quarter-on-quarter GDP change. Source: Aqsiona based on INDEC and REM-BCRA, November 2026."
+    ],
+    [
+     "p",
+     "However, October's stagnation adds uncertainty about whether those expectations will materialize. November and December data will show whether activity resumes an expansionary path. These projections come from an expectations survey conducted before the October EMAE release and are not the Central Bank's own forecasts."
+    ],
+    [
+     "h",
+     "6. Implications for businesses"
+    ],
+    [
+     "p",
+     "Sectoral divergence poses different challenges for Argentine companies. Aggregate indicators are not enough to describe the specific outlook of each activity."
+    ],
+    [
+     "ex",
+     "TABLE 3. BUSINESS IMPLICATIONS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Domestic demand",
+        "Weaker sales momentum and more competition for existing demand."
+       ],
+       [
+        "Working capital",
+        "Greater importance of inventory, liquidity and operating cost management."
+       ],
+       [
+        "Investment",
+        "Need to assess projects under different growth scenarios."
+       ],
+       [
+        "Diversification",
+        "Potential opportunities to join value chains in dynamic sectors."
+       ],
+       [
+        "Planning",
+        "Greater importance of tracking sectoral and macroeconomic indicators."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "In this context, business planning for 2027 needs to include alternative demand and growth scenarios, taking into account both the macroeconomic outlook and the specific features of each market."
+    ],
+    [
+     "h",
+     "7. Conclusions"
+    ],
+    [
+     "p",
+     "The October 2026 EMAE shows a monthly stabilization of Argentina's economic activity, but does not yet provide sufficient evidence of a consolidated recovery."
+    ],
+    [
+     "p",
+     "Persistent year-on-year declines, the weakening trend-cycle and the contraction of key sectors such as retail trade and manufacturing reflect the difficulties the economy faces in regaining momentum. At the same time, growth in certain activities reveals sectoral expansion opportunities that are not fully visible in the aggregate indicators."
+    ],
+    [
+     "quote",
+     "The main challenge for Argentina's economy is not only to return to growth, but to make that growth sustained and extend it to a larger share of its productive structure."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "References. INDEC (2026). Monthly economic activity estimator. October 2026. INDEC (2026). Preliminary report on the level of activity. Third quarter of 2026. BCRA (2026). Market Expectations Survey. November 2026.",
+      "Methodological note: this article is a descriptive analysis of official statistics. Data are preliminary and may be revised. Projections are distinguished from observed values."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261221",
   "section": "ar",
   "date": "2026-12-21",
