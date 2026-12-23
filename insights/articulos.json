@@ -1,5 +1,592 @@
 [
  {
+  "id": "arg261223",
+  "section": "ar",
+  "date": "2026-12-23",
+  "min": 6,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Sector externo",
+   "eyebrow": "SECTOR EXTERNO / ARGENTINA / 23.12.2026",
+   "title": "Balanza de pagos: superávit externo, con dólares que salen por las rentas",
+   "summary": "Cuenta corriente del tercer trimestre de 2026, deuda externa e implicancias para el sector empresarial.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "En el tercer trimestre de 2026, la cuenta corriente de la balanza de pagos registró un superávit de US$790 millones, de acuerdo con el Instituto Nacional de Estadística y Censos (INDEC). Se trata del segundo trimestre consecutivo con saldo positivo, aunque el resultado fue inferior al del segundo trimestre (US$2.230 millones, cifra revisada). El superávit de bienes, de US$8.455 millones, fue absorbido en su mayor parte por los déficits de ingreso primario (US$5.414 millones) y de servicios (US$2.979 millones).",
+       "Al 30 de septiembre, la deuda externa bruta alcanzó US$330.147 millones, con un aumento del 0,4% en el trimestre impulsado por el endeudamiento de las empresas.",
+       "**Palabras clave:** balanza de pagos, cuenta corriente, ingreso primario, deuda externa, posición de inversión internacional, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "+US$790 M",
+        "Cuenta corriente, tercer trimestre de 2026"
+       ],
+       [
+        "+US$8.455 M",
+        "Superávit de bienes"
+       ],
+       [
+        "US$330.147 M",
+        "Deuda externa bruta al 30 de septiembre"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente de la cuenta corriente"
+    ],
+    [
+     "ex",
+     "TABLA 1. INDICADORES DE LA CUENTA CORRIENTE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Valor"
+      ],
+      "rows": [
+       [
+        "Cuenta corriente, tercer trimestre de 2026",
+        "+US$790 millones"
+       ],
+       [
+        "Mismo trimestre de 2025",
+        "−US$2.100 millones"
+       ],
+       [
+        "Acumulado enero-septiembre de 2026",
+        "+US$609 millones"
+       ],
+       [
+        "Aumento de reservas por transacciones de la balanza de pagos",
+        "US$727 millones"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       0
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuente: INDEC (2026). Cifras provisorias."
+    ],
+    [
+     "p",
+     "La mejora interanual fue de US$2.890 millones. Sin embargo, la serie trimestral muestra una trayectoria irregular: superávit de US$1.922 millones en el cuarto trimestre de 2025, déficit de US$2.411 millones en el primero de 2026 y superávit de US$2.230 millones en el segundo."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. SALDO DE LA CUENTA CORRIENTE POR TRIMESTRE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223-1-es.png",
+      "alt": "Barras del saldo de la cuenta corriente por trimestre, en US$ millones: −2.100 en el tercer trimestre de 2025, +1.922 en el cuarto, −2.411 en el primero de 2026, +2.230 en el segundo y +790 en el tercero."
+     }
+    ],
+    [
+     "cap",
+     "En US$ millones. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "h",
+     "2. Análisis de los componentes"
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. COMPONENTES DE LA CUENTA CORRIENTE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223-2-es.png",
+      "alt": "Barras de los componentes de la cuenta corriente del tercer trimestre de 2026, en US$ millones: bienes +8.455, servicios −2.979, ingreso primario −5.414, ingreso secundario +728 y cuenta corriente +790."
+     }
+    ],
+    [
+     "cap",
+     "Tercer trimestre de 2026. En US$ millones. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "ex",
+     "TABLA 2. CUENTA CORRIENTE POR COMPONENTE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Componente",
+       "3.er trim. 2026",
+       "3.er trim. 2025"
+      ],
+      "rows": [
+       [
+        "Bienes",
+        "+8.455",
+        "+4.348"
+       ],
+       [
+        "Servicios",
+        "−2.979",
+        "−2.679"
+       ],
+       [
+        "Ingreso primario",
+        "−5.414",
+        "−4.276"
+       ],
+       [
+        "Ingreso secundario",
+        "+728",
+        "+506"
+       ],
+       [
+        "Cuenta corriente",
+        "+790",
+        "−2.100"
+       ]
+      ],
+      "bold": [
+       4
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: INDEC (2026). En US$ millones."
+    ],
+    [
+     "p",
+     "**2.1. Bienes.** Las exportaciones de bienes alcanzaron US$27.773 millones, un 16,7% más que en el mismo trimestre de 2025 (US$23.798 millones), mientras que las importaciones se mantuvieron prácticamente estables en US$19.318 millones (−0,7%). Como resultado, el superávit de bienes casi se duplicó."
+    ],
+    [
+     "p",
+     "**2.2. Ingreso primario.** El déficit de ingreso primario equivalió al 64% del superávit de bienes. Las utilidades y dividendos de la inversión directa registraron un saldo negativo de US$3.206 millones (débitos por US$3.836 millones) y los intereses, un saldo negativo de US$2.179 millones (pagos por US$3.267 millones frente a cobros por US$1.088 millones). Cabe señalar que la balanza de pagos registra la renta en base devengada, por lo que una parte de las utilidades puede reinvertirse en el país."
+    ],
+    [
+     "p",
+     "**2.3. Servicios.** El déficit de servicios, de US$2.979 millones, equivalió al 35% del superávit de bienes. El rubro viajes explicó US$1.323 millones de ese saldo negativo. Las exportaciones de servicios sumaron US$4.895 millones."
+    ],
+    [
+     "h",
+     "3. Cuenta financiera, reservas y posición de inversión internacional"
+    ],
+    [
+     "p",
+     "La cuenta financiera registró un egreso neto de US$596 millones, con una adquisición neta de activos financieros de US$5.355 millones y una emisión neta de pasivos de US$4.759 millones. Los activos de reserva aumentaron US$727 millones por transacciones de la balanza de pagos."
+    ],
+    [
+     "p",
+     "La posición de inversión internacional neta, a valor de mercado, se mantuvo acreedora, aunque se redujo de US$32.950 millones a fines de junio a US$24.584 millones a fines de septiembre, como consecuencia de un aumento de los pasivos externos (de US$484.180 a US$496.361 millones) mayor que el de los activos (de US$517.130 a US$520.945 millones)."
+    ],
+    [
+     "h",
+     "4. Deuda externa"
+    ],
+    [
+     "p",
+     "Al 30 de septiembre de 2026, la deuda externa bruta, a valor nominal, sumó US$330.147 millones, con un aumento de US$1.327 millones (0,4%) respecto de junio."
+    ],
+    [
+     "ex",
+     "GRÁFICO 3. DEUDA EXTERNA BRUTA POR SECTOR"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223-3-es.png",
+      "alt": "Barras horizontales de la deuda externa bruta por sector al 30 de septiembre de 2026, en US$ millones: gobierno general 179.487 (−0,8%), empresas, hogares e ISFLSH 110.179 (+2,8%), Banco Central 33.460 (+0,7%), sociedades captadoras de depósitos 5.312 (−5,3%) y otras sociedades financieras 1.710 (−6,7%)."
+     }
+    ],
+    [
+     "cap",
+     "Al 30 de septiembre de 2026. Valor nominal, en US$ millones. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "El gobierno general concentró US$179.487 millones (−0,8% en el trimestre), las sociedades no financieras, hogares e instituciones sin fines de lucro US$110.179 millones (+2,8%) y el Banco Central US$33.460 millones (+0,7%). Las sociedades captadoras de depósitos (US$5.312 millones; −5,3%) y otras sociedades financieras (US$1.710 millones; −6,7%) redujeron su deuda. Por moneda, el 68,2% estaba nominada en dólares estadounidenses y el 19,4% en derechos especiales de giro."
+    ],
+    [
+     "h",
+     "5. Perspectivas"
+    ],
+    [
+     "p",
+     "El superávit acumulado en 2026 (US$609 millones) es reducido en relación con la magnitud de los flujos involucrados. La continuidad del saldo positivo dependerá de dos factores: el sostenimiento de las exportaciones de bienes, que constituyen la principal fuente de divisas, y la evolución de los pagos de utilidades, dividendos e intereses al exterior."
+    ],
+    [
+     "h",
+     "6. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 3. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Tipo de cambio",
+        "El superávit corriente aporta divisas, aunque su menor magnitud reduce el margen frente a shocks."
+       ],
+       [
+        "Exportaciones",
+        "El saldo de bienes continúa siendo la principal fuente de dólares; su evolución anticipa condiciones del mercado de cambios."
+       ],
+       [
+        "Financiamiento",
+        "El aumento de la deuda externa de las empresas (+2,8% en el trimestre) indica que una parte del sector privado accede al financiamiento externo."
+       ],
+       [
+        "Deuda en moneda extranjera",
+        "Resulta conveniente revisar plazos y cobertura cambiaria de los pasivos en dólares."
+       ],
+       [
+        "Planificación",
+        "Conviene incorporar escenarios con un saldo externo menor en 2027."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "7. Conclusiones"
+    ],
+    [
+     "p",
+     "El tercer trimestre de 2026 confirma un superávit en la cuenta corriente, aunque de menor magnitud que el del trimestre anterior. El comercio de bienes genera un volumen creciente de divisas, pero la mayor parte se destina al pago de rentas y servicios al exterior."
+    ],
+    [
+     "p",
+     "En paralelo, la deuda externa total se mantuvo prácticamente estable, con un aumento del endeudamiento de las empresas y una leve reducción de la deuda del gobierno general."
+    ],
+    [
+     "quote",
+     "El comercio de bienes genera los dólares; las rentas y los servicios determinan cuántos permanecen en el país."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "Referencias bibliográficas. INDEC (2026). Balanza de pagos, posición de inversión internacional y deuda externa. Tercer trimestre de 2026. Publicado el 22 de diciembre de 2026: https://www.indec.gob.ar/uploads/informesdeprensa/bal_12_2616B6832B36.pdf",
+      "Nota metodológica: el artículo presenta un análisis descriptivo de información estadística oficial. Las cifras del tercer trimestre de 2026 son provisorias; el segundo trimestre fue revisado de US$2.214 a US$2.230 millones. La balanza de pagos se registra en base devengada, por lo que no es directamente comparable con el balance cambiario del BCRA (base caja). Los porcentajes de participación son cálculos propios sobre datos del INDEC."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "External sector",
+   "eyebrow": "EXTERNAL SECTOR / ARGENTINA / 12.23.2026",
+   "title": "Balance of payments: an external surplus, with dollars flowing out through income payments",
+   "summary": "Q3 2026 current account, external debt and implications for businesses.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "In the third quarter of 2026, Argentina's current account posted a surplus of US$790 million, according to the National Institute of Statistics and Censuses (INDEC). It was the second consecutive quarter with a positive balance, although smaller than in the second quarter (US$2,230 million, revised). The goods surplus of US$8,455 million was largely absorbed by the deficits in primary income (US$5,414 million) and services (US$2,979 million).",
+       "As of September 30, gross external debt reached US$330,147 million, up 0.4% in the quarter, driven by corporate borrowing.",
+       "**Keywords:** balance of payments, current account, primary income, external debt, international investment position, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "+US$790 M",
+        "Current account, Q3 2026"
+       ],
+       [
+        "+US$8,455 M",
+        "Goods surplus"
+       ],
+       [
+        "US$330,147 M",
+        "Gross external debt, September 30"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution of the current account"
+    ],
+    [
+     "ex",
+     "TABLE 1. CURRENT ACCOUNT INDICATORS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Current account, Q3 2026",
+        "+US$790 million"
+       ],
+       [
+        "Same quarter of 2025",
+        "−US$2,100 million"
+       ],
+       [
+        "January–September 2026 cumulative",
+        "+US$609 million"
+       ],
+       [
+        "Increase in reserves from balance of payments transactions",
+        "US$727 million"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       0
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Source: INDEC (2026). Provisional figures."
+    ],
+    [
+     "p",
+     "The year-on-year improvement was US$2,890 million. However, the quarterly series is uneven: a surplus of US$1,922 million in Q4 2025, a deficit of US$2,411 million in Q1 2026 and a surplus of US$2,230 million in Q2."
+    ],
+    [
+     "ex",
+     "CHART 1. CURRENT ACCOUNT BALANCE BY QUARTER"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223-1-en.png",
+      "alt": "Bars of the current account balance by quarter, in US$ millions: −2,100 in Q3 2025, +1,922 in Q4 2025, −2,411 in Q1 2026, +2,230 in Q2 2026 and +790 in Q3 2026."
+     }
+    ],
+    [
+     "cap",
+     "US$ millions. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "h",
+     "2. Analysis of the components"
+    ],
+    [
+     "ex",
+     "CHART 2. CURRENT ACCOUNT COMPONENTS"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223-2-en.png",
+      "alt": "Bars of the current account components in Q3 2026, in US$ millions: goods +8,455, services −2,979, primary income −5,414, secondary income +728 and current account +790."
+     }
+    ],
+    [
+     "cap",
+     "Third quarter of 2026. US$ millions. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "ex",
+     "TABLE 2. CURRENT ACCOUNT BY COMPONENT"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Component",
+       "Q3 2026",
+       "Q3 2025"
+      ],
+      "rows": [
+       [
+        "Goods",
+        "+8,455",
+        "+4,348"
+       ],
+       [
+        "Services",
+        "−2,979",
+        "−2,679"
+       ],
+       [
+        "Primary income",
+        "−5,414",
+        "−4,276"
+       ],
+       [
+        "Secondary income",
+        "+728",
+        "+506"
+       ],
+       [
+        "Current account",
+        "+790",
+        "−2,100"
+       ]
+      ],
+      "bold": [
+       4
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: INDEC (2026). US$ millions."
+    ],
+    [
+     "p",
+     "**2.1. Goods.** Goods exports reached US$27,773 million, 16.7% more than in the same quarter of 2025 (US$23,798 million), while imports were practically flat at US$19,318 million (−0.7%). As a result, the goods surplus almost doubled."
+    ],
+    [
+     "p",
+     "**2.2. Primary income.** The primary income deficit was equivalent to 64% of the goods surplus. Profits and dividends from direct investment showed a negative balance of US$3,206 million (debits of US$3,836 million), and interest a negative balance of US$2,179 million (payments of US$3,267 million against receipts of US$1,088 million). The balance of payments records income on an accrual basis, so part of the profits may be reinvested in the country."
+    ],
+    [
+     "p",
+     "**2.3. Services.** The services deficit of US$2,979 million was equivalent to 35% of the goods surplus. Travel accounted for US$1,323 million of that negative balance. Services exports totaled US$4,895 million."
+    ],
+    [
+     "h",
+     "3. Financial account, reserves and international investment position"
+    ],
+    [
+     "p",
+     "The financial account recorded a net outflow of US$596 million, with net acquisition of financial assets of US$5,355 million and net incurrence of liabilities of US$4,759 million. Reserve assets rose US$727 million from balance of payments transactions."
+    ],
+    [
+     "p",
+     "The net international investment position, at market value, remained a net creditor, although it fell from US$32,950 million at the end of June to US$24,584 million at the end of September, as external liabilities (from US$484,180 to US$496,361 million) rose more than assets (from US$517,130 to US$520,945 million)."
+    ],
+    [
+     "h",
+     "4. External debt"
+    ],
+    [
+     "p",
+     "As of September 30, 2026, gross external debt at nominal value totaled US$330,147 million, an increase of US$1,327 million (0.4%) from June."
+    ],
+    [
+     "ex",
+     "CHART 3. GROSS EXTERNAL DEBT BY SECTOR"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223-3-en.png",
+      "alt": "Horizontal bars of gross external debt by sector as of September 30, 2026, in US$ millions: general government 179,487 (−0.8%), corporates, households and NPISHs 110,179 (+2.8%), Central Bank 33,460 (+0.7%), deposit-taking corporations 5,312 (−5.3%) and other financial corporations 1,710 (−6.7%)."
+     }
+    ],
+    [
+     "cap",
+     "As of September 30, 2026. Nominal value, US$ millions. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "General government accounted for US$179,487 million (−0.8% in the quarter), non-financial corporations, households and non-profit institutions for US$110,179 million (+2.8%) and the Central Bank for US$33,460 million (+0.7%). Deposit-taking corporations (US$5,312 million; −5.3%) and other financial corporations (US$1,710 million; −6.7%) reduced their debt. By currency, 68.2% was denominated in US dollars and 19.4% in special drawing rights."
+    ],
+    [
+     "h",
+     "5. Outlook"
+    ],
+    [
+     "p",
+     "The surplus accumulated in 2026 (US$609 million) is small relative to the size of the flows involved. Whether the positive balance continues will depend on two factors: sustained goods exports, the main source of foreign currency, and the evolution of profit, dividend and interest payments abroad."
+    ],
+    [
+     "h",
+     "6. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 3. BUSINESS IMPLICATIONS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Exchange rate",
+        "The current account surplus brings in foreign currency, although its smaller size reduces the buffer against shocks."
+       ],
+       [
+        "Exports",
+        "The goods balance remains the main source of dollars; its evolution anticipates conditions in the foreign exchange market."
+       ],
+       [
+        "Financing",
+        "The rise in corporate external debt (+2.8% in the quarter) shows that part of the private sector has access to external financing."
+       ],
+       [
+        "Foreign currency debt",
+        "It is advisable to review maturities and currency hedging of dollar liabilities."
+       ],
+       [
+        "Planning",
+        "It is advisable to include scenarios with a smaller external balance in 2027."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "7. Conclusions"
+    ],
+    [
+     "p",
+     "The third quarter of 2026 confirms a current account surplus, although smaller than in the previous quarter. Goods trade generates a growing volume of foreign currency, but most of it goes to pay income and services abroad."
+    ],
+    [
+     "p",
+     "Meanwhile, total external debt remained practically stable, with higher corporate borrowing and a slight reduction in general government debt."
+    ],
+    [
+     "quote",
+     "Goods trade generates the dollars; income and services determine how many stay in the country."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "References. INDEC (2026). Balanza de pagos, posición de inversión internacional y deuda externa. Third quarter of 2026. Published December 22, 2026: https://www.indec.gob.ar/uploads/informesdeprensa/bal_12_2616B6832B36.pdf",
+      "Methodological note: this article is a descriptive analysis of official statistics. Q3 2026 figures are provisional; Q2 was revised from US$2,214 to US$2,230 million. The balance of payments is recorded on an accrual basis, so it is not directly comparable with the BCRA's foreign exchange balance (cash basis). Shares are Aqsiona's calculations based on INDEC data."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "int261222",
   "section": "intl",
   "date": "2026-12-22",
