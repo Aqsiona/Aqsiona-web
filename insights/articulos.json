@@ -1,5 +1,566 @@
 [
  {
+  "id": "int261222",
+  "section": "intl",
+  "date": "2026-12-22",
+  "min": 7,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Energía",
+   "eyebrow": "ENERGÍA / INTERNACIONAL / 22.12.2026",
+   "title": "Petróleo en alza: riesgo geopolítico global y ventana exportadora para la Argentina",
+   "summary": "El conflicto en el Golfo, la trayectoria del Brent, el superávit energético argentino e implicancias para el sector empresarial.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El precio internacional del petróleo volvió a subir a partir de nuevos ataques contra buques y terminales en el Golfo Pérsico. El 22 de diciembre, el Brent alcanzó US$91,82 por barril, su nivel más alto en casi dos semanas. De acuerdo con la Administración de Información Energética de los Estados Unidos (EIA), el precio promedio de 2026 se ubica en US$96 por barril, un 39% por encima del promedio de 2025.",
+       "En la Argentina, el shock externo coincide con la expansión de la producción no convencional: las exportaciones de combustibles y energía crecieron 88,3% interanual en noviembre, con aumentos tanto de precios como de cantidades. Las proyecciones oficiales anticipan, sin embargo, un barril más barato en 2027, lo que obliga a distinguir entre la ganancia transitoria de precio y la ganancia duradera de volumen.",
+       "**Palabras clave:** petróleo, Brent, riesgo geopolítico, balanza energética, Vaca Muerta, términos de intercambio."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "US$91,8",
+        "Brent, 22 de diciembre"
+       ],
+       [
+        "US$96",
+        "Brent promedio 2026 (EIA)"
+       ],
+       [
+        "+88,3%",
+        "Exportaciones energéticas argentinas, noviembre"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente del precio del petróleo"
+    ],
+    [
+     "p",
+     "Según Reuters, a las 12:14 GMT del 22 de diciembre el Brent subía 1,34% (US$1,21), a US$91,82 por barril, y el WTI avanzaba 1,27% (US$1,04), a US$82,71. Ambos marcadores alcanzaron su nivel más alto en casi dos semanas, luego de haber tocado la semana anterior su mínimo desde comienzos de agosto."
+    ],
+    [
+     "ex",
+     "TABLA 1. PRECIOS DEL PETRÓLEO"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Valor",
+       "Referencia"
+      ],
+      "rows": [
+       [
+        "Brent",
+        "US$91,82 por barril (+1,34%)",
+        "22/12/2026, 12:14 GMT"
+       ],
+       [
+        "WTI",
+        "US$82,71 por barril (+1,27%)",
+        "22/12/2026, 12:14 GMT"
+       ],
+       [
+        "Brent promedio 2025",
+        "US$69 por barril",
+        "EIA"
+       ],
+       [
+        "Brent promedio 2026",
+        "US$96 por barril",
+        "EIA, estimación de diciembre"
+       ],
+       [
+        "Brent promedio 2027",
+        "US$85 por barril",
+        "EIA, proyección"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       3
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Reuters (22/12/2026) y EIA, Short-Term Energy Outlook de diciembre de 2026."
+    ],
+    [
+     "p",
+     "El factor inmediato de la suba fue la renovación de los ataques contra el transporte marítimo: el domingo un proyectil impactó un buque tanque en la terminal saudí de Jazan y el martes otro buque fue alcanzado en el puerto iraquí de Basora. En sentido contrario, los datos de la Joint Organisations Data Initiative (JODI) mostraron que las exportaciones de crudo de Arabia Saudita aumentaron 16,5% en octubre respecto de septiembre, hasta 6,27 millones de barriles diarios, su nivel más alto desde febrero."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. PRECIO PROMEDIO ANUAL DEL BRENT"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261222-1-es.png",
+      "alt": "Barras del precio promedio anual del Brent en dólares por barril: 82 en 2023, 81 en 2024, 69 en 2025, 96 en 2026 y 85 proyectado para 2027."
+     }
+    ],
+    [
+     "cap",
+     "US$ por barril. 2027: proyección. Fuente: Aqsiona sobre la base de EIA, Short-Term Energy Outlook (diciembre de 2025 y diciembre de 2026)."
+    ],
+    [
+     "h",
+     "2. Oferta global y riesgo geopolítico"
+    ],
+    [
+     "p",
+     "El conflicto que involucra a Irán, iniciado a fines de febrero de 2026, alteró de manera significativa la oferta de crudo del Golfo. Según la EIA, la producción cerrada en Medio Oriente alcanzó un pico de 10,9 millones de barriles diarios en mayo y se redujo a 3,2 millones en noviembre. A medida que esos barriles regresan al mercado por rutas alternativas, los inventarios globales vuelven a acumularse: más de 1,2 millones de barriles diarios en el cuarto trimestre de 2026, tras dos trimestres de fuertes descensos."
+    ],
+    [
+     "p",
+     "La normalización, no obstante, es frágil. La propia EIA advierte que el Estrecho de Ormuz y las rutas alternativas continúan expuestos a interrupciones, lo que añade volatilidad de corto plazo a los precios. El mercado oscila así entre dos fuerzas: la recuperación gradual de la oferta y la persistencia del riesgo sobre el transporte."
+    ],
+    [
+     "h",
+     "3. El impacto en la Argentina: precio y volumen"
+    ],
+    [
+     "p",
+     "La Argentina enfrenta este escenario con una posición muy distinta a la de shocks petroleros anteriores. De acuerdo con el INDEC, en noviembre de 2026 las exportaciones de combustibles y energía sumaron US$1.918 millones, un 88,3% más que un año antes. El incremento combinó una suba de precios de 58,7% y un aumento de cantidades de 18,8%; fue el único de los grandes rubros de exportación que vendió más volumen en el mes."
+    ],
+    [
+     "ex",
+     "TABLA 2. COMERCIO EXTERIOR ENERGÉTICO, NOVIEMBRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador (INDEC)",
+       "Noviembre 2026",
+       "Variación interanual"
+      ],
+      "rows": [
+       [
+        "Exportaciones de combustibles y energía",
+        "US$1.918 millones",
+        "+88,3%"
+       ],
+       [
+        "Precios de exportación del rubro",
+        "—",
+        "+58,7%"
+       ],
+       [
+        "Cantidades exportadas del rubro",
+        "—",
+        "+18,8%"
+       ],
+       [
+        "Importaciones de combustibles y lubricantes",
+        "US$139 millones",
+        "−6,7%"
+       ],
+       [
+        "Saldo comercial total",
+        "US$3.259 millones",
+        "—"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       0
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuente: INDEC (2026). Intercambio comercial argentino. Noviembre de 2026."
+    ],
+    [
+     "p",
+     "La diferencia entre las exportaciones del rubro y las importaciones de combustibles y lubricantes ronda los US$1.779 millones, más de la mitad del superávit comercial del mes (cálculo de Aqsiona; aproximación que no reemplaza al saldo de la balanza energética oficial). En el acumulado de enero a noviembre, las exportaciones energéticas crecieron 61%, con aportes similares de precios (+26,0%) y cantidades (+27,7%), en un año en que el superávit comercial total alcanzó US$27.876 millones."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. EXPORTACIONES DE COMBUSTIBLES Y ENERGÍA: DESCOMPOSICIÓN DE LA VARIACIÓN INTERANUAL"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261222-2-es.png",
+      "alt": "Barras de variación interanual de las exportaciones de combustibles y energía. Noviembre de 2026: precios +58,7%, cantidades +18,8%, valor +88,3%. Enero-noviembre de 2026: precios +26,0%, cantidades +27,7%, valor +61,0%."
+     }
+    ],
+    [
+     "cap",
+     "Variación porcentual interanual. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "La contracara es el gas. Según un informe de la consultora Economía y Energía, entre enero y septiembre las importaciones de gas y GNL aumentaron 70%, con precios 39% más altos, y fueron el único componente que restó a la balanza energética. Un petróleo caro beneficia al exportador de crudo, pero encarece el abastecimiento invernal de gas."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "La EIA proyecta un Brent promedio de US$85 por barril en 2027, por debajo de US$90 en el segundo trimestre y cercano a US$77 en el cuarto, bajo el supuesto de que la producción de Medio Oriente fuera de Irán recupere sus niveles previos al conflicto hacia mediados de año. Estas cifras son proyecciones y están sujetas a la evolución del conflicto."
+    ],
+    [
+     "p",
+     "Para la Argentina, el escenario implica que el componente precio de las exportaciones energéticas tenderá a moderarse, mientras que el componente cantidad dependerá de la continuidad de las inversiones en producción y en infraestructura de evacuación. En la agenda inmediata figuran el dato de inflación PCE de los Estados Unidos, el 23 de diciembre, y la evolución del transporte marítimo en el Golfo."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 3. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancia"
+      ],
+      "rows": [
+       [
+        "Cadena de valor de Vaca Muerta",
+        "La demanda de servicios, equipos e insumos depende más del volumen de producción que del precio coyuntural."
+       ],
+       [
+        "Planificación 2027",
+        "Resulta prudente presupuestar con un barril inferior al actual, en línea con las proyecciones oficiales."
+       ],
+       [
+        "Costos operativos",
+        "El combustible y el flete permanecen expuestos a una alta volatilidad, en especial en logística y transporte."
+       ],
+       [
+        "Frente externo",
+        "El ingreso de divisas energéticas fortalece la balanza comercial, aunque no compensa por sí solo la debilidad de la demanda interna."
+       ],
+       [
+        "Energía para la industria",
+        "El costo del gas importado en invierno puede trasladarse a las tarifas de los usuarios industriales."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "El conflicto en el Golfo Pérsico volvió a colocar al petróleo en el centro de la agenda económica global. Para la Argentina, el shock tiene un saldo favorable en el plano externo, porque coincide con un aumento sostenido de la producción y las exportaciones energéticas. Sin embargo, las proyecciones oficiales anticipan una moderación de los precios en 2027, lo que vuelve transitoria buena parte de la ganancia actual."
+    ],
+    [
+     "quote",
+     "La ventaja duradera no la otorga el barril caro, sino la capacidad de producir y exportar más."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "Referencias bibliográficas. EIA (2026). Short-Term Energy Outlook. Diciembre de 2026. EIA (2025). Short-Term Energy Outlook. Diciembre de 2025. INDEC (2026). Intercambio comercial argentino. Noviembre de 2026. Reuters (2026). Oil prices rise as Middle East shipping risks dent supply optimism. 22 de diciembre. Oil & Gas Journal (2026). EIA: Brent to average $85/bbl in 2027 as global oil inventories build. 8 de diciembre. El Economista (2026). Ormuz le dio más dólares al petróleo argentino, pero el gas sigue siendo una cuenta pendiente. 30 de octubre.",
+      "Nota metodológica: los datos de comercio exterior son oficiales y preliminares, sujetos a revisión. Las cotizaciones del petróleo corresponden a valores intradiarios y pueden diferir de los precios de cierre. Las cifras de 2027 son proyecciones de la EIA. El saldo aproximado del rubro energético es un cálculo de Aqsiona."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Energy",
+   "eyebrow": "ENERGY / INTERNATIONAL / 12.22.2026",
+   "title": "Oil on the rise: global geopolitical risk and an export window for Argentina",
+   "summary": "The Gulf conflict, the path of Brent, Argentina's energy surplus and implications for businesses.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "International oil prices rose again after new attacks on ships and terminals in the Persian Gulf. On December 22, Brent reached US$91.82 per barrel, its highest level in almost two weeks. According to the US Energy Information Administration (EIA), the 2026 average stands at US$96 per barrel, 39% above the 2025 average.",
+       "In Argentina, the external shock coincides with the expansion of unconventional output: exports of fuels and energy grew 88.3% year on year in November, driven by both higher prices and higher volumes. Official projections, however, point to a cheaper barrel in 2027, which makes it necessary to distinguish between the transitory gain from prices and the lasting gain from volumes.",
+       "**Keywords:** oil, Brent, geopolitical risk, energy balance, Vaca Muerta, terms of trade."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "US$91.8",
+        "Brent, December 22"
+       ],
+       [
+        "US$96",
+        "Average Brent 2026 (EIA)"
+       ],
+       [
+        "+88.3%",
+        "Argentine energy exports, November"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution of oil prices"
+    ],
+    [
+     "p",
+     "According to Reuters, at 12:14 GMT on December 22 Brent was up 1.34% (US$1.21) at US$91.82 per barrel, and WTI was up 1.27% (US$1.04) at US$82.71. Both benchmarks reached their highest level in almost two weeks, after hitting their lowest since early August the previous week."
+    ],
+    [
+     "ex",
+     "TABLE 1. OIL PRICES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Value",
+       "Reference"
+      ],
+      "rows": [
+       [
+        "Brent",
+        "US$91.82 per barrel (+1.34%)",
+        "12/22/2026, 12:14 GMT"
+       ],
+       [
+        "WTI",
+        "US$82.71 per barrel (+1.27%)",
+        "12/22/2026, 12:14 GMT"
+       ],
+       [
+        "Average Brent 2025",
+        "US$69 per barrel",
+        "EIA"
+       ],
+       [
+        "Average Brent 2026",
+        "US$96 per barrel",
+        "EIA, December estimate"
+       ],
+       [
+        "Average Brent 2027",
+        "US$85 per barrel",
+        "EIA, projection"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       3
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Source: Reuters (12/22/2026) and EIA, Short-Term Energy Outlook, December 2026."
+    ],
+    [
+     "p",
+     "The immediate trigger was renewed attacks on shipping: on Sunday a projectile hit a tanker at the Saudi terminal of Jazan, and on Tuesday another vessel was struck at the Iraqi port of Basra. Pulling the other way, data from the Joint Organisations Data Initiative (JODI) showed that Saudi crude exports rose 16.5% in October from September, to 6.27 million barrels per day, their highest since February."
+    ],
+    [
+     "ex",
+     "CHART 1. ANNUAL AVERAGE BRENT PRICE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261222-1-en.png",
+      "alt": "Bars of the annual average Brent price in dollars per barrel: 82 in 2023, 81 in 2024, 69 in 2025, 96 in 2026 and a projected 85 in 2027."
+     }
+    ],
+    [
+     "cap",
+     "US$ per barrel. 2027: projection. Source: Aqsiona based on EIA, Short-Term Energy Outlook (December 2025 and December 2026)."
+    ],
+    [
+     "h",
+     "2. Global supply and geopolitical risk"
+    ],
+    [
+     "p",
+     "The conflict involving Iran, which began in late February 2026, significantly disrupted Gulf crude supply. According to the EIA, shut-in production in the Middle East peaked at 10.9 million barrels per day in May and fell to 3.2 million in November. As those barrels return to the market through alternative routes, global inventories are building again: more than 1.2 million barrels per day in the fourth quarter of 2026, after two quarters of steep draws."
+    ],
+    [
+     "p",
+     "The normalization, however, is fragile. The EIA itself warns that the Strait of Hormuz and alternative routes remain exposed to disruptions, adding short-term price volatility. The market thus swings between two forces: the gradual recovery of supply and the persistent risk to shipping."
+    ],
+    [
+     "h",
+     "3. The impact on Argentina: price and volume"
+    ],
+    [
+     "p",
+     "Argentina faces this scenario from a very different position than in previous oil shocks. According to INDEC, in November 2026 exports of fuels and energy totaled US$1,918 million, 88.3% more than a year earlier. The increase combined a 58.7% rise in prices and an 18.8% increase in volumes; it was the only major export category that sold more volume in the month."
+    ],
+    [
+     "ex",
+     "TABLE 2. ENERGY TRADE, NOVEMBER 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator (INDEC)",
+       "November 2026",
+       "Year-on-year change"
+      ],
+      "rows": [
+       [
+        "Exports of fuels and energy",
+        "US$1,918 million",
+        "+88.3%"
+       ],
+       [
+        "Export prices of the category",
+        "—",
+        "+58.7%"
+       ],
+       [
+        "Export volumes of the category",
+        "—",
+        "+18.8%"
+       ],
+       [
+        "Imports of fuels and lubricants",
+        "US$139 million",
+        "−6.7%"
+       ],
+       [
+        "Total trade balance",
+        "US$3,259 million",
+        "—"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       0
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Source: INDEC (2026). Argentine trade. November 2026."
+    ],
+    [
+     "p",
+     "The difference between the category's exports and imports of fuels and lubricants is about US$1,779 million, more than half of the month's trade surplus (Aqsiona's calculation; an approximation that does not replace the official energy balance). In January-November, energy exports grew 61%, with similar contributions from prices (+26.0%) and volumes (+27.7%), in a year in which the total trade surplus reached US$27,876 million."
+    ],
+    [
+     "ex",
+     "CHART 2. EXPORTS OF FUELS AND ENERGY: BREAKDOWN OF THE YEAR-ON-YEAR CHANGE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261222-2-en.png",
+      "alt": "Bars of the year-on-year change in exports of fuels and energy. November 2026: prices +58.7%, volumes +18.8%, value +88.3%. January-November 2026: prices +26.0%, volumes +27.7%, value +61.0%."
+     }
+    ],
+    [
+     "cap",
+     "Year-on-year percentage change. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "The flip side is gas. According to a report by the consultancy Economía y Energía, between January and September imports of gas and LNG rose 70%, with prices 39% higher, and were the only component that subtracted from the energy balance. Expensive oil benefits crude exporters but makes winter gas supply more costly."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "The EIA projects Brent to average US$85 per barrel in 2027, below US$90 in the second quarter and close to US$77 in the fourth, assuming Middle East production outside Iran returns to pre-conflict levels by mid-year. These figures are projections and depend on how the conflict evolves."
+    ],
+    [
+     "p",
+     "For Argentina, this means the price component of energy exports is likely to moderate, while the volume component will depend on continued investment in production and in evacuation infrastructure. The immediate agenda includes the US PCE inflation release on December 23 and developments in Gulf shipping."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 3. BUSINESS IMPLICATIONS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Implication"
+      ],
+      "rows": [
+       [
+        "Vaca Muerta value chain",
+        "Demand for services, equipment and inputs depends more on production volumes than on short-term prices."
+       ],
+       [
+        "2027 planning",
+        "It is prudent to budget with a lower oil price than today's, in line with official projections."
+       ],
+       [
+        "Operating costs",
+        "Fuel and freight remain highly volatile, especially in logistics and transport."
+       ],
+       [
+        "External accounts",
+        "Energy export revenues strengthen the trade balance, but do not by themselves offset weak domestic demand."
+       ],
+       [
+        "Energy for industry",
+        "The cost of imported gas in winter may pass through to industrial users' tariffs."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "The Persian Gulf conflict has put oil back at the center of the global economic agenda. For Argentina, the shock is net positive on the external front, because it coincides with a sustained increase in energy production and exports. However, official projections anticipate lower prices in 2027, which makes much of the current gain transitory."
+    ],
+    [
+     "quote",
+     "The lasting advantage does not come from an expensive barrel, but from the capacity to produce and export more."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "References. EIA (2026). Short-Term Energy Outlook. December 2026. EIA (2025). Short-Term Energy Outlook. December 2025. INDEC (2026). Intercambio comercial argentino. November 2026. Reuters (2026). Oil prices rise as Middle East shipping risks dent supply optimism. December 22. Oil & Gas Journal (2026). EIA: Brent to average $85/bbl in 2027 as global oil inventories build. December 8. El Economista (2026). Ormuz le dio más dólares al petróleo argentino, pero el gas sigue siendo una cuenta pendiente. October 30.",
+      "Methodological note: trade data are official and preliminary, subject to revision. Oil prices are intraday quotes and may differ from closing prices. 2027 figures are EIA projections. The approximate energy balance is Aqsiona's calculation."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261222",
   "section": "ar",
   "date": "2026-12-22",
