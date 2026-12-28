@@ -46,7 +46,7 @@ header .menu-toggle{color:#F6F5F2;}
 /* "A" flotante */
 .dyn-mark{position:absolute;right:clamp(10px,7vw,120px);top:50%;width:clamp(180px,26vw,380px);transform:translateY(-55%);z-index:1;pointer-events:none;
   filter:drop-shadow(0 30px 60px rgba(242,96,10,.35));animation:dynFloat 7s ease-in-out infinite;}
-.dyn-mark img{width:100%;height:auto;display:block;}
+.dyn-mark img,.dyn-mark svg{width:100%;height:auto;display:block;}
 .dyn-mark::after{content:"";position:absolute;left:10%;right:10%;bottom:-18%;height:16%;border-radius:50%;background:radial-gradient(ellipse,rgba(242,96,10,.45),rgba(242,96,10,0) 70%);filter:blur(10px);animation:dynShadow 7s ease-in-out infinite;}
 @keyframes dynFloat{0%,100%{transform:translateY(-55%) rotate(-2deg)}50%{transform:translateY(-62%) rotate(2deg)}}
 @keyframes dynShadow{0%,100%{opacity:.9;transform:scaleX(1)}50%{opacity:.5;transform:scaleX(.8)}}
@@ -2291,8 +2291,8 @@ header.is-scrolled{box-shadow:0 8px 24px -16px rgba(11,11,13,0.45);background:rg
 
   /* 3. "A" flotante en el hero */
   var hero=document.getElementById('inicio');
-  var logo=document.querySelector('header .lockup img');
-  if(hero&&logo){var m=document.createElement('div');m.className='dyn-mark';m.setAttribute('aria-hidden','true');m.innerHTML='<img alt="" src="'+logo.getAttribute('src')+'">';hero.appendChild(m);
+  var MARK='<svg role="presentation" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 310"><defs><linearGradient id="aqg" x1="0" y1="306" x2="360" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#D23A02"/><stop offset=".55" stop-color="#F2650A"/><stop offset="1" stop-color="#FF8A0C"/></linearGradient></defs><path fill="url(#aqg)" stroke="url(#aqg)" stroke-width="3" stroke-linejoin="round" d="M167 25 L246 150 L196 175 L168 131 L105 243 Q227 146 350 146 Q352 149 349 150 Q217 199 84 300 L10 300 Z M219 218 L267 193 L329 299 L264 299 Z M234 107 L263 84 L264 152 L262 152 Z M274 71 L306 48 L306 142 L274 146 Z M316 39 L354 11 L354 134 L316 141 Z"/></svg>';
+  if(hero){var m=document.createElement('div');m.className='dyn-mark';m.setAttribute('aria-hidden','true');m.innerHTML=MARK;hero.appendChild(m);
     if(!reduce)window.addEventListener('mousemove',function(e){var dx=(e.clientX/innerWidth-.5)*18,dy=(e.clientY/innerHeight-.5)*14;m.style.translate=dx+'px '+dy+'px';},{passive:true});}
 
   /* 4. Índice lateral */
