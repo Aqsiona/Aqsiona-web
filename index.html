@@ -1,4 +1,102 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style id="dyn-css">
+/* ===== Formato dinámico (inspirado en sitios tipo "relato al hacer scroll") ===== */
+:root{--ink:#121316;--ink-2:#1B1D21;}
+/* Encabezado: colores claros originales */
+.dyn-need{display:inline-flex;align-items:center;gap:9px;margin-right:14px;padding:11px 20px;border:0;border-radius:999px;
+  background:var(--accent);color:#16171A;font:600 13px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;
+  box-shadow:0 0 0 0 rgba(242,96,10,.55);animation:dynPulse 2.8s ease-out infinite;transition:transform .2s;}
+.dyn-need:hover{transform:translateY(-1px) scale(1.03);}
+.dyn-need svg{width:15px;height:15px;}
+@keyframes dynPulse{0%{box-shadow:0 0 0 0 rgba(242,96,10,.5)}70%{box-shadow:0 0 0 14px rgba(242,96,10,0)}100%{box-shadow:0 0 0 0 rgba(242,96,10,0)}}
+@media (max-width:900px){.dyn-need{padding:9px 13px;font-size:11px;margin-right:8px}.dyn-need span{display:none}}
+
+/* Hero claro a pantalla completa */
+.hero{background:var(--bg);color:var(--black);min-height:calc(100vh - 150px);display:flex;align-items:center;padding:90px 0 150px!important;border-bottom:0!important;}
+.hero > .wrap{width:100%;}
+.hero .eyebrow{color:var(--muted)!important;font:600 13px/1.3 var(--mono);letter-spacing:.16em;}
+.hero h1{font-size:clamp(40px,6.2vw,84px)!important;line-height:1.02!important;color:var(--black)!important;letter-spacing:-.02em;}
+.hero h1 .dyn-l1,.hero h1 .dyn-l2{display:block;}
+.hero .btn{border-radius:999px!important;}
+.hero-stat .n::after{content:"";display:block;width:26px;height:3px;background:var(--accent);margin-top:10px;border-radius:2px;}
+.dyn-prompts{margin-top:34px;border-left:2px solid var(--accent);padding-left:18px;display:grid;gap:14px;max-width:460px;}
+.dyn-prompts button,.dyn-prompts a{all:unset;cursor:pointer;display:flex;gap:12px;align-items:flex-start;color:var(--muted);font-size:15px;line-height:1.45;}
+.dyn-prompts b{color:var(--black);}
+.dyn-prompts .ic{color:var(--accent);font-weight:700;flex:0 0 auto;}
+.dyn-prompts button:hover b,.dyn-prompts a:hover b{color:var(--accent);}
+/* Apariciones al bajar */
+html,body{overflow-x:clip;}
+.dyn-index{transition:opacity .3s;}.in-ix .dyn-index{opacity:0;pointer-events:none;}
+[data-rv]{opacity:0!important;transition:none!important;}
+[data-rv="up"]{transform:translateY(70px)!important;}
+[data-rv="left"]{transform:translateX(-90px)!important;}
+[data-rv="right"]{transform:translateX(90px)!important;}
+[data-rv="zoom"]{transform:scale(.86)!important;}
+.dyn-words .dw{opacity:.2;transition:opacity .35s ease;}
+.dyn-words .dw.lit{opacity:1;}
+/* Curva "Seguí bajando" */
+.dyn-curve{position:relative;height:0;z-index:3;}
+.dyn-curve .shape{position:absolute;left:0;right:0;bottom:0;height:110px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0;box-shadow:0 -2px 0 var(--accent);}
+.dyn-curve a{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;
+  font:600 11px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--black);}
+.dyn-curve a i{display:block;width:22px;height:34px;border:2px solid var(--black);border-radius:12px;position:relative;}
+.dyn-curve a i::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;border-radius:2px;background:var(--accent);animation:dynWheel 1.6s ease-in-out infinite;}
+@keyframes dynWheel{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+/* Cinta de palabras */
+.dyn-marquee{overflow:hidden;background:var(--bg);padding:36px 0 6px;white-space:nowrap;border-bottom:1px solid var(--line);}
+.dyn-marquee .tr{display:inline-flex;gap:46px;animation:dynMq 38s linear infinite;padding-left:46px;}
+.dyn-marquee span{font:700 clamp(34px,5vw,64px)/1 var(--display);color:transparent;-webkit-text-stroke:1.3px rgba(22,23,26,.55);letter-spacing:-.01em;}
+.dyn-marquee span:nth-child(odd){color:var(--accent);-webkit-text-stroke:0;}
+@keyframes dynMq{to{transform:translateX(-50%)}}
+/* Títulos con revelado palabra por palabra */
+.dyn-split .w{display:inline-block;opacity:0;transform:translateY(.55em);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);}
+.dyn-split.dyn-on .w{opacity:1;transform:none;}
+.dyn-split .w.em{color:var(--accent);font-style:italic;}
+/* Números grandes en servicios */
+.service .num{font-size:clamp(40px,4.4vw,64px)!important;font-family:var(--display)!important;color:transparent!important;-webkit-text-stroke:1.4px var(--accent);line-height:1;transition:color .3s;}
+.service.a .num{-webkit-text-stroke-color:var(--black);}
+.service.b:hover .num{color:var(--accent)!important;}.service.a:hover .num{color:var(--black)!important;}
+.service,.who-item,.sector,.insight{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;}
+.service:hover,.who-item:hover,.sector:hover,.insight:hover{transform:translateY(-6px);box-shadow:0 22px 40px -26px rgba(22,23,26,.45);}
+/* Índice lateral */
+.dyn-index{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;align-items:flex-end;gap:4px;}
+.dyn-index .lbl{font:600 10px/1 var(--mono);letter-spacing:.2em;color:var(--muted);margin-bottom:6px;}
+.dyn-index button{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;height:26px;}
+.dyn-index button span{font:600 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:#16171A;color:#F6F5F2;opacity:0;transform:translateX(8px);transition:.25s;pointer-events:none;}
+.dyn-index button i{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--muted);transition:.25s;box-sizing:border-box;background:transparent;}
+.dyn-index button:hover span,.dyn-index button.on span{opacity:1;transform:none;}
+.dyn-index button.on i{width:14px;height:14px;border-color:var(--accent);background:var(--accent);box-shadow:0 0 0 4px rgba(242,96,10,.2);}
+@media (max-width:1100px){.dyn-index{display:none}}
+/* CTA flotante */
+.dyn-fab{position:fixed;right:26px;bottom:24px;z-index:95;display:flex;align-items:center;gap:14px;padding:9px 22px 9px 9px;border-radius:999px;
+  background:linear-gradient(90deg,#F2600A,#F58A3C);color:#16171A;box-shadow:0 18px 40px -14px rgba(242,96,10,.7),inset 0 0 0 2px rgba(255,255,255,.35);
+  transform:translateY(140%);opacity:0;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s;cursor:pointer;border:0;font-family:var(--sans);text-align:left;}
+.dyn-fab.show{transform:none;opacity:1;}
+.dyn-fab .c{width:46px;height:46px;border-radius:50%;background:#16171A;color:#F2600A;display:grid;place-items:center;flex:0 0 auto;}
+.dyn-fab .c svg{width:22px;height:22px;}
+.dyn-fab b{display:block;font:700 15px/1.1 var(--display);letter-spacing:.12em;text-transform:uppercase;}
+.dyn-fab small{display:block;font-size:12.5px;font-weight:600;opacity:.85;margin-top:3px;}
+.dyn-fab:hover{transform:translateY(-3px);}
+@media (max-width:600px){.dyn-fab{right:14px;bottom:14px;padding:7px 16px 7px 7px}.dyn-fab .c{width:38px;height:38px}.dyn-fab b{font-size:13px}.dyn-fab small{display:none}}
+/* Panel "¿Qué necesitás?" */
+.dyn-ov{position:fixed;inset:0;z-index:300;background:rgba(10,10,12,.72);backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding:6vh 18px;opacity:0;pointer-events:none;transition:opacity .3s;}
+.dyn-ov.open{opacity:1;pointer-events:auto;}
+.dyn-ov .pn{background:#F6F5F2;border-radius:22px;max-width:880px;width:100%;padding:34px clamp(20px,4vw,44px) 38px;transform:translateY(24px) scale(.98);transition:transform .4s cubic-bezier(.2,.8,.2,1);max-height:88vh;overflow:auto;position:relative;}
+.dyn-ov.open .pn{transform:none;}
+.dyn-ov h2{font:700 clamp(30px,4vw,44px)/1 var(--display);color:#16171A;}
+.dyn-ov h2 em{color:var(--accent);}
+.dyn-ov p.l{color:var(--muted);margin:10px 0 24px;}
+.dyn-ov .x{position:absolute;top:16px;right:16px;width:42px;height:42px;border-radius:50%;border:0;background:#16171A;color:#fff;font-size:18px;cursor:pointer;}
+.dyn-ov ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;}
+.dyn-ov li a,.dyn-ov li button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:14px;align-items:flex-start;width:100%;height:100%;padding:16px;border-radius:14px;background:#fff;border:1px solid var(--line);transition:.25s;}
+.dyn-ov li a:hover,.dyn-ov li button:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 14px 28px -20px rgba(22,23,26,.5);}
+.dyn-ov li .ic{width:38px;height:38px;border-radius:10px;background:rgba(242,96,10,.12);color:var(--accent);display:grid;place-items:center;flex:0 0 auto;font-weight:700;}
+.dyn-ov li .ic svg{width:20px;height:20px;}
+.dyn-ov li b{display:block;color:#16171A;font-size:15px;}
+.dyn-ov li small{display:block;color:var(--muted);font-size:13px;margin-top:3px;line-height:1.4;}
+@media (prefers-reduced-motion:reduce){.dyn-mark,.dyn-mark::after,.dyn-need,.dyn-marquee .tr,.dyn-curve a i::after{animation:none!important}.dyn-split .w{opacity:1;transform:none}}
+</style>
+
+</head><body>
 <script>(function(){try{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('js-motion');}catch(e){}})();</script>
 <title>Aqsiona</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -680,12 +778,13 @@
   <div class="wrap">
     <div class="hero-copy">
       <span class="eyebrow" data-en="COMPARATIVE STUDIES - MODELS - PROJECTIONS">ESTUDIOS COMPARADOS - MODELOS - PROYECCIONES</span>
-      <h1 data-en="Economic analysis applied to your &lt;span class=&quot;hl&quot;&gt;business&lt;/span&gt;">Análisis económico aplicado a tu <span class="hl">negocio</span></h1>
+      <h1 data-en="&lt;span class=&quot;dyn-l1&quot;&gt;Economic analysis&lt;/span&gt;&lt;span class=&quot;dyn-l2&quot;&gt;applied to your &lt;span class=&quot;hl&quot;&gt;business&lt;/span&gt;&lt;/span&gt;"><span class="dyn-l1">Análisis económico</span><span class="dyn-l2">aplicado a tu <span class="hl">negocio</span></span></h1>
       <p class="sub" data-en="We are an Argentine company with an international outlook. We gather and analyze economic, financial and sector information and turn it into useful tools so your company can anticipate risks, evaluate investments and spot opportunities.">Somos una empresa argentina con mirada internacional. Compilamos y analizamos información económica, financiera y sectorial para convertirla en herramientas útiles para que tu empresa pueda anticipar riesgos, evaluar inversiones y detectar oportunidades.</p>
       <div class="hero-cta">
         <a href="#servicios" class="btn btn-accent" data-en="View services">Ver servicios</a>
         <a href="#contacto" class="btn btn-outline" data-en="Let&#x27;s talk">Hablemos</a>
       </div>
+      <div class="dyn-prompts"><button type="button" onclick="dynOpenNeed()"><span class="ic">&darr;</span><span data-en="&lt;b&gt;Know what you need?&lt;/b&gt; Tap here, pick an option and we get started."><b>¿Ya sabés qué necesitás?</b> Tocá acá, elegí una opción y arrancamos.</span></button><a href="#servicios"><span class="ic">&#9675;</span><span data-en="&lt;b&gt;Looking for ideas?&lt;/b&gt; Scroll down and discover everything we can analyze for you."><b>¿Buscás ideas?</b> Deslizá y descubrí todo lo que podemos analizar por vos.</span></a></div>
     </div>
     <div class="hero-stats">
       <div class="hero-stat"><div class="n">+300</div><div class="l" data-en="Projects analyzed">Proyectos analizados</div></div>
@@ -695,6 +794,9 @@
     </div>
   </div>
 </section>
+
+<div class="dyn-curve" aria-hidden="false"><div class="shape"></div><a href="#servicios" data-en="&lt;i&gt;&lt;/i&gt;Keep scrolling"><i></i>Seguí bajando</a></div>
+<div class="dyn-marquee" aria-hidden="true"><div class="tr"><span data-en="Comparative studies">Estudios comparados</span><span data-en="Models">Modelos</span><span data-en="Projections">Proyecciones</span><span data-en="Scenarios">Escenarios</span><span data-en="Risk">Riesgo</span><span data-en="Investment">Inversión</span><span data-en="Triple impact">Triple impacto</span><span data-en="Financing">Financiamiento</span><span data-en="Comparative studies">Estudios comparados</span><span data-en="Models">Modelos</span><span data-en="Projections">Proyecciones</span><span data-en="Scenarios">Escenarios</span><span data-en="Risk">Riesgo</span><span data-en="Investment">Inversión</span><span data-en="Triple impact">Triple impacto</span><span data-en="Financing">Financiamiento</span></div></div>
 
 <section id="servicios">
   <div class="wrap">
@@ -2111,4 +2213,154 @@ header.is-scrolled{box-shadow:0 8px 24px -16px rgba(11,11,13,0.45);background:rg
   if(window.AQ){AQ.on(ph);ph(AQ.lang);}
 })();
 </script>
+<script id="dyn-js">
+(function(){
+  var EN=function(){return window.AQ&&AQ.lang==='en';};
+  function t(es,en){return EN()?en:es;}
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ICON={
+    search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
+    chart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+    globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
+    doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7M14 3v5h5"/></svg>',
+    proj:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
+    leaf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19l7-7"/></svg>',
+    coin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>',
+    mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+    talk:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>'
+  };
+  function go(id){var el=document.getElementById(id)||document.querySelector(id);if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
+  function contact(subj){if(typeof window.openModal==='function')window.openModal(subj);else go('contacto');}
+
+  /* 1. Botón "¿Qué necesitás?" en el encabezado */
+  var navRight=document.querySelector('header .nav-right');
+  var need=document.createElement('button');
+  need.type='button';need.className='dyn-need';
+  if(navRight)navRight.insertBefore(need,navRight.firstChild);
+
+  /* 2. Panel de accesos rápidos */
+  var ov=document.createElement('div');ov.className='dyn-ov';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');
+  document.body.appendChild(ov);
+  var items=[
+    {ic:'proj',es:['Evaluar un proyecto de inversión','Viabilidad, riesgos y retorno esperado.'],en:['Evaluate an investment project','Feasibility, risks and expected return.'],act:function(){contact('Evaluación de proyectos de inversión');}},
+    {ic:'chart',es:['Ver indicadores de Argentina','Inflación, dólar, tasas, actividad y riesgo país.'],en:['Argentina indicators','Inflation, FX, rates, activity and country risk.'],act:function(){go('metricas-argentina');}},
+    {ic:'globe',es:['Ver el pulso internacional','Mercados, tasas, monedas y materias primas.'],en:['International pulse','Markets, rates, currencies and commodities.'],act:function(){go('metricas-internacional');}},
+    {ic:'doc',es:['Leer los últimos informes','Aqsiona Argentina e Insights International.'],en:['Read the latest reports','Aqsiona Argentina and Insights International.'],act:function(){go('insights');}},
+    {ic:'search',es:['Un análisis a medida','Escenarios y proyecciones para tu sector.'],en:['Tailor-made analysis','Scenarios and projections for your sector.'],act:function(){go('servicios');}},
+    {ic:'leaf',es:['Estrategia de triple impacto','Te acompañamos hacia la certificación B.'],en:['Triple-impact strategy','We guide you toward B certification.'],act:function(){contact('Estrategia de triple impacto (B-Impact)');}},
+    {ic:'coin',es:['Financiamiento para crecer','Las mejores alternativas para tu negocio.'],en:['Financing to grow','The best alternatives for your business.'],act:function(){contact('Alternativas de financiamiento');}},
+    {ic:'mail',es:['Recibir el newsletter','Todos los lunes, la semana económica.'],en:['Get the newsletter','Every Monday, the economic week.'],act:function(){go('newsletter');}},
+    {ic:'talk',es:['Hablar con nosotros','Contanos qué necesita tu empresa.'],en:['Talk to us','Tell us what your company needs.'],act:function(){contact('Contacto general');}}
+  ];
+  function drawOv(){
+    var h='<div class="pn"><button class="x" type="button" aria-label="'+t('Cerrar','Close')+'">&#10005;</button>'+
+      '<h2>'+t('¿Qué <em>necesitás?</em>','What do you <em>need?</em>')+'</h2><p class="l">'+t('Elegí una opción y arrancamos.','Pick an option and let\u2019s get started.')+'</p><ul>';
+    items.forEach(function(it,i){var x=EN()?it.en:it.es;h+='<li><button type="button" data-i="'+i+'"><span class="ic">'+ICON[it.ic]+'</span><span><b>'+x[0]+'</b><small>'+x[1]+'</small></span></button></li>';});
+    ov.innerHTML=h+'</ul></div>';
+    ov.setAttribute('aria-label',t('¿Qué necesitás?','What do you need?'));
+    need.innerHTML=ICON.search+'<span>'+t('¿Qué necesitás?','What do you need?')+'</span>';
+    need.setAttribute('aria-label',t('¿Qué necesitás?','What do you need?'));
+  }
+  function openOv(){ov.classList.add('open');document.documentElement.style.overflow='hidden';var b=ov.querySelector('li button');if(b)b.focus();}
+  function closeOv(){ov.classList.remove('open');document.documentElement.style.overflow='';}
+  need.addEventListener('click',openOv);
+  ov.addEventListener('click',function(e){
+    if(e.target===ov||e.target.closest('.x')){closeOv();return;}
+    var b=e.target.closest('li button');if(b){closeOv();setTimeout(function(){items[+b.getAttribute('data-i')].act();},120);}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ov.classList.contains('open'))closeOv();});
+  window.dynOpenNeed=openOv;
+
+  var hero=document.getElementById('inicio');
+
+  /* 4. Índice lateral */
+  var secs=[['inicio','Inicio','Home'],['servicios','Servicios','Services'],['clientes','Clientes','Clients'],['sectores','Sectores','Sectors'],['metricas-internacional','Mundo','World'],['metricas-argentina','Argentina','Argentina'],['insights','Informes','Reports'],['contacto','Contacto','Contact']].filter(function(s){return document.getElementById(s[0]);});
+  var idx=document.createElement('nav');idx.className='dyn-index';idx.setAttribute('aria-label','Índice');
+  document.body.appendChild(idx);
+  function drawIdx(){var h='<span class="lbl">'+t('ÍNDICE','INDEX')+'</span>';secs.forEach(function(s){h+='<button type="button" data-id="'+s[0]+'"><span>'+t(s[1],s[2])+'</span><i></i></button>';});idx.innerHTML=h;mark();}
+  idx.addEventListener('click',function(e){var b=e.target.closest('button');if(b)go(b.getAttribute('data-id'));});
+  var cur='';
+  function mark(){var bs=idx.querySelectorAll('button');for(var i=0;i<bs.length;i++)bs[i].classList.toggle('on',bs[i].getAttribute('data-id')===cur);}
+  function onScroll(){
+    var y=innerHeight*.4,c=secs[0][0];
+    secs.forEach(function(s){var el=document.getElementById(s[0]);if(el.getBoundingClientRect().top<=y)c=s[0];});
+    if(c!==cur){cur=c;mark();}
+    var hb=hero?hero.getBoundingClientRect().bottom:0;
+    idx.classList.toggle('dark',hb>innerHeight*.5);
+    fab.classList.toggle('show',hb<innerHeight*.35);
+    var ct=document.getElementById('contacto');if(ct&&ct.getBoundingClientRect().top<innerHeight*.9)fab.classList.remove('show');
+  }
+
+  /* 5. Botón flotante */
+  var fab=document.createElement('button');fab.type='button';fab.className='dyn-fab';
+  document.body.appendChild(fab);
+  function drawFab(){fab.innerHTML='<span class="c">'+ICON.proj+'</span><span><b>'+t('Hablemos','Let\u2019s talk')+'</b><small>'+t('Pedí tu análisis a medida','Request a tailor-made analysis')+'</small></span>';}
+  fab.addEventListener('click',function(){contact('Análisis a medida');});
+  window.addEventListener('scroll',function(){requestAnimationFrame(onScroll);},{passive:true});
+
+  /* 6. Títulos que se revelan palabra por palabra (las últimas palabras en naranja) */
+  var heads=[].slice.call(document.querySelectorAll('.section-head h2'));
+  function split(h){
+    if(h.querySelector('button,.logo-a,img'))return; /* títulos con botón "Ver anteriores" o logo: se dejan como están */
+    var txt=h.textContent.trim();if(!txt)return;
+    var ws=txt.split(/\s+/),n=ws.length>2?Math.ceil(ws.length/3):(ws.length>1?1:0);
+    h.innerHTML=ws.map(function(w,i){return '<span class="w'+(i>=ws.length-n?' em':'')+'" style="transition-delay:'+(i*70)+'ms">'+w.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span>';}).join(' ');
+    h.classList.add('dyn-split');
+  }
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting)en.target.classList.add('dyn-on');});},{rootMargin:'0px 0px -12% 0px'}):null;
+  function splitAll(){heads.forEach(function(h){split(h);if(io)io.observe(h);else h.classList.add('dyn-on');});}
+
+  function drawAll(){drawOv();drawIdx();drawFab();splitAll();}
+  drawAll();
+  if(window.AQ&&AQ.on)AQ.on(function(){drawAll();heads.forEach(function(h){if(h.getBoundingClientRect().top<innerHeight)h.classList.add('dyn-on');});});
+  onScroll();
+
+  /* 7. Apariciones al bajar: cada bloque entra cuando llega a la pantalla */
+  if(reduce||!('IntersectionObserver' in window)||!document.body.animate)return;
+  var FROM={up:'translateY(70px)',left:'translateX(-90px)',right:'translateX(90px)',zoom:'scale(.86)'};
+  var rv=new IntersectionObserver(function(es){
+    var n=0;
+    es.forEach(function(en){
+      if(!en.isIntersecting)return;
+      var el=en.target,k=el.getAttribute('data-rv');rv.unobserve(el);if(!k)return;
+      el.removeAttribute('data-rv');
+      el.animate([{opacity:0,transform:FROM[k]},{opacity:1,transform:'none'}],{duration:850,delay:Math.min(n++,5)*120,easing:'cubic-bezier(.2,.75,.2,1)',fill:'backwards'});
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.05});
+  function reveal(sel,kind){[].forEach.call(document.querySelectorAll(sel),function(el,i){
+    if(el.getBoundingClientRect().top<innerHeight*.9)return; /* lo que ya se ve no se oculta */
+    el.setAttribute('data-rv',typeof kind==='function'?kind(i):kind);rv.observe(el);});}
+  reveal('.who-item','up');
+  reveal('.indicator','up');
+  reveal('.insight','up');
+  reveal('.newsletter > div','left');
+  reveal('.newsletter > form','right');
+  reveal('.special-pair .special-cta .wrap',function(i){return i%2?'right':'left';});
+  reveal('.cta-section .wrap','zoom');
+
+  /* Bajadas de sección que se van leyendo palabra por palabra */
+  var leads=[].slice.call(document.querySelectorAll('.section-head .lead'));
+  function splitLeads(){leads.forEach(function(p){
+    p.innerHTML=p.textContent.trim().split(/\s+/).map(function(w){return '<span class="dw">'+w.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span>';}).join(' ');
+    p.classList.add('dyn-words');});story();}
+  /* Bloques oscuros que se abren hasta ocupar todo el ancho */
+  var opens=[].slice.call(document.querySelectorAll('.sectors-section,.cta-section'));
+  function clamp(v){return Math.max(0,Math.min(1,v));}
+  function story(){
+    var H=innerHeight;
+    leads.forEach(function(p){var r=p.getBoundingClientRect(),ws=p.querySelectorAll('.dw'),n=clamp((H*.94-r.top)/(H*.38))*ws.length;
+      for(var i=0;i<ws.length;i++)ws[i].classList.toggle('lit',i<n);});
+    opens.forEach(function(s){var q=1-clamp((H-s.getBoundingClientRect().top)/Math.min(H*.6,s.offsetHeight*.9));
+      s.style.clipPath=q>0?'inset(0 '+(q*9)+'% round '+(q*36)+'px)':'none';});
+  }
+  splitLeads();
+  window.addEventListener('scroll',function(){requestAnimationFrame(story);},{passive:true});
+  window.addEventListener('resize',story);
+  if(window.AQ&&AQ.on)AQ.on(splitLeads);
+
+})();
+</script>
+<script src="relato.js?v=1"></script>
+<script src="informes.js?v=1"></script>
+
 </body></html>
