@@ -13,11 +13,13 @@
 /* Hero claro a pantalla completa */
 .hero{background:var(--bg);color:var(--black);min-height:calc(100vh - 150px);display:flex;align-items:center;padding:90px 0 150px!important;border-bottom:0!important;}
 .hero > .wrap{width:100%;}
-.hero-social{position:absolute;top:-8px;right:40px;z-index:2;display:flex;gap:8px;flex-wrap:wrap;}
-.hero-social a{font:600 13px/1 var(--mono);color:var(--black);background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:999px;padding:9px 13px;transition:background .2s,border-color .2s;}
+.hero-social{position:absolute;top:-11px;right:40px;z-index:2;display:flex;gap:8px;flex-wrap:wrap;}
+/* Íconos: Font Awesome Free (CC BY 4.0), fontawesome.com */
+.hero-social a,.social a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;color:var(--black);background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:50%;transition:background .2s,border-color .2s;}
+.hero-social svg,.social svg{width:18px;height:18px;fill:currentColor;display:block;}
+.social a:hover,.social a:focus-visible{background:var(--accent);border-color:var(--accent);}
 .hero-social a:hover,.hero-social a:focus-visible{background:var(--accent);border-color:var(--accent);color:var(--black);}
 @media (max-width:1000px){.hero-social{position:static;margin-bottom:26px;}}
-@media (max-width:600px){.hero-social{gap:6px;}.hero-social a{font-size:11.5px;padding:9px;}}
 .hero .eyebrow{color:var(--muted)!important;font:600 13px/1.3 var(--mono);letter-spacing:.16em;}
 .hero h1{font-size:clamp(40px,6.2vw,84px)!important;line-height:1.02!important;color:var(--black)!important;letter-spacing:-.02em;}
 .hero h1 .dyn-l1,.hero h1 .dyn-l2{display:block;}
@@ -572,8 +574,7 @@ html,body{overflow-x:clip;}
   footer nav{display:flex;gap:24px;flex-wrap:wrap;}
   footer nav a{color:var(--muted);}
   footer nav a:hover{color:var(--black);}
-  .social{display:flex;gap:16px;flex-wrap:wrap;}
-  .social a{color:var(--black);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px;padding:6px 0;}
+  .social{display:flex;gap:8px;flex-wrap:wrap;}
   .social a:hover{color:var(--black);}
 
   /* ---------- SECCIONES ESPECIALES ---------- */
@@ -782,10 +783,10 @@ html,body{overflow-x:clip;}
   </div>
   <div class="wrap">
     <nav class="hero-social" aria-label="Redes sociales de Aqsiona">
-      <a href="https://www.linkedin.com/company/145600076/admin/dashboard/" target="_blank" rel="noopener" aria-label="Aqsiona en LinkedIn">LinkedIn</a>
-      <a href="https://www.instagram.com/aqsiona/" target="_blank" rel="noopener" aria-label="Aqsiona en Instagram">Instagram</a>
-      <a href="https://www.facebook.com/aqsiona" target="_blank" rel="noopener" aria-label="Aqsiona en Facebook">Facebook</a>
-      <a href="https://x.com/aqsiona" target="_blank" rel="noopener" aria-label="Aqsiona en X">X</a>
+      <a href="https://www.linkedin.com/company/145600076/admin/dashboard/" target="_blank" rel="noopener" aria-label="Aqsiona en LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+      <a href="https://www.instagram.com/aqsiona/" target="_blank" rel="noopener" aria-label="Aqsiona en Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
+      <a href="https://www.facebook.com/aqsiona" target="_blank" rel="noopener" aria-label="Aqsiona en Facebook" title="Facebook"><svg viewBox="0 0 320 512" aria-hidden="true" focusable="false"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a>
+      <a href="https://x.com/aqsiona" target="_blank" rel="noopener" aria-label="Aqsiona en X" title="X"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
     </nav>
     <div class="hero-copy">
       <span class="eyebrow" data-en="COMPARATIVE STUDIES - MODELS - PROJECTIONS">ESTUDIOS COMPARADOS - MODELOS - PROYECCIONES</span>
@@ -1162,10 +1163,10 @@ html,body{overflow-x:clip;}
       <a href="#insights">Insights</a>
     </nav>
     <div class="social">
-      <a href="https://www.linkedin.com/company/145600076/admin/dashboard/" target="_blank" rel="noopener" aria-label="Aqsiona en LinkedIn">LinkedIn</a>
-      <a href="https://www.instagram.com/aqsiona/" target="_blank" rel="noopener" aria-label="Aqsiona en Instagram">Instagram</a>
-      <a href="https://www.facebook.com/aqsiona" target="_blank" rel="noopener" aria-label="Aqsiona en Facebook">Facebook</a>
-      <a href="https://x.com/aqsiona" target="_blank" rel="noopener" aria-label="Aqsiona en X">X</a>
+      <a href="https://www.linkedin.com/company/145600076/admin/dashboard/" target="_blank" rel="noopener" aria-label="Aqsiona en LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+      <a href="https://www.instagram.com/aqsiona/" target="_blank" rel="noopener" aria-label="Aqsiona en Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
+      <a href="https://www.facebook.com/aqsiona" target="_blank" rel="noopener" aria-label="Aqsiona en Facebook" title="Facebook"><svg viewBox="0 0 320 512" aria-hidden="true" focusable="false"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a>
+      <a href="https://x.com/aqsiona" target="_blank" rel="noopener" aria-label="Aqsiona en X" title="X"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>
     </div>
   </div>
 </footer>
