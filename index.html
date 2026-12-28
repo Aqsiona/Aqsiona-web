@@ -568,7 +568,7 @@ html,body{overflow-x:clip;}
   footer nav a{color:var(--muted);}
   footer nav a:hover{color:var(--black);}
   .social{display:flex;gap:16px;flex-wrap:wrap;}
-  .social a{color:var(--muted);font-size:13px;}
+  .social a{color:var(--black);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px;padding:6px 0;}
   .social a:hover{color:var(--black);}
 
   /* ---------- SECCIONES ESPECIALES ---------- */
@@ -2008,7 +2008,7 @@ header.is-scrolled{box-shadow:0 8px 24px -16px rgba(11,11,13,0.45);background:rg
     setTimeout(function(){requestAnimationFrame(step);},650);
   }
   var stagger=['.hero-stats','.services','.who','.sectors','.indicators','.insights'];
-  var singles=['.section-head','.newsletter','.special-cta .wrap','.cta-section .wrap','footer .wrap'];
+  var singles=['.section-head','.newsletter','.special-cta .wrap','.cta-section .wrap'];
   var io=new IntersectionObserver(function(es){
     es.forEach(function(en){
       if(!en.isIntersecting)return;
