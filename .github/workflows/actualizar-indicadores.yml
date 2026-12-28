@@ -1,9 +1,16 @@
 name: Actualizar indicadores
 
+# GitHub no garantiza los horarios: suele saltear la mayoría de las corridas
+# programadas. Por eso cada corrida queda activa unas 5 horas y media y revisa
+# las fuentes una vez por hora, hasta que arranca la siguiente.
 on:
   schedule:
-    - cron: "17 * * * *"   # cada hora, al minuto 17
+    - cron: "17 * * * *"
   workflow_dispatch:        # permite ejecutarlo a mano desde la pestaña Actions
+    inputs:
+      revisiones:
+        description: "Cantidad de revisiones (una por hora)"
+        default: "6"
 
 permissions:
   contents: write
@@ -15,23 +22,41 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install xlrd
-      - name: Descargar datos y actualizar index.html
-        run: python scripts/update_data.py index.html
-      - name: Publicar si hubo cambios
+      - name: Revisar las fuentes una vez por hora y publicar
+        env:
+          REVISIONES: ${{ inputs.revisiones || '6' }}
         run: |
-          if git diff --quiet -- index.html; then
-            echo "Sin cambios."
-            exit 0
-          fi
           git config user.name "aqsiona-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add index.html
-          git commit -m "Actualizar indicadores ($(date -u +'%Y-%m-%d %H:%M') UTC)"
-          git push
+
+          revisar() {
+            for intento in 1 2 3; do
+              # Siempre desde la última versión del sitio, para no pisar notas nuevas.
+              git fetch -q origin main && git reset -q --hard origin/main || { sleep 20; continue; }
+              timeout 600 python scripts/update_data.py index.html || return 1
+              git add index.html revision.json
+              git diff --cached --quiet && return 0
+              if git diff --cached --quiet -- index.html; then msg="Revisar indicadores, sin datos nuevos"; else msg="Actualizar indicadores"; fi
+              git commit -q -m "$msg ($(date -u +'%Y-%m-%d %H:%M') UTC)"
+              git push -q origin HEAD:main && return 0
+              sleep 20
+            done
+            return 1
+          }
+
+          bien=0
+          for i in $(seq 1 "$REVISIONES"); do
+            inicio=$(date +%s)
+            echo "== Revisión $i de $REVISIONES: $(date -u) =="
+            if revisar; then bien=$((bien+1)); else echo "::warning::La revisión $i no se pudo completar"; fi
+            [ "$i" -lt "$REVISIONES" ] && sleep $(( 3600 - ($(date +%s) - inicio) ))
+          done
+          # Solo falla si no salió bien ninguna revisión.
+          [ "$bien" -gt 0 ]

@@ -8,6 +8,7 @@ sospechoso, se conserva el dato anterior de esa variable. Nunca inventa datos.
 import datetime as dt
 import json
 import math
+import os
 import re
 import ssl
 import sys
@@ -15,6 +16,8 @@ import urllib.parse
 import urllib.request
 
 INDEX = sys.argv[1] if len(sys.argv) > 1 else "index.html"
+# Fecha de la última consulta a las fuentes, haya o no datos nuevos (la muestra el sitio).
+REVISION = os.path.join(os.path.dirname(os.path.abspath(INDEX)), "revision.json")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 TODAY = dt.datetime.now(dt.timezone.utc).date()
@@ -271,6 +274,10 @@ def main():
     html = open(INDEX, encoding="utf-8").read()
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     total_changed, total_failed = [], []
+    try:
+        revision = json.load(open(REVISION, encoding="utf-8"))
+    except (OSError, ValueError):
+        revision = {}
     for bid, spec, dump in (
         ("tracking-data", TRACKING, lambda d: json.dumps(d, ensure_ascii=False, indent=1)),
         ("global-data", GLOBAL, lambda d: json.dumps(d, ensure_ascii=False, separators=(",", ":"))),
@@ -283,12 +290,17 @@ def main():
         block = json.loads(m.group(2))
         changed, failed = refresh(block, spec, bid)
         total_failed += failed
+        if len(failed) < len(spec):  # al menos una fuente respondió
+            revision["argentina" if bid == "tracking-data" else "internacional"] = now
         if changed:
             block["updatedAt"] = now
             html = html[:m.start(2)] + dump(block) + html[m.end(2):]
             total_changed += changed
     if total_changed:
         open(INDEX, "w", encoding="utf-8", newline="").write(html)
+    with open(REVISION, "w", encoding="utf-8") as f:
+        json.dump(revision, f)
+        f.write("\n")
     print("\nCambiaron: %s" % (", ".join(total_changed) or "nada"))
     print("Fallaron: %s" % (", ".join(total_failed) or "ninguna"))
     n = len(TRACKING) + len(GLOBAL)

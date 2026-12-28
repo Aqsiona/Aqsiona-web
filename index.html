@@ -1558,7 +1558,7 @@ AQ.set(AQ.lang,false);
     document.getElementById('chTitle').textContent=cfg.name;
     document.getElementById('chBig').innerHTML=m.val;
     var dl=document.getElementById('chDelta');dl.textContent=m.delta;dl.className='d '+(m.ch<0?'down':'up');
-    document.getElementById('chSrc').textContent=m.src[0]+' · '+m.src[1]+'. '+T('Los datos se revisan cada hora.','Data is reviewed every hour.');
+    document.getElementById('chSrc').textContent=m.src[0]+' · '+m.src[1]+'. '+T('Los datos se revisan cerca de una vez por hora.','Data is checked about once an hour.');
     var rows='';
     for(var i=it.series.length-1;i>=0;i--)rows+='<tr><td>'+dLabelLong(it.dates[i],cfg.monthly)+'</td><td>'+cfg.fv(it.series[i])+'</td></tr>';
     var t=document.getElementById('chTable');
@@ -1705,6 +1705,8 @@ AQ.set(AQ.lang,false);
   if(box)box.addEventListener('click',onMore);
   if(gbox)gbox.addEventListener('click',onMore);
 
+  /* revision.json: cuándo se consultaron las fuentes por última vez (lo escribe scripts/update_data.py) */
+  var REV={};
   function render(){
     refreshLoc();
     var cards='',ticks=[];
@@ -1717,11 +1719,11 @@ AQ.set(AQ.lang,false);
     });
     if(box)box.innerHTML=cards;
     if(track)track.innerHTML=ticks.join('')+ticks.join('');
-    if(note&&D.updatedAt){
-      var st=stamp(D.updatedAt);
+    if(note&&(REV.argentina||D.updatedAt)){
+      var st=stamp(REV.argentina||D.updatedAt);
       if(st)note.textContent=EN()
-        ?'Data updated on '+st+' (Buenos Aires time). Reviewed every hour; inflation and activity change when INDEC publishes a new figure. The benchmark interest rate (BADLAR) replaces the monetary policy rate, which the BCRA stopped publishing in July 2025.'
-        :'Datos actualizados el '+st+' (hora de Buenos Aires). Se revisan cada hora; inflación y actividad cambian cuando el INDEC publica un dato nuevo. La tasa de interés de referencia (BADLAR) reemplaza a la tasa de política monetaria, que el BCRA dejó de publicar en julio de 2025.';
+        ?'Last checked: '+st+' (Buenos Aires time). Sources are checked automatically, about once an hour; each card shows the date of its figure. Inflation and activity change when INDEC publishes a new figure. The benchmark interest rate (BADLAR) replaces the monetary policy rate, which the BCRA stopped publishing in July 2025.'
+        :'Última revisión: '+st+' (hora de Buenos Aires). Las fuentes se revisan automáticamente, cerca de una vez por hora; cada tarjeta muestra la fecha de su dato. Inflación y actividad cambian cuando el INDEC publica un dato nuevo. La tasa de interés de referencia (BADLAR) reemplaza a la tasa de política monetaria, que el BCRA dejó de publicar en julio de 2025.';
     }
     if(G&&G.items){
       var gcards='',gticks=[];
@@ -1734,16 +1736,17 @@ AQ.set(AQ.lang,false);
       });
       if(gbox)gbox.innerHTML=gcards;
       if(gtrack&&gticks.length)gtrack.innerHTML=gticks.join('')+gticks.join('');
-      if(gnote&&G.updatedAt){
-        var gs=stamp(G.updatedAt);
+      if(gnote&&(REV.internacional||G.updatedAt)){
+        var gs=stamp(REV.internacional||G.updatedAt);
         if(gs)gnote.textContent=EN()
-          ?'Data updated on '+gs+' (Buenos Aires time). Reviewed every hour; shows the close of the latest available session (markets do not trade on weekends). The Fed rate shows the current target range; the chart shows the daily effective rate. Gold and oil are futures contracts.'
-          :'Datos actualizados el '+gs+' (hora de Buenos Aires). Se revisan cada hora y muestran el cierre de la última rueda disponible (los mercados no operan los fines de semana). La tasa de la Fed muestra el rango objetivo vigente; el gráfico, la tasa efectiva diaria. Oro y petróleo son contratos de futuros.';
+          ?'Last checked: '+gs+' (Buenos Aires time). Sources are checked automatically, about once an hour. Cards show the close of the latest available session (markets do not trade on weekends). The Fed rate shows the current target range; the chart shows the daily effective rate. Gold and oil are futures contracts.'
+          :'Última revisión: '+gs+' (hora de Buenos Aires). Las fuentes se revisan automáticamente, cerca de una vez por hora. Las tarjetas muestran el cierre de la última rueda disponible (los mercados no operan los fines de semana). La tasa de la Fed muestra el rango objetivo vigente; el gráfico, la tasa efectiva diaria. Oro y petróleo son contratos de futuros.';
       }
     }
   }
   if(window.AQ)AQ.on(render);
   render();
+  if(window.fetch)fetch('revision.json?t='+Date.now()).then(function(r){return r.ok?r.json():{};}).then(function(j){if(j&&(j.argentina||j.internacional)){REV=j;render();}}).catch(function(){});
 })();
 </script>
 
