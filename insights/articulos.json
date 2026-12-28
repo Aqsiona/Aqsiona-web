@@ -1,5 +1,688 @@
 [
  {
+  "id": "int261228cuba",
+  "section": "intl",
+  "date": "2026-12-28",
+  "min": 7,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Economía internacional",
+   "eyebrow": "RIESGO GEOPOLÍTICO / INTERNACIONAL / 28.12.2026",
+   "title": "Ataque de EE.UU. a Cuba: efecto acotado en el petróleo y un dólar más firme",
+   "summary": "La primera reacción de los mercados fue moderada. Para las empresas argentinas, el canal a seguir es el dólar y el costo del crédito, más que el precio de la energía.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "En la madrugada del 28 de diciembre de 2026, EE.UU. atacó instalaciones militares en el puerto de La Habana. Horas después, el gobierno cubano anunció la ruptura de relaciones diplomáticas. El petróleo Brent subió cerca de US$1 por barril tras la noticia y luego revirtió la suba: cerró en US$90,15, con una baja de 0,7%. El dólar se fortaleció, mientras que el oro y las acciones estadounidenses retrocedieron. En la Argentina, el Merval cayó 1,93% y el riesgo país subió 2 puntos básicos, a 794. El efecto directo más visible se concentra en el transporte: aerolíneas que cancelaron vuelos y acciones de cruceros en baja. La reacción del día no puede atribuirse solo a Cuba, dado que coincidió con nuevas restricciones de EE.UU. a la exportación de chips a China y con la tensión en Medio Oriente.",
+       "**Palabras clave:** riesgo geopolítico, petróleo, dólar, riesgo país, transporte aéreo, Cuba, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "US$90,15",
+        "Brent al cierre (−0,7%)"
+       ],
+       [
+        "+0,25%",
+        "Índice dólar, durante la rueda"
+       ],
+       [
+        "794",
+        "Riesgo país argentino (+2 puntos)"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Los hechos: qué está confirmado y qué sostiene cada gobierno"
+    ],
+    [
+     "ex",
+     "TABLA 1. INFORMACIÓN DISPONIBLE AL 28 DE DICIEMBRE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Aspecto",
+       "Información disponible"
+      ],
+      "rows": [
+       [
+        "Confirmado por ambas partes",
+        "Ataque aéreo en el puerto de La Habana, con daños en una instalación militar"
+       ],
+       [
+        "Víctimas",
+        "Un herido, según el gobierno cubano"
+       ],
+       [
+        "Versión de EE.UU.",
+        "Fueron 32 bombas guiadas, sin tropas terrestres, contra un programa de drones y misiles ofensivos"
+       ],
+       [
+        "Versión de Cuba",
+        "Niega haber adquirido o desarrollado armas ofensivas y califica el hecho de agresión injustificada"
+       ],
+       [
+        "Relaciones diplomáticas",
+        "Cuba anunció la ruptura con EE.UU. y la salida de los diplomáticos estadounidenses"
+       ],
+       [
+        "Contactos",
+        "Trump afirma que hubo conversaciones y ofrece negociar por un período corto; Cuba niega esos contactos"
+       ],
+       [
+        "Próximos pasos",
+        "Trump dijo que no busca más ataques, pero también que no terminó con Cuba"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuentes: La Nación, Proceso (con AP), Reuters, La Jornada, elsalvador.com y Revista Mercado."
+    ],
+    [
+     "p",
+     "México, Brasil, China y Rusia condenaron el ataque. El gobierno argentino expresó su respaldo a EE.UU. y reiteró la recomendación de no viajar a la isla."
+    ],
+    [
+     "h",
+     "2. Evolución de los mercados"
+    ],
+    [
+     "ex",
+     "TABLA 2. CIERRE DE LOS MERCADOS, 28 DE DICIEMBRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Valor",
+       "Variación diaria"
+      ],
+      "rows": [
+       [
+        "Petróleo Brent",
+        "US$90,15 por barril",
+        "−0,7%"
+       ],
+       [
+        "Petróleo WTI",
+        "US$79,89 por barril",
+        "−1,3%"
+       ],
+       [
+        "Oro (futuros)",
+        "US$3.602,80 por onza",
+        "−1,2%"
+       ],
+       [
+        "S&P 500",
+        "7.418,97 puntos",
+        "−0,16%"
+       ],
+       [
+        "Nasdaq",
+        "25.090,63 puntos",
+        "−0,38%"
+       ],
+       [
+        "Soja (Chicago, enero)",
+        "US$12,57 por bushel",
+        "−1,7%"
+       ],
+       [
+        "Índice dólar (durante la rueda)",
+        "106,39",
+        "+0,25%"
+       ],
+       [
+        "Merval",
+        "93.456,58 puntos",
+        "−1,93%"
+       ],
+       [
+        "Riesgo país argentino",
+        "794 puntos básicos",
+        "+2 puntos"
+       ],
+       [
+        "Dólar mayorista en la Argentina",
+        "$1.629",
+        "Sin cambios"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       0,
+       8
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Fuentes: CNBC (acciones y petróleo), Squawk News (oro), Brownfield Ag News (soja; variación: cálculo propio), FX Broker Trust (índice dólar), EFE e Infobae (Argentina)."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. VARIACIÓN DE LOS PRINCIPALES ACTIVOS, 28 DE DICIEMBRE DE 2026 (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261228cuba-1-es.png",
+      "alt": "Barras de variación diaria del 28 de diciembre de 2026: índice dólar +0,25%, S&P 500 −0,16%, Nasdaq −0,38%, petróleo Brent −0,7%, oro −1,2%, soja −1,7% y Merval −1,93%."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de CNBC, Squawk News, Brownfield Ag News, FX Broker Trust y EFE."
+    ],
+    [
+     "h",
+     "3. Análisis: por qué el petróleo no reaccionó"
+    ],
+    [
+     "p",
+     "El Brent llegó a US$91,96 durante la madrugada (TASS) y luego retrocedió. La razón es la escala: Cuba no es un proveedor relevante y, según la consultora Kpler, no importa crudo desde marzo. El ataque no altera la oferta mundial."
+    ],
+    [
+     "p",
+     "El precio sigue más atado a Medio Oriente. Irán descarta negociar si no se levantan las sanciones, y durante el fin de semana hubo nuevos incidentes con buques petroleros cerca del estrecho de Ormuz (Reuters). Un analista de Saxo Bank planteó incluso que una escalada en Cuba podría presionar el precio a la baja, si desvía recursos militares de EE.UU. desde esa región."
+    ],
+    [
+     "p",
+     "El oro tampoco funcionó como refugio. Con el bono del Tesoro de EE.UU. a 10 años en torno de 5,02%, los inversores prefirieron el dólar. En Wall Street, la caída fue leve y se concentró en las grandes tecnológicas y en los viajes. El S&P 500 llegó a bajar 0,7% en los primeros 15 minutos y cerró 0,16% abajo. También influyó la ley que restringe la venta de chips avanzados a China."
+    ],
+    [
+     "h",
+     "4. El efecto directo: transporte y turismo"
+    ],
+    [
+     "p",
+     "La autoridad aeronáutica de EE.UU. (FAA) prohibió a sus aerolíneas operar en el espacio aéreo cubano, primero por 12 horas y luego hasta el martes 29, según Revista Mercado. La agencia europea (EASA) recomendó evitarlo. American Airlines canceló sus vuelos del día, Air Europa los del 28 y 29 de diciembre, y Lufthansa suspendió los sobrevuelos."
+    ],
+    [
+     "p",
+     "Entre las compañías de cruceros, las bajas fueron de cerca de 2% en Carnival y Royal Caribbean, y de 3,6% en Norwegian. American Airlines cedió 1,3% (AP, durante la tarde)."
+    ],
+    [
+     "h",
+     "5. Contexto: la exposición de la Argentina"
+    ],
+    [
+     "p",
+     "**Comercio.** Las exportaciones argentinas a Cuba sumaron US$77,1 millones en 2024 (COMTRADE), cerca del 0,1% del total. La exposición comercial directa es baja."
+    ],
+    [
+     "p",
+     "**Deuda.** Cuba mantiene con la Argentina una deuda impaga originada en créditos de la década de 1970: US$1.278,75 millones de capital y US$1.722,06 millones de intereses a agosto de 2025, según datos del BICE publicados por La Nación. El ataque no modifica por sí mismo las perspectivas de cobro."
+    ],
+    [
+     "p",
+     "**Finanzas.** Es el canal más relevante. Las acciones sintieron la jornada (Merval −1,93%), pero los bonos en dólares cerraron con precios mixtos. La suba de 2 puntos del riesgo país es reducida y lo mantiene por debajo de 800, a pocos días del vencimiento de deuda del 9 de enero."
+    ],
+    [
+     "h",
+     "6. Perspectivas"
+    ],
+    [
+     "p",
+     "Con datos de una sola rueda, y en una semana de bajo volumen por las fiestas, no es posible extraer una tendencia. La ruptura de relaciones reduce los canales de negociación y eleva la incertidumbre. Aqsiona identifica dos escenarios (inferencia propia, no proyección oficial):"
+    ],
+    [
+     "p",
+     "**Sin nuevos ataques:** el efecto económico quedaría concentrado en los viajes al Caribe y se diluiría en pocos días."
+    ],
+    [
+     "p",
+     "**Con escalada:** el dólar tendería a fortalecerse y los países emergentes enfrentarían un costo de financiamiento mayor, incluida la Argentina."
+    ],
+    [
+     "h",
+     "7. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 3. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancia",
+       "Qué conviene hacer"
+      ],
+      "rows": [
+       [
+        "Energía y combustibles",
+        "Sin cambios de fondo en el precio por este hecho",
+        "Seguir la situación en Medio Oriente, que pesa más"
+       ],
+       [
+        "Financiamiento en dólares",
+        "Dólar firme y tasa de EE.UU. superior a 5%",
+        "Revisar plazos y cobertura de la deuda"
+       ],
+       [
+        "Turismo y viajes corporativos",
+        "Vuelos cancelados y rutas modificadas en el Caribe",
+        "Confirmar reservas, seguros y condiciones de cancelación"
+       ],
+       [
+        "Agroexportación",
+        "La soja bajó 1,7%; analistas citados por Reuters lo vinculan con las tensiones comerciales por los chips y Cuba",
+        "Monitorear precios antes de fijar ventas"
+       ],
+       [
+        "Exportadores a Cuba",
+        "Riesgo logístico y de cobro más alto",
+        "Verificar embarques, pagos y normas de sanciones"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "8. Conclusiones"
+    ],
+    [
+     "p",
+     "La primera jornada muestra un impacto económico limitado: el petróleo devolvió la suba inicial, Wall Street recortó gran parte de la caída y el riesgo país argentino casi no se movió. La ruptura diplomática, en cambio, deja abierto el riesgo de una escalada. El efecto directo se concentra en el transporte y el turismo del Caribe."
+    ],
+    [
+     "quote",
+     "Para la empresa argentina, el canal a seguir no es el petróleo, sino el dólar."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "Reuters (2026). [Oil prices edge lower, shaking off US strike on Cuba](https://gvwire.com/2026/12/28/oil-prices-edge-lower-shaking-off-us-strike-on-cuba/), vía GV Wire. 28 de diciembre.",
+      "Reuters (2026). [Los cielos de Cuba quedan vacíos tras los ataques de EEUU](https://es-us.noticias.yahoo.com/cielos-cuba-quedan-vac%C3%ADos-ataques-122939921.html), vía Yahoo. 28 de diciembre.",
+      "Reuters (2026). [Oil futures stabilise after spike from US strike on Cuba](https://www.newsbreak.com/reuters-555486/5094313321501-brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks), vía NewsBreak. 28 de diciembre.",
+      "Associated Press (2026). [US stocks fall following U.S. strikes on Cuba](https://whnt.com/business/ap-business/ap-asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/). 28 de diciembre.",
+      "Associated Press (2026). [US stocks lower following US strikes on Cuba](https://www.wnem.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/), vía WNEM. 28 de diciembre.",
+      "CNBC (2026). [Stocks fall to start holiday-shortened week](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html). 28 de diciembre.",
+      "CNBC (2026). [Oil prices edge lower, shaking off U.S. strike on Cuba](https://cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html). 28 de diciembre.",
+      "TheStreet Pro (2026). [Stock Market Today](https://pro.thestreet.com/stock-market-today/2026-12-28). 28 de diciembre.",
+      "Squawk News (2026). [Metals Settlement Prices](https://squawknews.com/news/1165471-eu-wheat-tracks-chicago-lower-as-us-china-trade-tensions-weigh). 28 de diciembre.",
+      "Reuters (2026). [Soybeans fall as chip bill, Cuba strikes threaten trade relations](https://squawknews.com/news/1166536-soybeans-fall-as-chip-bill-cuba-strikes-threaten-trade-relations), vía Squawk News. 28 de diciembre.",
+      "Brownfield Ag News (2026). [Closing Grain and Livestock Futures](https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-28-2026/). 28 de diciembre.",
+      "FX Broker Trust (2026). [Cuba strike dents Santa rally](https://www.fxbrokertrust.com/insights/cuba-strike-dents-santa-rally-as-rare-earths-surge). 28 de diciembre.",
+      "Infobae (2026). [Los activos argentinos acompañaron la cautela externa](https://www.infobae.com/economia/2026/12/28/los-activos-argentinos-acompanaron-la-cautela-externa-subio-el-riesgo-pais-y-cayeron-las-acciones/). 28 de diciembre.",
+      "EFE (2026). [La Bolsa de Buenos Aires cierra con una bajada del 1,93%](https://unitel.bo/noticias/agencias/la-bolsa-de-buenos-aires-cierra-con-una-bajada-del-193-EI25782732), vía Unitel. 28 de diciembre.",
+      "La Jornada (2026). [Cuba rompe relaciones diplomáticas con EU](https://www.jornada.com.mx/noticia/2026/12/28/mundo/cuba-rompe-relaciones-diplomaticas-con-eu). 28 de diciembre.",
+      "elsalvador.com (2026). [Cuba rompe relaciones diplomáticas con Estados Unidos](https://www.elsalvador.com/noticias/internacional/-cuba-rompe-relaciones-estados-unidos/1310689/2026/). 28 de diciembre.",
+      "Revista Mercado (2026). [Estados Unidos ataca a Cuba, en vivo](https://revistamercado.do/money-invest/daily-news/estados-unidos-cuba-en-vivo-aviones-buque-ultima-hora/). 28 de diciembre.",
+      "Kitco (2026). [Gold falls below $3,590](https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following). 28 de diciembre.",
+      "TASS (2026). [Brent crude prices on ICE accelerate gains](https://tass.com/economy/2242029). 28 de diciembre.",
+      "La Nación (2026). [Qué pasó en Cuba hoy](https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/). 28 de diciembre.",
+      "Proceso / AP (2026). [Cuba, la tercera intervención militar de Trump en 2026](https://proceso.com.mx/internacional/2026/12/28/cuba-la-tercera-intervencion-militar-de-trump-en-2026-386224.html). 28 de diciembre.",
+      "Proceso (2026). [Aerolíneas cancelan vuelos](https://www.proceso.com.mx/internacional/2026/12/28/ataques-de-trump-contra-cuba-ponen-en-alerta-a-la-aviacion-internacional-aerolineas-cancelan-vuelos-386232.html). 28 de diciembre.",
+      "MDZ (2026). [Comunicado del Gobierno argentino](https://www.mdzol.com/politica/2026/12/28/el-gobierno-apoyo-la-libertad-del-pueblo-cubano-en-un-comunicado-y-lanzo-una-advertencia-a-los-argentinos-2005061.html). 28 de diciembre.",
+      "Naciones Unidas, COMTRADE (2025). [Exportaciones argentinas a Cuba, 2024](https://fa.tradingeconomics.com/argentina/exports/cuba), vía Trading Economics.",
+      "Diario de Cuba (2025). [La deuda que Argentina no logra cobrarle a Cuba](https://diariodecuba.com/economia/1760899280_63429.html), con datos del BICE y La Nación.",
+      "Nota metodológica: noticia en desarrollo. Los precios son de cierre del 28 de diciembre, tomados de la prensa; el índice dólar y las acciones de viajes corresponden a valores durante la rueda. Para el riesgo país se usa el dato de Infobae (794, +2); otros medios informaron 795. La participación de Cuba en las exportaciones argentinas es un cálculo propio sobre el total de 2024 informado por el INDEC. Los escenarios son inferencias de Aqsiona."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "International economy",
+   "eyebrow": "GEOPOLITICAL RISK / INTERNATIONAL / 12.28.2026",
+   "title": "US strike on Cuba: limited effect on oil and a firmer dollar",
+   "summary": "The first market reaction was moderate. For Argentine companies, the channel to watch is the dollar and the cost of credit, more than the price of energy.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "In the early hours of December 28, 2026, the US struck military facilities in the port of Havana. Hours later, the Cuban government announced it was breaking off diplomatic relations. Brent crude rose about US$1 per barrel on the news and then reversed the gain: it closed at US$90.15, down 0.7%. The dollar strengthened, while gold and US stocks fell. In Argentina, the Merval index fell 1.93% and country risk rose 2 basis points, to 794. The most visible direct effect is concentrated in transport: airlines that cancelled flights and lower cruise line shares. The day's reaction cannot be attributed to Cuba alone, since it coincided with new US restrictions on chip exports to China and with tension in the Middle East.",
+       "**Keywords:** geopolitical risk, oil, dollar, country risk, air transport, Cuba, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "US$90.15",
+        "Brent at the close (−0.7%)"
+       ],
+       [
+        "+0.25%",
+        "Dollar index, intraday"
+       ],
+       [
+        "794",
+        "Argentine country risk (+2 points)"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. The facts: what is confirmed and what each government claims"
+    ],
+    [
+     "ex",
+     "TABLE 1. INFORMATION AVAILABLE AS OF DECEMBER 28"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Aspect",
+       "Available information"
+      ],
+      "rows": [
+       [
+        "Confirmed by both sides",
+        "Air strike on the port of Havana, with damage to a military facility"
+       ],
+       [
+        "Casualties",
+        "One person injured, according to the Cuban government"
+       ],
+       [
+        "US version",
+        "It used 32 guided bombs, with no ground troops, against an offensive drone and missile program"
+       ],
+       [
+        "Cuban version",
+        "Denies having acquired or developed offensive weapons and calls the strike an unjustified aggression"
+       ],
+       [
+        "Diplomatic relations",
+        "Cuba announced it was breaking off relations with the US and the departure of US diplomats"
+       ],
+       [
+        "Contacts",
+        "Trump says there were talks and offers to negotiate for a short period; Cuba denies those contacts"
+       ],
+       [
+        "Next steps",
+        "Trump said he is not seeking further strikes, but also that he is not done with Cuba"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Sources: La Nación, Proceso (with AP), Reuters, La Jornada, elsalvador.com and Revista Mercado."
+    ],
+    [
+     "p",
+     "Mexico, Brazil, China and Russia condemned the strike. The Argentine government expressed its support for the US and repeated its recommendation not to travel to the island."
+    ],
+    [
+     "h",
+     "2. Market performance"
+    ],
+    [
+     "ex",
+     "TABLE 2. MARKET CLOSE, DECEMBER 28, 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Value",
+       "Daily change"
+      ],
+      "rows": [
+       [
+        "Brent crude",
+        "US$90.15 per barrel",
+        "−0.7%"
+       ],
+       [
+        "WTI crude",
+        "US$79.89 per barrel",
+        "−1.3%"
+       ],
+       [
+        "Gold (futures)",
+        "US$3,602.80 per ounce",
+        "−1.2%"
+       ],
+       [
+        "S&P 500",
+        "7,418.97 points",
+        "−0.16%"
+       ],
+       [
+        "Nasdaq",
+        "25,090.63 points",
+        "−0.38%"
+       ],
+       [
+        "Soybeans (Chicago, January)",
+        "US$12.57 per bushel",
+        "−1.7%"
+       ],
+       [
+        "Dollar index (intraday)",
+        "106.39",
+        "+0.25%"
+       ],
+       [
+        "Merval",
+        "93,456.58 points",
+        "−1.93%"
+       ],
+       [
+        "Argentine country risk",
+        "794 basis points",
+        "+2 points"
+       ],
+       [
+        "Wholesale dollar in Argentina",
+        "AR$1,629",
+        "Unchanged"
+       ]
+      ],
+      "bold": [],
+      "hot": [
+       0,
+       8
+      ]
+     }
+    ],
+    [
+     "cap",
+     "Sources: CNBC (stocks and oil), Squawk News (gold), Brownfield Ag News (soybeans; change: own calculation), FX Broker Trust (dollar index), EFE and Infobae (Argentina)."
+    ],
+    [
+     "ex",
+     "CHART 1. CHANGE IN THE MAIN ASSETS, DECEMBER 28, 2026 (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261228cuba-1-en.png",
+      "alt": "Bars of daily change on December 28, 2026: dollar index +0.25%, S&P 500 −0.16%, Nasdaq −0.38%, Brent crude −0.7%, gold −1.2%, soybeans −1.7% and Merval −1.93%."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on CNBC, Squawk News, Brownfield Ag News, FX Broker Trust and EFE."
+    ],
+    [
+     "h",
+     "3. Analysis: why oil did not react"
+    ],
+    [
+     "p",
+     "Brent reached US$91.96 overnight (TASS) and then pulled back. The reason is scale: Cuba is not a relevant supplier and, according to the consultancy Kpler, has not imported crude since March. The strike does not alter world supply."
+    ],
+    [
+     "p",
+     "The price remains more closely tied to the Middle East. Iran rules out negotiating unless sanctions are lifted, and over the weekend there were new incidents involving oil tankers near the Strait of Hormuz (Reuters). A Saxo Bank analyst even suggested that an escalation in Cuba could push prices down, if it diverts US military resources from that region."
+    ],
+    [
+     "p",
+     "Gold did not act as a safe haven either. With the 10-year US Treasury yield at around 5.02%, investors preferred the dollar. On Wall Street, the fall was slight and concentrated in large technology companies and travel. The S&P 500 fell as much as 0.7% in the first 15 minutes and closed 0.16% lower. The law restricting sales of advanced chips to China also played a part."
+    ],
+    [
+     "h",
+     "4. The direct effect: transport and tourism"
+    ],
+    [
+     "p",
+     "The US aviation authority (FAA) banned its airlines from operating in Cuban airspace, first for 12 hours and then until Tuesday the 29th, according to Revista Mercado. The European agency (EASA) recommended avoiding it. American Airlines cancelled its flights for the day, Air Europa those of December 28 and 29, and Lufthansa suspended overflights."
+    ],
+    [
+     "p",
+     "Among cruise companies, shares fell about 2% at Carnival and Royal Caribbean, and 3.6% at Norwegian. American Airlines lost 1.3% (AP, during the afternoon)."
+    ],
+    [
+     "h",
+     "5. Context: Argentina's exposure"
+    ],
+    [
+     "p",
+     "**Trade.** Argentine exports to Cuba totalled US$77.1 million in 2024 (COMTRADE), about 0.1% of the total. Direct trade exposure is low."
+    ],
+    [
+     "p",
+     "**Debt.** Cuba has an unpaid debt with Argentina that originated in loans from the 1970s: US$1,278.75 million in principal and US$1,722.06 million in interest as of August 2025, according to BICE data published by La Nación. The strike does not in itself change the prospects of collection."
+    ],
+    [
+     "p",
+     "**Finance.** This is the most relevant channel. Stocks felt the day (Merval −1.93%), but dollar bonds closed mixed. The 2-point rise in country risk is small and keeps it below 800, a few days ahead of the January 9 debt maturity."
+    ],
+    [
+     "h",
+     "6. Outlook"
+    ],
+    [
+     "p",
+     "With data from a single trading day, in a low-volume holiday week, no trend can be drawn. The break in relations narrows the channels for negotiation and raises uncertainty. Aqsiona identifies two scenarios (own inference, not an official projection):"
+    ],
+    [
+     "p",
+     "**Without further strikes:** the economic effect would remain concentrated in Caribbean travel and would fade within a few days."
+    ],
+    [
+     "p",
+     "**With escalation:** the dollar would tend to strengthen and emerging countries would face higher financing costs, Argentina included."
+    ],
+    [
+     "h",
+     "7. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 3. BUSINESS IMPLICATIONS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Implication",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "Energy and fuels",
+        "No fundamental change in prices from this event",
+        "Follow the situation in the Middle East, which weighs more"
+       ],
+       [
+        "Dollar financing",
+        "Firm dollar and US yields above 5%",
+        "Review debt maturities and hedging"
+       ],
+       [
+        "Tourism and corporate travel",
+        "Cancelled flights and altered routes in the Caribbean",
+        "Confirm bookings, insurance and cancellation terms"
+       ],
+       [
+        "Agricultural exports",
+        "Soybeans fell 1.7%; analysts quoted by Reuters link it to trade tensions over chips and Cuba",
+        "Monitor prices before fixing sales"
+       ],
+       [
+        "Exporters to Cuba",
+        "Higher logistics and collection risk",
+        "Check shipments, payments and sanctions rules"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "8. Conclusions"
+    ],
+    [
+     "p",
+     "The first day shows a limited economic impact: oil gave back its initial gain, Wall Street recovered much of its fall and Argentine country risk barely moved. The diplomatic break, by contrast, leaves open the risk of an escalation. The direct effect is concentrated in Caribbean transport and tourism."
+    ],
+    [
+     "quote",
+     "For Argentine companies, the channel to watch is not oil, but the dollar."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "Reuters (2026). [Oil prices edge lower, shaking off US strike on Cuba](https://gvwire.com/2026/12/28/oil-prices-edge-lower-shaking-off-us-strike-on-cuba/), via GV Wire. December 28.",
+      "Reuters (2026). [Los cielos de Cuba quedan vacíos tras los ataques de EEUU](https://es-us.noticias.yahoo.com/cielos-cuba-quedan-vac%C3%ADos-ataques-122939921.html), via Yahoo. December 28.",
+      "Reuters (2026). [Oil futures stabilise after spike from US strike on Cuba](https://www.newsbreak.com/reuters-555486/5094313321501-brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks), via NewsBreak. December 28.",
+      "Associated Press (2026). [US stocks fall following U.S. strikes on Cuba](https://whnt.com/business/ap-business/ap-asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/). December 28.",
+      "Associated Press (2026). [US stocks lower following US strikes on Cuba](https://www.wnem.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/), via WNEM. December 28.",
+      "CNBC (2026). [Stocks fall to start holiday-shortened week](https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html). December 28.",
+      "CNBC (2026). [Oil prices edge lower, shaking off U.S. strike on Cuba](https://cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html). December 28.",
+      "TheStreet Pro (2026). [Stock Market Today](https://pro.thestreet.com/stock-market-today/2026-12-28). December 28.",
+      "Squawk News (2026). [Metals Settlement Prices](https://squawknews.com/news/1165471-eu-wheat-tracks-chicago-lower-as-us-china-trade-tensions-weigh). December 28.",
+      "Reuters (2026). [Soybeans fall as chip bill, Cuba strikes threaten trade relations](https://squawknews.com/news/1166536-soybeans-fall-as-chip-bill-cuba-strikes-threaten-trade-relations), via Squawk News. December 28.",
+      "Brownfield Ag News (2026). [Closing Grain and Livestock Futures](https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-28-2026/). December 28.",
+      "FX Broker Trust (2026). [Cuba strike dents Santa rally](https://www.fxbrokertrust.com/insights/cuba-strike-dents-santa-rally-as-rare-earths-surge). December 28.",
+      "Infobae (2026). [Los activos argentinos acompañaron la cautela externa](https://www.infobae.com/economia/2026/12/28/los-activos-argentinos-acompanaron-la-cautela-externa-subio-el-riesgo-pais-y-cayeron-las-acciones/). December 28.",
+      "EFE (2026). [La Bolsa de Buenos Aires cierra con una bajada del 1,93%](https://unitel.bo/noticias/agencias/la-bolsa-de-buenos-aires-cierra-con-una-bajada-del-193-EI25782732), via Unitel. December 28.",
+      "La Jornada (2026). [Cuba rompe relaciones diplomáticas con EU](https://www.jornada.com.mx/noticia/2026/12/28/mundo/cuba-rompe-relaciones-diplomaticas-con-eu). December 28.",
+      "elsalvador.com (2026). [Cuba rompe relaciones diplomáticas con Estados Unidos](https://www.elsalvador.com/noticias/internacional/-cuba-rompe-relaciones-estados-unidos/1310689/2026/). December 28.",
+      "Revista Mercado (2026). [Estados Unidos ataca a Cuba, en vivo](https://revistamercado.do/money-invest/daily-news/estados-unidos-cuba-en-vivo-aviones-buque-ultima-hora/). December 28.",
+      "Kitco (2026). [Gold falls below $3,590](https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following). December 28.",
+      "TASS (2026). [Brent crude prices on ICE accelerate gains](https://tass.com/economy/2242029). December 28.",
+      "La Nación (2026). [Qué pasó en Cuba hoy](https://www.lanacion.com.ar/el-mundo/que-paso-en-cuba-hoy-las-ultimas-noticias-tras-el-ataque-de-estados-unidos-y-el-mensaje-de-donald-nid28122026/). December 28.",
+      "Proceso / AP (2026). [Cuba, la tercera intervención militar de Trump en 2026](https://proceso.com.mx/internacional/2026/12/28/cuba-la-tercera-intervencion-militar-de-trump-en-2026-386224.html). December 28.",
+      "Proceso (2026). [Aerolíneas cancelan vuelos](https://www.proceso.com.mx/internacional/2026/12/28/ataques-de-trump-contra-cuba-ponen-en-alerta-a-la-aviacion-internacional-aerolineas-cancelan-vuelos-386232.html). December 28.",
+      "MDZ (2026). [Comunicado del Gobierno argentino](https://www.mdzol.com/politica/2026/12/28/el-gobierno-apoyo-la-libertad-del-pueblo-cubano-en-un-comunicado-y-lanzo-una-advertencia-a-los-argentinos-2005061.html). December 28.",
+      "United Nations, COMTRADE (2025). [Exportaciones argentinas a Cuba, 2024](https://fa.tradingeconomics.com/argentina/exports/cuba), via Trading Economics.",
+      "Diario de Cuba (2025). [La deuda que Argentina no logra cobrarle a Cuba](https://diariodecuba.com/economia/1760899280_63429.html), with data from BICE and La Nación.",
+      "Methodological note: developing story. Prices are December 28 closes taken from the press; the dollar index and travel stocks are intraday values. For country risk, the Infobae figure is used (794, +2); other outlets reported 795. Cuba's share of Argentine exports is an own calculation based on the 2024 total reported by INDEC. The scenarios are Aqsiona's inferences."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261223",
   "section": "ar",
   "date": "2026-12-23",
