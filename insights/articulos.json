@@ -1,5 +1,524 @@
 [
  {
+  "id": "int261229",
+  "section": "intl",
+  "date": "2026-12-29",
+  "min": 6,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Mercados financieros",
+   "eyebrow": "BONOS DEL TESORO / INTERNACIONAL / 29.12.2026",
+   "title": "Bonos del Tesoro: tres subastas con menos demanda y un crédito en dólares que no afloja",
+   "summary": "EE.UU. pagó la tasa más alta desde mayo de 2024 para colocar deuda a dos años, y la subasta a siete años tuvo la menor demanda desde 2021. Para las empresas argentinas y latinoamericanas, el piso del financiamiento en dólares sigue cerca del 5%.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Entre el 28 y el 29 de diciembre de 2026, el Tesoro de EE.UU. colocó US$183.000 millones en notas a dos, cinco y siete años, con rendimientos más altos que en noviembre en los tres plazos. A dos años pagó 4,864%, el nivel más alto desde mayo de 2024. La relación entre ofertas y monto colocado fue la más baja desde marzo a dos años, desde septiembre a cinco años y desde diciembre de 2021 a siete años. En esta última subasta, los bancos colocadores debieron retener 15,5% de la emisión, la mayor proporción desde diciembre de 2023. La tasa del bono a 10 años cerró el 28 en 5,036% y llegó a 5,105% en la mañana del 29. El dato llega un día antes de las minutas de la reunión de la Reserva Federal del 8 y 9 de diciembre, en la que la tasa subió a 4,00%-4,25%.",
+       "**Palabras clave:** bonos del Tesoro, Reserva Federal, tasas de interés, subastas de deuda, financiamiento en dólares, mercados emergentes, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "4,864%",
+        "Tasa a 2 años, la más alta desde mayo de 2024"
+       ],
+       [
+        "2,30",
+        "Ofertas sobre monto a 7 años, el mínimo desde 2021"
+       ],
+       [
+        "5,036%",
+        "Bono a 10 años al cierre del 28 de diciembre"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente: las subastas del 28 y 29 de diciembre"
+    ],
+    [
+     "ex",
+     "TABLA 1. RESULTADOS DE LAS SUBASTAS DE NOTAS DEL TESORO DE EE.UU."
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "2 años",
+       "5 años",
+       "7 años"
+      ],
+      "rows": [
+       [
+        "Fecha",
+        "28 de diciembre",
+        "28 de diciembre",
+        "29 de diciembre"
+       ],
+       [
+        "Monto colocado",
+        "US$69.000 M",
+        "US$70.000 M",
+        "US$44.000 M"
+       ],
+       [
+        "Rendimiento adjudicado",
+        "4,864%",
+        "4,888%",
+        "4,985%"
+       ],
+       [
+        "Subasta de noviembre",
+        "4,700%",
+        "4,719%",
+        "4,708%"
+       ],
+       [
+        "Variación",
+        "+16,4 pb",
+        "+16,9 pb",
+        "+27,7 pb"
+       ],
+       [
+        "Ofertas sobre monto (noviembre)",
+        "2,47 (2,65)",
+        "2,26 (2,37)",
+        "2,30 (2,43)"
+       ],
+       [
+        "Compradores indirectos",
+        "56,0%",
+        "61,4%",
+        "50,5%"
+       ],
+       [
+        "Bancos colocadores",
+        "9,9%",
+        "9,8%",
+        "15,5%"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuentes: Departamento del Tesoro de EE.UU., vía Stock Analysis, Helious, Crypto Briefing, RTTNews y TokenPost. Variaciones: cálculo propio."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. RENDIMIENTO ADJUDICADO, NOVIEMBRE Y DICIEMBRE DE 2026 (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261229-1-es.png",
+      "alt": "Barras del rendimiento adjudicado en noviembre y diciembre de 2026: a 2 años, de 4,700% a 4,864%; a 5 años, de 4,719% a 4,888%; a 7 años, de 4,708% a 4,985%."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base del Departamento del Tesoro de EE.UU. Eje desde 4,5%."
+    ],
+    [
+     "p",
+     "Otros datos del mercado: el bono a 30 años cerró el 28 de diciembre en 5,438%; el índice dólar (DXY) se ubicó en 106,45 (+0,36%), y el máximo del año para la tasa a 10 años fue 5,67%, el 7 de octubre."
+    ],
+    [
+     "h",
+     "2. Análisis: qué dicen estas subastas"
+    ],
+    [
+     "p",
+     "Una menor relación de ofertas no implica por sí misma una crisis de financiamiento. A dos y cinco años, los compradores finales se quedaron con más del 90% de la emisión. La subasta a siete años, en cambio, mostró una debilidad más clara: los inversores indirectos, que incluyen a los extranjeros, tuvieron su menor participación desde febrero de 2021 (50,5%), y los bancos colocadores debieron absorber 15,5%. El rendimiento final quedó 1,5 puntos básicos por encima del nivel previo del mercado."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. OFERTAS SOBRE MONTO COLOCADO, NOVIEMBRE Y DICIEMBRE DE 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261229-2-es.png",
+      "alt": "Barras de la relación entre ofertas y monto colocado: a 2 años, de 2,65 a 2,47; a 5 años, de 2,37 a 2,26; a 7 años, de 2,43 a 2,30."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base del Departamento del Tesoro de EE.UU. Eje desde 2,0."
+    ],
+    [
+     "p",
+     "El otro dato relevante es la distancia entre la tasa a dos años y la de la Fed. Con un rendimiento de 4,864% frente a un punto medio de 4,125%, el diferencial es de unos 74 puntos básicos (cálculo propio). Ese margen indica que el mercado descuenta nuevas subas: según CME FedWatch, citado por CNBC, la probabilidad de un aumento de 25 puntos básicos en la reunión del 27 de enero supera el 80%."
+    ],
+    [
+     "h",
+     "3. Contexto"
+    ],
+    [
+     "p",
+     "La suba de tasas de 2026 se combina con un dólar global cerca de sus máximos en casi dos años y con una oferta de deuda estadounidense que no se reduce. La semana, además, es corta: el mercado de bonos cierra temprano el 31 de diciembre y no opera el 1 de enero, lo que suele reducir la liquidez y amplificar los movimientos."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "Las minutas de la reunión del 8 y 9 de diciembre se publican el 30 de diciembre a las 16 h de Buenos Aires. Aqsiona identifica dos escenarios (inferencia propia, no proyección oficial):"
+    ],
+    [
+     "p",
+     "**Fed con sesgo a más subas:** el bono a 10 años podría sostenerse por encima del 5% durante el primer trimestre de 2027 y el dólar global seguiría firme."
+    ],
+    [
+     "p",
+     "**Dudas sobre el ritmo de ajuste:** podría haber un alivio parcial en las tasas largas, aunque la menor demanda por los bonos de EE.UU. limitaría la baja."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Área",
+       "Qué cambia",
+       "Qué conviene evaluar"
+      ],
+      "rows": [
+       [
+        "Financiamiento en dólares",
+        "La tasa base ronda el 5%. Con un riesgo país de 794 puntos, la referencia soberana argentina se ubica cerca del 13% anual (cálculo propio aproximado)",
+        "Revisar el costo total de la deuda vigente y el calendario de vencimientos de 2027"
+       ],
+       [
+        "Obligaciones negociables",
+        "Las ventanas de colocación dependen de la tasa internacional",
+        "Evaluar adelantar emisiones y la conveniencia de tasa fija"
+       ],
+       [
+        "Comercio exterior",
+        "Prefinanciar exportaciones e importaciones sigue siendo caro",
+        "Negociar plazos y comparar líneas locales y externas"
+       ],
+       [
+        "Tipo de cambio regional",
+        "Un dólar global firme presiona al real y a otras monedas de la región",
+        "Revisar precios y cobranzas en mercados como Brasil"
+       ],
+       [
+        "Inversiones",
+        "Una tasa de descuento más alta reduce el valor de los proyectos de largo plazo",
+        "Actualizar la tasa de corte de los proyectos"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "Las tres subastas de esta semana confirman que el mercado exige más tasa para financiar a EE.UU. y que espera una Fed todavía restrictiva en el comienzo de 2027. La debilidad de la subasta a siete años muestra, además, que la demanda de los inversores externos empieza a ceder. Para las empresas argentinas y latinoamericanas, la tasa del Tesoro es el piso de cualquier crédito en dólares."
+    ],
+    [
+     "quote",
+     "Mientras el piso no baje, financiarse en dólares seguirá siendo caro: planificar los vencimientos con anticipación es hoy una ventaja competitiva."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "Stock Analysis (2026). [Treasury sells 2-year notes at 4.864% yield, highest since May 2024, as demand slips](https://stockanalysis.com/news/two-year-treasury-auction-december-2026/). 28 de diciembre.",
+      "Helious (2026). [2-Year Note Auction, Dec 28, 2026](https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line); [5-Year Note Auction, Dec 28, 2026](https://helious.io/news/auc-91282CSD4-2026-12-28/5-year-note-auction-in-line); [7-Year Note Auction, Dec 29, 2026](https://helious.io/news/auc-91282CSE2-2026-12-29/7-year-note-auction-weak).",
+      "Crypto Briefing (2026). [US Treasury's $69 billion 2-year note auction draws soft demand](https://cryptobriefing.com/us-treasury-69-billion-2-year-note-auction-soft/). 28 de diciembre.",
+      "RTTNews (2026). [Seven-Year Note Auction Attracts Below Average Demand](https://www.rttnews.com/3725924/seven-year-note-auction-attracts-below-average-demand.aspx). 29 de diciembre.",
+      "TokenPost (2026). [Treasury Seven-Year Note Sale Draws Lowest Bid Coverage Since 2021](https://www.tokenpost.com/news/investing/83718). 29 de diciembre.",
+      "Stock Titan (2026). [Stock Market Today Live, December 29, 2026](https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026).",
+      "The Rio Times (2026). [Global Economy Briefing, December 29, 2026](https://www.riotimesonline.com/global-economy-briefing-december-29-2026/).",
+      "Federal Reserve (2026). [Comunicados de política monetaria](https://www.federalreserve.gov/newsevents/pressreleases.htm).",
+      "CME Group (2026). [FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html).",
+      "Nota metodológica: datos de mercado preliminares del 28 y 29 de diciembre de 2026, sujetos a revisión. Los resultados de las subastas se tomaron de medios que reproducen los comunicados del Tesoro de EE.UU. El diferencial frente a la tasa de la Fed, las variaciones y la referencia soberana argentina (tasa a 10 años más riesgo país al cierre del 28 de diciembre) son cálculos propios aproximados. Los escenarios son inferencias de Aqsiona."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Financial markets",
+   "eyebrow": "TREASURY BONDS / INTERNATIONAL / 12.29.2026",
+   "title": "Treasury bonds: three auctions with weaker demand and no relief for dollar credit",
+   "summary": "The US paid its highest rate since May 2024 to place two-year debt, and the seven-year auction drew the weakest demand since 2021. For Argentine and Latin American companies, the floor for dollar financing remains near 5%.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Between December 28 and 29, 2026, the US Treasury placed US$183 billion in two-, five- and seven-year notes, with yields above November's at all three maturities. It paid 4.864% on the two-year note, the highest level since May 2024. The bid-to-cover ratio was the lowest since March at two years, since September at five years and since December 2021 at seven years. In that last auction, primary dealers had to keep 15.5% of the issue, the largest share since December 2023. The 10-year yield closed at 5.036% on December 28 and reached 5.105% on the morning of December 29. The figures come one day before the minutes of the Federal Reserve's December 8-9 meeting, at which the rate was raised to 4.00%-4.25%.",
+       "**Keywords:** Treasury bonds, Federal Reserve, interest rates, debt auctions, dollar financing, emerging markets, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "4.864%",
+        "2-year yield, the highest since May 2024"
+       ],
+       [
+        "2.30",
+        "7-year bid-to-cover ratio, the lowest since 2021"
+       ],
+       [
+        "5.036%",
+        "10-year note at the December 28 close"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent developments: the December 28 and 29 auctions"
+    ],
+    [
+     "ex",
+     "TABLE 1. RESULTS OF THE US TREASURY NOTE AUCTIONS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "2-year",
+       "5-year",
+       "7-year"
+      ],
+      "rows": [
+       [
+        "Date",
+        "December 28",
+        "December 28",
+        "December 29"
+       ],
+       [
+        "Amount placed",
+        "US$69 bn",
+        "US$70 bn",
+        "US$44 bn"
+       ],
+       [
+        "Awarded yield",
+        "4.864%",
+        "4.888%",
+        "4.985%"
+       ],
+       [
+        "November auction",
+        "4.700%",
+        "4.719%",
+        "4.708%"
+       ],
+       [
+        "Change",
+        "+16.4 bp",
+        "+16.9 bp",
+        "+27.7 bp"
+       ],
+       [
+        "Bid-to-cover (November)",
+        "2.47 (2.65)",
+        "2.26 (2.37)",
+        "2.30 (2.43)"
+       ],
+       [
+        "Indirect bidders",
+        "56.0%",
+        "61.4%",
+        "50.5%"
+       ],
+       [
+        "Primary dealers",
+        "9.9%",
+        "9.8%",
+        "15.5%"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Sources: US Department of the Treasury, via Stock Analysis, Helious, Crypto Briefing, RTTNews and TokenPost. Changes: own calculation."
+    ],
+    [
+     "ex",
+     "CHART 1. AWARDED YIELD, NOVEMBER AND DECEMBER 2026 (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261229-1-en.png",
+      "alt": "Bars of the awarded yield in November and December 2026: 2-year, from 4.700% to 4.864%; 5-year, from 4.719% to 4.888%; 7-year, from 4.708% to 4.985%."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on the US Department of the Treasury. Axis starts at 4.5%."
+    ],
+    [
+     "p",
+     "Other market data: the 30-year bond closed at 5.438% on December 28; the dollar index (DXY) stood at 106.45 (+0.36%), and the year's high for the 10-year yield was 5.67%, on October 7."
+    ],
+    [
+     "h",
+     "2. Analysis: what these auctions say"
+    ],
+    [
+     "p",
+     "A lower bid-to-cover ratio does not in itself imply a financing crisis. At two and five years, end buyers took more than 90% of the issue. The seven-year auction, by contrast, showed clearer weakness: indirect bidders, which include foreign investors, had their lowest share since February 2021 (50.5%), and primary dealers had to absorb 15.5%. The final yield came in 1.5 basis points above the prior market level."
+    ],
+    [
+     "ex",
+     "CHART 2. BID-TO-COVER RATIO, NOVEMBER AND DECEMBER 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261229-2-en.png",
+      "alt": "Bars of the bid-to-cover ratio: 2-year, from 2.65 to 2.47; 5-year, from 2.37 to 2.26; 7-year, from 2.43 to 2.30."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona, based on the US Department of the Treasury. Axis starts at 2.0."
+    ],
+    [
+     "p",
+     "The other relevant figure is the gap between the two-year yield and the Fed's rate. With a yield of 4.864% against a midpoint of 4.125%, the spread is about 74 basis points (own calculation). That margin indicates that the market is pricing in further hikes: according to CME FedWatch, cited by CNBC, the probability of a 25 basis point increase at the January 27 meeting exceeds 80%."
+    ],
+    [
+     "h",
+     "3. Context"
+    ],
+    [
+     "p",
+     "The rise in rates in 2026 comes with a global dollar near its highest in almost two years and a supply of US debt that is not shrinking. The week is also a short one: the bond market closes early on December 31 and does not open on January 1, which usually reduces liquidity and amplifies movements."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "The minutes of the December 8-9 meeting will be released on December 30 at 4 p.m. Buenos Aires time. Aqsiona identifies two scenarios (own inference, not an official projection):"
+    ],
+    [
+     "p",
+     "**A Fed leaning toward more hikes:** the 10-year yield could hold above 5% during the first quarter of 2027 and the global dollar would remain firm."
+    ],
+    [
+     "p",
+     "**Doubts about the pace of tightening:** long-term rates could see partial relief, although weaker demand for US bonds would limit the decline."
+    ],
+    [
+     "h",
+     "5. Implications for business"
+    ],
+    [
+     "ex",
+     "TABLE 2. BUSINESS IMPLICATIONS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Area",
+       "What changes",
+       "What to assess"
+      ],
+      "rows": [
+       [
+        "Dollar financing",
+        "The base rate is around 5%. With country risk at 794 points, the Argentine sovereign benchmark is close to 13% a year (approximate own calculation)",
+        "Review the total cost of outstanding debt and the 2027 maturity schedule"
+       ],
+       [
+        "Corporate bonds",
+        "Issuance windows depend on the international rate",
+        "Assess bringing issues forward and whether a fixed rate is preferable"
+       ],
+       [
+        "Foreign trade",
+        "Pre-financing exports and imports remains expensive",
+        "Negotiate terms and compare local and foreign credit lines"
+       ],
+       [
+        "Regional exchange rates",
+        "A firm global dollar puts pressure on the real and other currencies in the region",
+        "Review prices and collections in markets such as Brazil"
+       ],
+       [
+        "Investment",
+        "A higher discount rate reduces the value of long-term projects",
+        "Update the hurdle rate for projects"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "This week's three auctions confirm that the market is demanding a higher rate to finance the US and expects a still restrictive Fed in early 2027. The weakness of the seven-year auction also shows that demand from foreign investors is starting to give way. For Argentine and Latin American companies, the Treasury yield is the floor for any dollar credit."
+    ],
+    [
+     "quote",
+     "Until that floor comes down, dollar financing will remain expensive: planning maturities in advance is now a competitive advantage."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "Stock Analysis (2026). [Treasury sells 2-year notes at 4.864% yield, highest since May 2024, as demand slips](https://stockanalysis.com/news/two-year-treasury-auction-december-2026/). December 28.",
+      "Helious (2026). [2-Year Note Auction, Dec 28, 2026](https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line); [5-Year Note Auction, Dec 28, 2026](https://helious.io/news/auc-91282CSD4-2026-12-28/5-year-note-auction-in-line); [7-Year Note Auction, Dec 29, 2026](https://helious.io/news/auc-91282CSE2-2026-12-29/7-year-note-auction-weak).",
+      "Crypto Briefing (2026). [US Treasury's $69 billion 2-year note auction draws soft demand](https://cryptobriefing.com/us-treasury-69-billion-2-year-note-auction-soft/). December 28.",
+      "RTTNews (2026). [Seven-Year Note Auction Attracts Below Average Demand](https://www.rttnews.com/3725924/seven-year-note-auction-attracts-below-average-demand.aspx). December 29.",
+      "TokenPost (2026). [Treasury Seven-Year Note Sale Draws Lowest Bid Coverage Since 2021](https://www.tokenpost.com/news/investing/83718). December 29.",
+      "Stock Titan (2026). [Stock Market Today Live, December 29, 2026](https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026).",
+      "The Rio Times (2026). [Global Economy Briefing, December 29, 2026](https://www.riotimesonline.com/global-economy-briefing-december-29-2026/).",
+      "Federal Reserve (2026). [Monetary policy press releases](https://www.federalreserve.gov/newsevents/pressreleases.htm).",
+      "CME Group (2026). [FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html).",
+      "Methodological note: preliminary market data for December 28 and 29, 2026, subject to revision. Auction results were taken from media outlets that reproduce US Treasury releases. The spread over the Fed's rate, the changes and the Argentine sovereign benchmark (10-year yield plus country risk at the December 28 close) are approximate own calculations. The scenarios are Aqsiona's inferences."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "int261228cuba",
   "section": "intl",
   "date": "2026-12-28",
