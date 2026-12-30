@@ -1789,6 +1789,471 @@
   }
  },
  {
+  "id": "int261223",
+  "section": "intl",
+  "date": "2026-12-23",
+  "min": 5,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Política monetaria",
+   "eyebrow": "INFLACIÓN EE.UU. / INTERNACIONAL / 23.12.2026",
+   "title": "Inflación en EE.UU.: la Fed conserva motivos para seguir subiendo la tasa",
+   "summary": "La inflación núcleo PCE llegó a 3,4% en noviembre y la economía creció 4,3% en el tercer trimestre. Qué significa para el costo del crédito en dólares de las empresas argentinas y latinoamericanas.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "La inflación núcleo medida por el índice de precios del gasto de consumo personal (PCE), la referencia que utiliza la Reserva Federal, se ubicó en 3,4% interanual en noviembre, frente a 3,3% en octubre. La inflación total fue de 3,8%. En la misma jornada, la tercera estimación del PIB confirmó un crecimiento de 4,3% anualizado en el tercer trimestre. Con la tasa de referencia en 4,00-4,25% tras la suba del 9 de diciembre, el mercado anticipa un nuevo aumento en enero. Para las empresas de la región, el dato refuerza un escenario de crédito en dólares caro durante 2027.",
+       "**Palabras clave:** Reserva Federal, inflación PCE, tasas de interés, crédito en dólares, mercados emergentes."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "3,4%",
+        "Inflación núcleo PCE, noviembre, interanual"
+       ],
+       [
+        "+4,3%",
+        "PIB, tercer trimestre, anualizado"
+       ],
+       [
+        "4,00–4,25%",
+        "Tasa de la Reserva Federal"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente de la inflación y la actividad"
+    ],
+    [
+     "ex",
+     "TABLA 1. INFLACIÓN Y ACTIVIDAD EN EE.UU."
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Dato",
+       "Período"
+      ],
+      "rows": [
+       [
+        "PCE total, variación interanual",
+        "3,8%",
+        "Noviembre 2026"
+       ],
+       [
+        "PCE total, variación mensual",
+        "0,1%",
+        "Noviembre 2026"
+       ],
+       [
+        "PCE núcleo, variación interanual",
+        "3,4%",
+        "Noviembre 2026"
+       ],
+       [
+        "PCE núcleo, variación mensual",
+        "0,2%",
+        "Noviembre 2026"
+       ],
+       [
+        "Ingreso personal, variación mensual",
+        "+0,3%",
+        "Noviembre 2026"
+       ],
+       [
+        "Gasto de consumo, variación mensual",
+        "+0,4% (real: +0,3%)",
+        "Noviembre 2026"
+       ],
+       [
+        "Tasa de ahorro personal",
+        "4,2%",
+        "Noviembre 2026"
+       ],
+       [
+        "PIB real, variación anualizada",
+        "+4,3%",
+        "3.er trimestre 2026"
+       ],
+       [
+        "Ingreso bruto interno real",
+        "+4,6%",
+        "3.er trimestre 2026"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Bureau of Economic Analysis (BEA)."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. INFLACIÓN NÚCLEO PCE, VARIACIÓN INTERANUAL (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261223-1-es.png",
+      "alt": "Barras: Meta de la Fed 2,0%; Septiembre 3,1%; Octubre 3,3%; Noviembre 3,4%."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: BEA (noviembre) y prensa financiera (septiembre y octubre)."
+    ],
+    [
+     "h",
+     "2. Análisis"
+    ],
+    [
+     "p",
+     "La inflación núcleo, que excluye alimentos y energía y refleja mejor la tendencia de los precios, se mantiene 1,4 puntos por encima de la meta de 2% y acumula subas en los últimos meses. La inflación total mostró una leve moderación (3,8% frente a 3,9% revisado de octubre), pero el componente subyacente es el que guía las decisiones de la Fed."
+    ],
+    [
+     "p",
+     "Del lado de la actividad, el gasto de consumo creció 0,4% en el mes, por encima del ingreso personal (+0,3%), lo que redujo la tasa de ahorro a 4,2%. En el tercer trimestre, el PIB creció 4,3% anualizado, impulsado por la inversión, el consumo y el gasto público. Una economía que crece con fuerza y una inflación persistente configuran un escenario en el que la política monetaria difícilmente se relaje en el corto plazo."
+    ],
+    [
+     "h",
+     "3. Contexto de política monetaria"
+    ],
+    [
+     "p",
+     "El 9 de diciembre la Reserva Federal elevó la tasa de fondos federales 25 puntos básicos, al rango de 4,00-4,25%, por unanimidad (12 votos a 0). Fue la segunda suba del año, tras la de septiembre. La mediana de las proyecciones de sus miembros ubica la tasa en 4,6% a fines de 2027 y la inflación núcleo en 2,7% para ese año."
+    ],
+    [
+     "p",
+     "Antes de conocerse el dato, los futuros de tasas asignaban cerca de 83% de probabilidad a una suba de 25 puntos básicos en la reunión del 26 y 27 de enero (CME FedWatch). El rendimiento del bono del Tesoro a 10 años cerró el martes 22 en 5,02%, y el del bono a 2 años, en 4,85%."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "Conviene distinguir entre datos observados y proyecciones. Los datos observados muestran una inflación núcleo en ascenso y una economía con crecimiento elevado. Las subas de tasa adicionales son, por ahora, proyecciones de la Fed y expectativas de mercado: dependerán del informe de inflación de diciembre y de la estimación anticipada del PIB del cuarto trimestre, ambos previstos para el 28 de enero de 2027, un día después de la reunión de la Fed."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Efecto esperado",
+       "Qué puede hacer la empresa"
+      ],
+      "rows": [
+       [
+        "Financiamiento en dólares",
+        "La tasa del Tesoro funciona como piso del costo de toda deuda en dólares; con subas adicionales, ese piso sube.",
+        "Evaluar refinanciaciones antes de nuevas subas y alargar plazos."
+       ],
+       [
+        "Estructura de deuda",
+        "Mayor riesgo para los pasivos a tasa variable.",
+        "Priorizar tasa fija cuando esté disponible."
+       ],
+       [
+        "Tipo de cambio regional",
+        "Un dólar global firme presiona a las monedas de América Latina.",
+        "Revisar la exposición cambiaria de costos e ingresos."
+       ],
+       [
+        "Exportaciones",
+        "Tasas altas y dólar fuerte tienden a moderar los precios de las materias primas.",
+        "Analizar coberturas de precio para 2027."
+       ],
+       [
+        "Mercado de capitales",
+        "Las colocaciones de obligaciones negociables de empresas y provincias se vuelven más caras y selectivas.",
+        "Planificar emisiones con anticipación y mejorar la información a inversores."
+       ],
+       [
+        "Presupuesto 2027",
+        "Mayor costo del capital de trabajo financiado en dólares.",
+        "Incluir un escenario de tasas altas por más tiempo."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "La inflación de EE.UU. se mantiene lejos de la meta y la economía no muestra señales de enfriamiento, por lo que la Reserva Federal conserva argumentos para continuar con su política restrictiva. Para las empresas argentinas y latinoamericanas, el principal canal de transmisión es el costo del financiamiento en dólares, que difícilmente baje en los próximos meses."
+    ],
+    [
+     "quote",
+     "En 2027, el costo del dinero en dólares será una variable de gestión tan relevante como las ventas."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "Bureau of Economic Analysis (2026). [Personal Income and Outlays, November 2026](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026).",
+      "Bureau of Economic Analysis (2026). [GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026](https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd).",
+      "Federal Reserve (2026). [Federal Reserve issues FOMC statement, December 9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm).",
+      "Federal Reserve (2026). [Implementation Note, December 9, 2026](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf).",
+      "Nota metodológica: datos oficiales preliminares del BEA, sujetos a revisión. Las proyecciones de la Fed, las probabilidades de mercado (CME FedWatch), los rendimientos del Tesoro y las cifras de inflación núcleo de septiembre y octubre provienen de prensa financiera y se informan como referencia."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Monetary policy",
+   "eyebrow": "US INFLATION / INTERNATIONAL / 12.23.2026",
+   "title": "US inflation: the Fed still has reasons to keep raising rates",
+   "summary": "Core PCE inflation reached 3.4% in November and the economy grew 4.3% in the third quarter. What it means for the cost of dollar credit for Argentine and Latin American companies.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Core inflation measured by the personal consumption expenditures (PCE) price index, the reference used by the Federal Reserve, stood at 3.4% year on year in November, against 3.3% in October. Headline inflation was 3.8%. On the same day, the third GDP estimate confirmed annualized growth of 4.3% in the third quarter. With the policy rate at 4.00-4.25% after the December 9 hike, the market anticipates another increase in January. For companies in the region, the data reinforce a scenario of expensive dollar credit during 2027.",
+       "**Keywords:** Federal Reserve, PCE inflation, interest rates, dollar credit, emerging markets."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "3.4%",
+        "Core PCE inflation, November, year on year"
+       ],
+       [
+        "+4.3%",
+        "GDP, third quarter, annualized"
+       ],
+       [
+        "4.00–4.25%",
+        "Federal Reserve rate"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution of inflation and activity"
+    ],
+    [
+     "ex",
+     "TABLE 1. US INFLATION AND ACTIVITY"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Figure",
+       "Period"
+      ],
+      "rows": [
+       [
+        "Headline PCE, annual change",
+        "3.8%",
+        "November 2026"
+       ],
+       [
+        "Headline PCE, monthly change",
+        "0.1%",
+        "November 2026"
+       ],
+       [
+        "Core PCE, annual change",
+        "3.4%",
+        "November 2026"
+       ],
+       [
+        "Core PCE, monthly change",
+        "0.2%",
+        "November 2026"
+       ],
+       [
+        "Personal income, monthly change",
+        "+0.3%",
+        "November 2026"
+       ],
+       [
+        "Consumer spending, monthly change",
+        "+0.4% (real: +0.3%)",
+        "November 2026"
+       ],
+       [
+        "Personal saving rate",
+        "4.2%",
+        "November 2026"
+       ],
+       [
+        "Real GDP, annualized change",
+        "+4.3%",
+        "Q3 2026"
+       ],
+       [
+        "Real gross domestic income",
+        "+4.6%",
+        "Q3 2026"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: Bureau of Economic Analysis (BEA)."
+    ],
+    [
+     "ex",
+     "CHART 1. CORE PCE INFLATION, ANNUAL CHANGE (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261223-1-en.png",
+      "alt": "Bars: Fed target 2.0%; September 3.1%; October 3.3%; November 3.4%."
+     }
+    ],
+    [
+     "cap",
+     "Source: BEA (November) and financial press (September and October)."
+    ],
+    [
+     "h",
+     "2. Analysis"
+    ],
+    [
+     "p",
+     "Core inflation, which excludes food and energy and better reflects the price trend, remains 1.4 points above the 2% target and has been rising in recent months. Headline inflation showed a slight moderation (3.8% against a revised 3.9% in October), but the underlying component is the one that guides the Fed's decisions."
+    ],
+    [
+     "p",
+     "On the activity side, consumer spending grew 0.4% in the month, above personal income (+0.3%), which lowered the saving rate to 4.2%. In the third quarter, GDP grew 4.3% annualized, driven by investment, consumption and government spending. An economy growing strongly and persistent inflation make for a scenario in which monetary policy is unlikely to ease in the short term."
+    ],
+    [
+     "h",
+     "3. Monetary policy context"
+    ],
+    [
+     "p",
+     "On December 9 the Federal Reserve raised the federal funds rate by 25 basis points, to a range of 4.00-4.25%, unanimously (12 votes to 0). It was the second hike of the year, after September's. The median of its members' projections puts the rate at 4.6% at the end of 2027 and core inflation at 2.7% for that year."
+    ],
+    [
+     "p",
+     "Before the release, rate futures assigned close to an 83% probability to a 25 basis point hike at the January 26-27 meeting (CME FedWatch). The 10-year Treasury yield closed on Tuesday 22 at 5.02%, and the 2-year at 4.85%."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "It is worth distinguishing between observed data and projections. The observed data show rising core inflation and an economy with high growth. Further rate hikes are, for now, Fed projections and market expectations: they will depend on the December inflation report and on the advance estimate of fourth-quarter GDP, both due on January 28, 2027, a day after the Fed meeting."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 2. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Expected effect",
+       "What the company can do"
+      ],
+      "rows": [
+       [
+        "Dollar financing",
+        "The Treasury yield acts as a floor for the cost of all dollar debt; with further hikes, that floor rises.",
+        "Assess refinancing before new hikes and extend maturities."
+       ],
+       [
+        "Debt structure",
+        "Greater risk for floating-rate liabilities.",
+        "Prioritize fixed rates when available."
+       ],
+       [
+        "Regional exchange rates",
+        "A firm global dollar puts pressure on Latin American currencies.",
+        "Review currency exposure of costs and income."
+       ],
+       [
+        "Exports",
+        "High rates and a strong dollar tend to moderate commodity prices.",
+        "Analyze price hedges for 2027."
+       ],
+       [
+        "Capital markets",
+        "Bond placements by companies and provinces become more expensive and selective.",
+        "Plan issues in advance and improve information for investors."
+       ],
+       [
+        "2027 budget",
+        "Higher cost of dollar-financed working capital.",
+        "Include a scenario of higher rates for longer."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "US inflation remains far from the target and the economy shows no signs of cooling, so the Federal Reserve retains arguments to continue its restrictive policy. For Argentine and Latin American companies, the main transmission channel is the cost of dollar financing, which is unlikely to fall in the coming months."
+    ],
+    [
+     "quote",
+     "In 2027, the cost of money in dollars will be a management variable as relevant as sales."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "Bureau of Economic Analysis (2026). [Personal Income and Outlays, November 2026](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026).",
+      "Bureau of Economic Analysis (2026). [GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026](https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd).",
+      "Federal Reserve (2026). [Federal Reserve issues FOMC statement, December 9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm).",
+      "Federal Reserve (2026). [Implementation Note, December 9, 2026](https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf).",
+      "Methodological note: preliminary official BEA data, subject to revision. The Fed's projections, market probabilities (CME FedWatch), Treasury yields and the September and October core inflation figures come from the financial press and are reported for reference."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261223deuda",
   "section": "ar",
   "date": "2026-12-23",
