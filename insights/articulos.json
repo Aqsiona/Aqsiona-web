@@ -1202,6 +1202,573 @@
   }
  },
  {
+  "id": "int261227",
+  "section": "intl",
+  "date": "2026-12-27",
+  "min": 5,
+  "tpl": "briefing",
+  "es": {
+   "cat": "China",
+   "eyebrow": "CHINA / INTERNACIONAL / 27.12.2026",
+   "title": "Ganancias industriales de China: la IA acelera, el stock se acumula y crece la presión exportadora",
+   "summary": "La desaceleración de noviembre y el aumento de inventarios anticipan más oferta china a precios bajos en 2027, con efectos directos sobre la industria y los importadores argentinos.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Según la Oficina Nacional de Estadísticas de China (NBS), las ganancias de las empresas industriales de escala designada (ingresos anuales de al menos 20 millones de yuanes) crecieron 4,9% interanual en noviembre de 2026, frente al 20,1% de octubre y el 14,4% de septiembre. En el acumulado de enero a noviembre sumaron 7,45 billones de yuanes, con un alza de 14,8%, impulsada por la electrónica (+103,1%) y la manufactura de alta tecnología (+51,3%). En el otro extremo, las automotrices (−28,5%) y la siderurgia (−25,4%) registraron fuertes caídas. Los inventarios de productos terminados crecieron 13,0%, el doble que los ingresos (+6,6%). Para la Argentina, donde China explicó cerca del 28% de las importaciones de noviembre, la combinación de menor dinamismo y stock creciente anticipa una mayor presión competitiva de productos chinos.",
+       "**Palabras clave:** China, ganancias industriales, inventarios, comercio exterior, competencia importada."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "+4,9%",
+        "Ganancias industriales, noviembre, interanual"
+       ],
+       [
+        "+13,0%",
+        "Inventarios de productos terminados"
+       ],
+       [
+        "≈28%",
+        "Participación de China en las importaciones argentinas"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente de las ganancias industriales"
+    ],
+    [
+     "ex",
+     "TABLA 1. EMPRESAS INDUSTRIALES DE CHINA"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Dato",
+       "Fuente"
+      ],
+      "rows": [
+       [
+        "Ganancias, variación interanual de noviembre",
+        "+4,9%",
+        "NBS"
+       ],
+       [
+        "Ganancias, variación interanual de octubre",
+        "+20,1%",
+        "NBS"
+       ],
+       [
+        "Ganancias, variación interanual de septiembre",
+        "+14,4%",
+        "NBS"
+       ],
+       [
+        "Ganancias acumuladas enero-noviembre",
+        "7,45 billones de yuanes (+14,8%)",
+        "NBS"
+       ],
+       [
+        "Ingresos acumulados enero-noviembre",
+        "131,27 billones de yuanes (+6,6%)",
+        "NBS"
+       ],
+       [
+        "Margen de ganancia sobre ingresos",
+        "5,68% (+0,41 p.p.)",
+        "NBS"
+       ],
+       [
+        "Costo por cada 100 yuanes de ingresos",
+        "85,08 yuanes (−0,36)",
+        "NBS"
+       ],
+       [
+        "Inventarios de productos terminados (fin de noviembre)",
+        "7,71 billones de yuanes (+13,0%)",
+        "NBS"
+       ],
+       [
+        "Cuentas por cobrar (fin de noviembre)",
+        "30,86 billones de yuanes (+9,1%)",
+        "NBS"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. GANANCIAS INDUSTRIALES DE CHINA: VARIACIÓN INTERANUAL MENSUAL (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261227-1-es.png",
+      "alt": "Barras: Septiembre 2026 +14,4%; Octubre 2026 +20,1%; Noviembre 2026 +4,9%."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: NBS de China."
+    ],
+    [
+     "h",
+     "2. Análisis sectorial: una mejora concentrada"
+    ],
+    [
+     "p",
+     "El crecimiento del año se explica por pocos sectores. La fabricación de computadoras, equipos de comunicación y otros electrónicos duplicó sus ganancias (+103,1%, a 1,28 billones de yuanes) y aportó por sí sola 10,0 puntos porcentuales al aumento total. La manufactura de alta tecnología creció 51,3% y aportó 10,1 puntos, y la fabricación de equipos avanzó 18,8%. El jefe de estadísticas industriales de la NBS, Yu Weining, atribuyó el desempeño a la demanda asociada a la inteligencia artificial: chips de cómputo, dispositivos inteligentes, automatización y materiales básicos."
+    ],
+    [
+     "p",
+     "Los sectores ligados a materias primas también mostraron fuertes alzas: la minería creció 38,3%, la minería del carbón 61,0% y la fundición de metales no ferrosos 62,4%. La refinación de petróleo volvió a ganancias (117.340 millones de yuanes) tras pérdidas un año antes."
+    ],
+    [
+     "p",
+     "En el otro extremo, las automotrices cayeron 28,5%, la siderurgia 25,4%, los minerales no metálicos (cemento y vidrio) 44,5% y la generación de electricidad y calor 21,7%."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. GANANCIAS POR SECTOR, ENERO-NOVIEMBRE DE 2026 (VARIACIÓN INTERANUAL, %)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261227-2-es.png",
+      "alt": "Barras: Electrónica +103,1%; Metales no ferrosos +62,4%; Alta tecnología +51,3%; Minería +38,3%; Manufactura (total) +16,4%; Siderurgia −25,4%; Automotrices −28,5%; Minerales no metálicos −44,5%."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: NBS de China."
+    ],
+    [
+     "h",
+     "3. La señal de los inventarios"
+    ],
+    [
+     "p",
+     "El dato que más importa para los socios comerciales de China no es la ganancia, sino el stock. Los inventarios de productos terminados crecieron 13,0% interanual, el doble que los ingresos (+6,6%). Cuando la producción avanza más rápido que la demanda interna, las empresas suelen buscar salida en los mercados externos a precios más bajos. Las caídas de ganancias en autos y acero, dos sectores con exceso de capacidad, refuerzan esa lectura."
+    ],
+    [
+     "h",
+     "4. Contexto: el vínculo comercial con la Argentina"
+    ],
+    [
+     "ex",
+     "TABLA 2. COMERCIO ENTRE LA ARGENTINA Y CHINA"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador (noviembre de 2026)",
+       "Dato",
+       "Fuente"
+      ],
+      "rows": [
+       [
+        "Importaciones argentinas desde China",
+        "US$1.665 millones (+12,6% interanual)",
+        "INDEC"
+       ],
+       [
+        "Exportaciones argentinas a China",
+        "US$980 millones (−26,7% interanual)",
+        "INDEC"
+       ],
+       [
+        "Saldo bilateral de noviembre",
+        "−US$685 millones",
+        "INDEC"
+       ],
+       [
+        "Saldo bilateral enero-noviembre",
+        "−US$6.965 millones",
+        "INDEC"
+       ],
+       [
+        "Participación de China en las importaciones totales",
+        "≈28% (US$1.665 de US$5.943 millones)",
+        "Cálculo propio sobre INDEC"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "China es el origen de más de una cuarta parte de lo que compra la Argentina. Por eso, los cambios en su ciclo industrial se trasladan rápido a los precios de los bienes importados y a la competencia que enfrenta la producción local."
+    ],
+    [
+     "h",
+     "5. Perspectivas"
+    ],
+    [
+     "p",
+     "Los datos observados muestran una desaceleración marcada en noviembre y un stock en aumento. La NBS señaló que la próxima etapa requiere políticas macroeconómicas más activas. Si los estímulos no logran reactivar la demanda interna, es razonable esperar más oferta exportable china a precios bajos durante 2027, en especial en autos, acero y bienes de consumo. Esta última es una inferencia analítica de Aqsiona, no una proyección oficial. Del lado de los metales, la firmeza de la minería y la fundición sugiere que la demanda china de cobre y otros minerales se mantiene, lo que sostiene el interés en los proyectos mineros de la región."
+    ],
+    [
+     "h",
+     "6. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 3. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancia"
+      ],
+      "rows": [
+       [
+        "Industria local que compite con importaciones",
+        "Mayor presión de precios de productos chinos en 2027; conviene revisar costos y diferenciación."
+       ],
+       [
+        "Importadores de insumos y bienes de capital",
+        "Mejor margen de negociación de precios y plazos con proveedores chinos."
+       ],
+       [
+        "Automotriz y siderurgia",
+        "Los sectores con mayor exceso de oferta en China y mayor riesgo de competencia."
+       ],
+       [
+        "Minería y proveedores mineros",
+        "La demanda china de metales sigue firme; favorece proyectos de cobre y litio."
+       ],
+       [
+        "Agroexportadores",
+        "Las ventas a China cayeron 26,7% en noviembre; conviene diversificar destinos."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "7. Conclusiones"
+    ],
+    [
+     "p",
+     "La industria china cierra 2026 con ganancias altas pero concentradas en la electrónica y los metales, una desaceleración fuerte en noviembre y un stock que crece el doble que las ventas. Para la empresa argentina, la señal es doble: una oportunidad para comprar insumos y equipos en mejores condiciones y un desafío para quienes compiten con bienes chinos."
+    ],
+    [
+     "quote",
+     "En 2027, el precio chino será una variable de planificación, no un dato de contexto."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "National Bureau of Statistics of China (2026). Profits of Industrial Enterprises above the Designated Size, January–November 2026. [stats.gov.cn](https://www.stats.gov.cn/english/)",
+      "Xinhua (2026). New growth drivers lift China's industrial profits 14.8 pct in first 11 months. [english.news.cn](https://english.news.cn/20261227/2f43929b76a84e3583f09df94fb11d4f/c.html)",
+      "Global Times (2026). China's industrial profits rise 14.8% in first 11 months. [globaltimes.cn](https://www.globaltimes.cn/page/202612/1376956.shtml)",
+      "INDEC (2026). Intercambio comercial argentino. Cifras estimadas de noviembre de 2026. [indec.gob.ar](https://www.indec.gob.ar/uploads/informesdeprensa/ica_12_264501AB5F85.pdf)",
+      "Nota metodológica: datos oficiales preliminares, sujetos a revisión. La NBS ajusta las tasas de variación por cambios en la cobertura de la encuesta, por lo que no coinciden con la comparación directa de niveles publicados. La participación de China en las importaciones argentinas es un cálculo propio sobre datos del INDEC. Las perspectivas sobre precios de exportación chinos son inferencias analíticas, no proyecciones oficiales."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "China",
+   "eyebrow": "CHINA / INTERNATIONAL / 12.27.2026",
+   "title": "China's industrial profits: AI accelerates, stocks build up and export pressure grows",
+   "summary": "November's slowdown and rising inventories anticipate more low-priced Chinese supply in 2027, with direct effects on Argentine industry and importers.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "According to China's National Bureau of Statistics (NBS), profits of industrial enterprises above designated size (annual revenue of at least 20 million yuan) grew 4.9% year on year in November 2026, against 20.1% in October and 14.4% in September. In the January-November cumulative figure they totaled 7.45 trillion yuan, up 14.8%, driven by electronics (+103.1%) and high-tech manufacturing (+51.3%). At the other extreme, automakers (−28.5%) and steel (−25.4%) recorded sharp falls. Inventories of finished goods grew 13.0%, twice as fast as revenue (+6.6%). For Argentina, where China accounted for close to 28% of November imports, the combination of weaker momentum and growing stocks anticipates greater competitive pressure from Chinese products.",
+       "**Keywords:** China, industrial profits, inventories, foreign trade, import competition."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "+4.9%",
+        "Industrial profits, November, year on year"
+       ],
+       [
+        "+13.0%",
+        "Finished goods inventories"
+       ],
+       [
+        "≈28%",
+        "China's share of Argentine imports"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution of industrial profits"
+    ],
+    [
+     "ex",
+     "TABLE 1. CHINESE INDUSTRIAL ENTERPRISES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Figure",
+       "Source"
+      ],
+      "rows": [
+       [
+        "Profits, annual change in November",
+        "+4.9%",
+        "NBS"
+       ],
+       [
+        "Profits, annual change in October",
+        "+20.1%",
+        "NBS"
+       ],
+       [
+        "Profits, annual change in September",
+        "+14.4%",
+        "NBS"
+       ],
+       [
+        "Cumulative profits January-November",
+        "7.45 trillion yuan (+14.8%)",
+        "NBS"
+       ],
+       [
+        "Cumulative revenue January-November",
+        "131.27 trillion yuan (+6.6%)",
+        "NBS"
+       ],
+       [
+        "Profit margin on revenue",
+        "5.68% (+0.41 p.p.)",
+        "NBS"
+       ],
+       [
+        "Cost per 100 yuan of revenue",
+        "85.08 yuan (−0.36)",
+        "NBS"
+       ],
+       [
+        "Finished goods inventories (end of November)",
+        "7.71 trillion yuan (+13.0%)",
+        "NBS"
+       ],
+       [
+        "Accounts receivable (end of November)",
+        "30.86 trillion yuan (+9.1%)",
+        "NBS"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "ex",
+     "CHART 1. INDUSTRIAL PROFITS IN CHINA: ANNUAL CHANGE BY MONTH (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261227-1-en.png",
+      "alt": "Bars: September 2026 +14.4%; October 2026 +20.1%; November 2026 +4.9%."
+     }
+    ],
+    [
+     "cap",
+     "Source: NBS of China."
+    ],
+    [
+     "h",
+     "2. Sector analysis: a concentrated improvement"
+    ],
+    [
+     "p",
+     "The year's growth is explained by a few sectors. Manufacturing of computers, communication equipment and other electronics doubled its profits (+103.1%, to 1.28 trillion yuan) and alone contributed 10.0 percentage points to the total increase. High-tech manufacturing grew 51.3% and contributed 10.1 points, and equipment manufacturing advanced 18.8%. The NBS's head of industrial statistics, Yu Weining, attributed the performance to demand associated with artificial intelligence: computing chips, smart devices, automation and basic materials."
+    ],
+    [
+     "p",
+     "Commodity-linked sectors also showed sharp rises: mining grew 38.3%, coal mining 61.0% and non-ferrous metal smelting 62.4%. Oil refining returned to profit (117.34 billion yuan) after losses a year earlier."
+    ],
+    [
+     "p",
+     "At the other extreme, automakers fell 28.5%, steel 25.4%, non-metallic minerals (cement and glass) 44.5% and electricity and heat generation 21.7%."
+    ],
+    [
+     "ex",
+     "CHART 2. PROFITS BY SECTOR, JANUARY-NOVEMBER 2026 (ANNUAL CHANGE, %)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261227-2-en.png",
+      "alt": "Bars: Electronics +103.1%; Non-ferrous metals +62.4%; High-tech manufacturing +51.3%; Mining +38.3%; Manufacturing (total) +16.4%; Steel −25.4%; Automakers −28.5%; Non-metallic minerals −44.5%."
+     }
+    ],
+    [
+     "cap",
+     "Source: NBS of China."
+    ],
+    [
+     "h",
+     "3. The signal from inventories"
+    ],
+    [
+     "p",
+     "The figure that matters most to China's trading partners is not profit, but stock. Inventories of finished goods grew 13.0% year on year, twice as fast as revenue (+6.6%). When production advances faster than domestic demand, companies usually look for an outlet in external markets at lower prices. The falls in profits in cars and steel, two sectors with excess capacity, reinforce that reading."
+    ],
+    [
+     "h",
+     "4. Context: the trade relationship with Argentina"
+    ],
+    [
+     "ex",
+     "TABLE 2. ARGENTINA-CHINA TRADE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator (November 2026)",
+       "Figure",
+       "Source"
+      ],
+      "rows": [
+       [
+        "Argentine imports from China",
+        "US$1,665 million (+12.6% year on year)",
+        "INDEC"
+       ],
+       [
+        "Argentine exports to China",
+        "US$980 million (−26.7% year on year)",
+        "INDEC"
+       ],
+       [
+        "Bilateral balance in November",
+        "−US$685 million",
+        "INDEC"
+       ],
+       [
+        "Bilateral balance January-November",
+        "−US$6,965 million",
+        "INDEC"
+       ],
+       [
+        "China's share of total imports",
+        "≈28% (US$1,665 of US$5,943 million)",
+        "Own calculation based on INDEC"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "China is the origin of more than a quarter of what Argentina buys. Changes in its industrial cycle therefore pass quickly to the prices of imported goods and to the competition faced by local production."
+    ],
+    [
+     "h",
+     "5. Outlook"
+    ],
+    [
+     "p",
+     "The observed data show a marked slowdown in November and rising stocks. The NBS noted that the next stage requires more active macroeconomic policies. If stimulus fails to revive domestic demand, it is reasonable to expect more Chinese exportable supply at low prices during 2027, especially in cars, steel and consumer goods. The latter is an analytical inference by Aqsiona, not an official projection. On the metals side, the strength of mining and smelting suggests that Chinese demand for copper and other minerals is holding up, which sustains interest in the region's mining projects."
+    ],
+    [
+     "h",
+     "6. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 3. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Implication"
+      ],
+      "rows": [
+       [
+        "Local industry competing with imports",
+        "Greater price pressure from Chinese products in 2027; it is advisable to review costs and differentiation."
+       ],
+       [
+        "Importers of inputs and capital goods",
+        "More room to negotiate prices and terms with Chinese suppliers."
+       ],
+       [
+        "Cars and steel",
+        "The sectors with the most excess supply in China and the greatest risk of competition."
+       ],
+       [
+        "Mining and mining suppliers",
+        "Chinese demand for metals remains firm; it favors copper and lithium projects."
+       ],
+       [
+        "Agricultural exporters",
+        "Sales to China fell 26.7% in November; it is advisable to diversify destinations."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "7. Conclusions"
+    ],
+    [
+     "p",
+     "Chinese industry closes 2026 with high profits but concentrated in electronics and metals, a sharp slowdown in November and stocks growing twice as fast as sales. For Argentine companies, the signal is twofold: an opportunity to buy inputs and equipment on better terms and a challenge for those competing with Chinese goods."
+    ],
+    [
+     "quote",
+     "In 2027, the Chinese price will be a planning variable, not background data."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "National Bureau of Statistics of China (2026). Profits of Industrial Enterprises above the Designated Size, January–November 2026. [stats.gov.cn](https://www.stats.gov.cn/english/)",
+      "Xinhua (2026). New growth drivers lift China's industrial profits 14.8 pct in first 11 months. [english.news.cn](https://english.news.cn/20261227/2f43929b76a84e3583f09df94fb11d4f/c.html)",
+      "Global Times (2026). China's industrial profits rise 14.8% in first 11 months. [globaltimes.cn](https://www.globaltimes.cn/page/202612/1376956.shtml)",
+      "INDEC (2026). Intercambio comercial argentino. Cifras estimadas de noviembre de 2026. [indec.gob.ar](https://www.indec.gob.ar/uploads/informesdeprensa/ica_12_264501AB5F85.pdf)",
+      "Methodological note: preliminary official data, subject to revision. The NBS adjusts rates of change for changes in survey coverage, so they do not match a direct comparison of published levels. China's share of Argentine imports is an own calculation based on INDEC data. The outlook for Chinese export prices is analytical inference, not an official projection."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261226",
   "section": "ar",
   "date": "2026-12-26",
