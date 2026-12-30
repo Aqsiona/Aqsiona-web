@@ -1202,6 +1202,499 @@
   }
  },
  {
+  "id": "arg261228",
+  "section": "ar",
+  "date": "2026-12-28",
+  "min": 5,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Deuda",
+   "eyebrow": "DEUDA / ARGENTINA / 28.12.2026",
+   "title": "El vencimiento de enero: la Argentina llega con más reservas y menor riesgo país",
+   "summary": "El pago a bonistas del 9 de enero de 2027, sus fuentes de financiamiento, el contexto financiero y las implicancias para las empresas.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El 9 de enero de 2027, el Tesoro deberá pagar más de US$4.300 millones a los tenedores de Bonares y Globales, entre capital e intereses. Según la Secretaría de Finanzas, el pago se cubrirá con cuatro fuentes que suman US$4.540 millones: compras de dólares al Banco Central (BCRA) con pesos del superávit primario, caja propia, desembolsos de organismos internacionales y la privatización de AySA, sin utilizar el tramo activado del swap con China. El país llega al vencimiento con reservas brutas de US$52.978 millones, el nivel más alto desde septiembre de 2019, y un riesgo país de 791 puntos básicos, por debajo de 800 por primera vez desde fines de octubre. Para el conjunto de 2027, el FMI proyecta un servicio de deuda pública en moneda extranjera de US$32.300 millones.",
+       "**Palabras clave:** deuda pública, vencimientos, reservas internacionales, riesgo país, financiamiento, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "Más de US$4.300 millones",
+        "Vencimiento del 9 de enero de 2027"
+       ],
+       [
+        "US$52.978 millones",
+        "Reservas brutas del BCRA (24 de diciembre)"
+       ],
+       [
+        "791 puntos básicos",
+        "Riesgo país (24 de diciembre)"
+       ],
+       [
+        "US$32.300 millones",
+        "Servicio de deuda pública en moneda extranjera previsto para 2027"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Las fuentes del pago"
+    ],
+    [
+     "ex",
+     "TABLA 1. FUENTES DE FINANCIAMIENTO DEL VENCIMIENTO DE ENERO"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Fuente",
+       "US$ millones",
+       "Participación"
+      ],
+      "rows": [
+       [
+        "Compra de dólares al BCRA con pesos del superávit primario",
+        "1.800",
+        "39,6%"
+       ],
+       [
+        "Saldo de caja del Tesoro",
+        "1.400",
+        "30,8%"
+       ],
+       [
+        "Desembolsos de organismos internacionales",
+        "1.000",
+        "22,0%"
+       ],
+       [
+        "Privatización de AySA",
+        "340",
+        "7,5%"
+       ],
+       [
+        "Total",
+        "4.540",
+        "100%"
+       ]
+      ],
+      "bold": [
+       4
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de declaraciones del secretario de Finanzas, Federico Furiase, publicadas por MDZ el 23 de diciembre de 2026. Participaciones: cálculo propio."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. FUENTES DE FINANCIAMIENTO DEL VENCIMIENTO DE ENERO"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261228-1-es.png",
+      "alt": "Barras: Compra de dólares al BCRA con superávit primario 1.800; Saldo de caja del Tesoro 1.400; Organismos internacionales 1.000; Privatización de AySA 340."
+     }
+    ],
+    [
+     "cap",
+     "En US$ millones. Fuente: Aqsiona sobre la base de Secretaría de Finanzas."
+    ],
+    [
+     "p",
+     "Las fuentes informadas superan el monto difundido del vencimiento. Según la información difundida, los dólares que se comprarán al BCRA corresponden al pago de intereses. El Gobierno descartó utilizar los US$1.788 millones activados del swap con China."
+    ],
+    [
+     "h",
+     "2. Análisis: un contexto financiero más favorable"
+    ],
+    [
+     "p",
+     "**2.1. Reservas.** Las reservas brutas del BCRA alcanzaron US$52.978 millones el 24 de diciembre, con un aumento de US$1.156 millones en la semana y el nivel más alto desde el 2 de septiembre de 2019. En 2026 acumulan una suba de US$11.813 millones, la mayor desde 2017. Una parte relevante de ese aumento se explica por el ingreso de préstamos y por cobros de privatizaciones, y no solo por compras en el mercado de cambios (US$651 millones netos en diciembre). El vencimiento de enero equivale a cerca del 8% de las reservas brutas."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. RESERVAS BRUTAS Y VENCIMIENTO DE ENERO"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261228-2-es.png",
+      "alt": "Barras: Reservas brutas del BCRA (24 de diciembre) 52.978; Vencimiento de enero (más de) 4.300."
+     }
+    ],
+    [
+     "cap",
+     "En US$ millones. Fuente: Aqsiona sobre la base de BCRA."
+    ],
+    [
+     "p",
+     "**2.2. Riesgo país y bonos.** El riesgo país cerró el 24 de diciembre en 791 puntos básicos, 14 menos que una semana antes y por debajo de 800 por primera vez desde fines de octubre. En diciembre, los bonos Globales acumulan una suba de 8% y los Bonares, de 7%."
+    ],
+    [
+     "p",
+     "**2.3. Tipo de cambio.** El dólar mayorista cerró la semana en $1.630, con una suba de 1,2% en diciembre y de 12% en el año, y se ubica $392,91 por debajo del techo de la banda cambiaria ($2.022,91)."
+    ],
+    [
+     "h",
+     "3. Contexto: el resto de 2027"
+    ],
+    [
+     "p",
+     "El 24 de diciembre, el Gobierno pagó US$332 millones al FMI y completó los vencimientos de 2026 con el organismo, que sumaron alrededor de US$4.300 millones. Para 2027, el FMI proyecta un servicio de deuda pública en moneda extranjera de US$32.300 millones (US$23.300 millones de capital y US$9.000 millones de intereses). El pago de enero representa alrededor del 13% de ese total. Solo con el FMI, los vencimientos de 2027 superarían los US$7.000 millones, según estimaciones de prensa."
+    ],
+    [
+     "ex",
+     "GRÁFICO 3. EL PAGO DE ENERO FRENTE AL SERVICIO DE DEUDA DE 2027"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261228-3-es.png",
+      "alt": "Barras: Servicio de deuda de 2027 (proyección del FMI) 32.300; Pago del 9 de enero (más de) 4.300."
+     }
+    ],
+    [
+     "cap",
+     "En US$ millones. Fuente: Aqsiona sobre la base de FMI (2026)."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "Un pago sin sobresaltos el 9 de enero consolidaría la baja del riesgo país y mejoraría las condiciones para refinanciar vencimientos durante 2027. El principal desafío será sostener las fuentes de financiamiento, dado que el saldo comercial por sí solo no alcanza para cubrir los compromisos del año."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Costo del crédito",
+        "Una menor percepción de riesgo podría reducir las tasas para las empresas, en pesos y en dólares."
+       ],
+       [
+        "Financiamiento externo",
+        "Un riesgo país por debajo de 800 mejora las condiciones para emitir deuda o renovar préstamos."
+       ],
+       [
+        "Tipo de cambio",
+        "El mayorista se mantiene lejos del techo de la banda, lo que reduce la presión inmediata."
+       ],
+       [
+        "Deuda en moneda extranjera",
+        "Conviene seguir el pago del 9 de enero antes de tomar nueva deuda en dólares."
+       ],
+       [
+        "Planificación",
+        "Los vencimientos de 2027 justifican incorporar escenarios de mayor volatilidad."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "El vencimiento del 9 de enero tiene fondos identificados y llega en un contexto financiero más favorable que el de noviembre: reservas en máximos desde 2019, riesgo país por debajo de 800 y bonos en alza."
+    ],
+    [
+     "p",
+     "Sin embargo, una parte del aumento de reservas proviene de préstamos y privatizaciones, y el volumen de pagos previsto para 2027 mantiene la necesidad de financiamiento a lo largo del año."
+    ],
+    [
+     "quote",
+     "Enero es el primer examen de un año exigente."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "MDZ (2026). [No se usará el swap con China: cuáles son los fondos que utilizará el Gobierno para pagar la deuda de enero](https://www.mdzol.com/economia/2026/12/23/no-se-usara-el-swap-con-china-cuales-son-los-fondos-que-utilizara-el-gobierno-para-pagar-la-deuda-de-enero-2004248.html). 23 de diciembre de 2026.",
+      "El Litoral (2026). [Argentina pagó US$ 332 millones al FMI y cerró los vencimientos de 2026](https://www.ellitoral.com/economia/fmi-argentina-deuda-externa-pago-fmi-vencimientos-2027-bonistas-luis-caputo_0_aMvgNbmgB6.html). 24 de diciembre de 2026.",
+      "Infobae (2026). [Semana financiera: los activos argentinos consolidaron una recuperación de fin de año](https://www.infobae.com/economia/2026/12/26/semana-financiera-los-activos-argentinos-consolidaron-una-recuperacion-de-fin-de-ano/). 26 de diciembre de 2026.",
+      "El Economista (2026). [La bazuka se va armando: el 2026 es el año con más aumento de reservas de los últimos 9 años](https://eleconomista.com.ar/finanzas/la-bazuka-va-armando-2026-ano-mas-aumento-reservas-ultimos-9-anos-n100835). 24 de diciembre de 2026.",
+      "FMI (2026). [Argentina: 2026 Article IV Consultation, Second Review under the Extended Arrangement](https://www.imf.org/en/publications/cr/issues/2026/05/22/argentina-2026-article-iv-consultation-second-review-under-the-extended-arrangement-under-576253). Mayo de 2026.",
+      "Nota metodológica: el artículo presenta un análisis descriptivo. El monto del vencimiento y sus fuentes provienen de declaraciones oficiales difundidas por la prensa; distintos medios lo informan como \"más de US$4.300 millones\" y \"unos US$4.400 millones\". Las cifras de reservas, riesgo país, bonos y tipo de cambio corresponden al 24 de diciembre de 2026. La proyección de 2027 es del FMI (mayo de 2026). Participaciones y proporciones son cálculos propios."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Debt",
+   "eyebrow": "DEBT / ARGENTINA / 12.28.2026",
+   "title": "The January payment: Argentina arrives with more reserves and lower country risk",
+   "summary": "The January 9, 2027 bondholder payment, its funding sources, the financial context and the implications for businesses.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "On January 9, 2027, the Treasury must pay more than US$4,300 million to holders of Bonares and Globales, in principal and interest. According to the Finance Secretariat, the payment will be covered by four sources totaling US$4,540 million: dollar purchases from the Central Bank (BCRA) with pesos from the primary surplus, own cash, disbursements from international organizations and the privatization of AySA, without using the activated tranche of the swap with China. The country reaches the maturity with gross reserves of US$52,978 million, the highest level since September 2019, and country risk of 791 basis points, below 800 for the first time since late October. For 2027 as a whole, the IMF projects foreign-currency public debt service of US$32,300 million.",
+       "**Keywords:** public debt, maturities, international reserves, country risk, financing, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "More than US$4,300 million",
+        "January 9, 2027 maturity"
+       ],
+       [
+        "US$52,978 million",
+        "BCRA gross reserves (December 24)"
+       ],
+       [
+        "791 basis points",
+        "Country risk (December 24)"
+       ],
+       [
+        "US$32,300 million",
+        "Foreign-currency public debt service projected for 2027"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Sources of the payment"
+    ],
+    [
+     "ex",
+     "TABLE 1. FUNDING SOURCES FOR THE JANUARY PAYMENT"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Source",
+       "US$ million",
+       "Share"
+      ],
+      "rows": [
+       [
+        "Dollars bought from the BCRA with pesos from the primary surplus",
+        "1,800",
+        "39.6%"
+       ],
+       [
+        "Treasury cash balance",
+        "1,400",
+        "30.8%"
+       ],
+       [
+        "Disbursements from international organizations",
+        "1,000",
+        "22.0%"
+       ],
+       [
+        "Privatization of AySA",
+        "340",
+        "7.5%"
+       ],
+       [
+        "Total",
+        "4,540",
+        "100%"
+       ]
+      ],
+      "bold": [
+       4
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on statements by Finance Secretary Federico Furiase, published by MDZ on December 23, 2026. Shares: own calculation."
+    ],
+    [
+     "ex",
+     "CHART 1. FUNDING SOURCES FOR THE JANUARY PAYMENT"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261228-1-en.png",
+      "alt": "Bars: Dollars bought from BCRA with primary surplus 1,800; Treasury cash balance 1,400; International lenders 1,000; AySA privatization 340."
+     }
+    ],
+    [
+     "cap",
+     "In US$ million. Source: Aqsiona based on the Finance Secretariat."
+    ],
+    [
+     "p",
+     "The reported sources exceed the disclosed amount of the maturity. According to published information, the dollars to be bought from the BCRA correspond to the interest payment. The Government ruled out using the US$1,788 million activated under the swap with China."
+    ],
+    [
+     "h",
+     "2. Analysis: a more favorable financial context"
+    ],
+    [
+     "p",
+     "**2.1. Reserves.** The BCRA's gross reserves reached US$52,978 million on December 24, up US$1,156 million in the week and the highest level since September 2, 2019. In 2026 they have risen US$11,813 million, the largest increase since 2017. A significant part of that rise is explained by loan inflows and privatization proceeds, and not only by purchases in the foreign exchange market (US$651 million net in December). The January maturity is equivalent to close to 8% of gross reserves."
+    ],
+    [
+     "ex",
+     "CHART 2. GROSS RESERVES AND THE JANUARY PAYMENT"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261228-2-en.png",
+      "alt": "Bars: BCRA gross reserves (December 24) 52,978; January payment (more than) 4,300."
+     }
+    ],
+    [
+     "cap",
+     "In US$ million. Source: Aqsiona based on BCRA."
+    ],
+    [
+     "p",
+     "**2.2. Country risk and bonds.** Country risk closed on December 24 at 791 basis points, 14 fewer than a week earlier and below 800 for the first time since late October. In December, Globales have gained 8% and Bonares 7%."
+    ],
+    [
+     "p",
+     "**2.3. Exchange rate.** The wholesale dollar closed the week at $1,630, up 1.2% in December and 12% in the year, and stands $392.91 below the ceiling of the exchange rate band ($2,022.91)."
+    ],
+    [
+     "h",
+     "3. Context: the rest of 2027"
+    ],
+    [
+     "p",
+     "On December 24, the Government paid US$332 million to the IMF and completed its 2026 maturities with the organization, which totaled around US$4,300 million. For 2027, the IMF projects foreign-currency public debt service of US$32,300 million (US$23,300 million in principal and US$9,000 million in interest). The January payment represents around 13% of that total. With the IMF alone, 2027 maturities would exceed US$7,000 million, according to press estimates."
+    ],
+    [
+     "ex",
+     "CHART 3. THE JANUARY PAYMENT AGAINST 2027 DEBT SERVICE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261228-3-en.png",
+      "alt": "Bars: 2027 debt service (IMF projection) 32,300; January 9 payment (more than) 4,300."
+     }
+    ],
+    [
+     "cap",
+     "In US$ million. Source: Aqsiona based on IMF (2026)."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "A smooth payment on January 9 would consolidate the fall in country risk and improve the conditions for refinancing maturities during 2027. The main challenge will be to sustain the sources of financing, given that the trade balance alone is not enough to cover the year's commitments."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 2. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Cost of credit",
+        "A lower perception of risk could reduce corporate rates, in pesos and in dollars."
+       ],
+       [
+        "External financing",
+        "Country risk below 800 improves the conditions for issuing debt or renewing loans."
+       ],
+       [
+        "Exchange rate",
+        "The wholesale rate remains far from the ceiling of the band, which reduces immediate pressure."
+       ],
+       [
+        "Foreign-currency debt",
+        "It is advisable to follow the January 9 payment before taking on new dollar debt."
+       ],
+       [
+        "Planning",
+        "The 2027 maturities justify including scenarios of higher volatility."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "The January 9 maturity has identified funds and arrives in a more favorable financial context than November's: reserves at their highest since 2019, country risk below 800 and rising bonds."
+    ],
+    [
+     "p",
+     "However, part of the increase in reserves comes from loans and privatizations, and the volume of payments projected for 2027 maintains the need for financing throughout the year."
+    ],
+    [
+     "quote",
+     "January is the first test of a demanding year."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "MDZ (2026). [No se usará el swap con China: cuáles son los fondos que utilizará el Gobierno para pagar la deuda de enero](https://www.mdzol.com/economia/2026/12/23/no-se-usara-el-swap-con-china-cuales-son-los-fondos-que-utilizara-el-gobierno-para-pagar-la-deuda-de-enero-2004248.html). December 23, 2026.",
+      "El Litoral (2026). [Argentina pagó US$ 332 millones al FMI y cerró los vencimientos de 2026](https://www.ellitoral.com/economia/fmi-argentina-deuda-externa-pago-fmi-vencimientos-2027-bonistas-luis-caputo_0_aMvgNbmgB6.html). December 24, 2026.",
+      "Infobae (2026). [Semana financiera: los activos argentinos consolidaron una recuperación de fin de año](https://www.infobae.com/economia/2026/12/26/semana-financiera-los-activos-argentinos-consolidaron-una-recuperacion-de-fin-de-ano/). December 26, 2026.",
+      "El Economista (2026). [La bazuka se va armando: el 2026 es el año con más aumento de reservas de los últimos 9 años](https://eleconomista.com.ar/finanzas/la-bazuka-va-armando-2026-ano-mas-aumento-reservas-ultimos-9-anos-n100835). December 24, 2026.",
+      "IMF (2026). [Argentina: 2026 Article IV Consultation, Second Review under the Extended Arrangement](https://www.imf.org/en/publications/cr/issues/2026/05/22/argentina-2026-article-iv-consultation-second-review-under-the-extended-arrangement-under-576253). May 2026.",
+      "Methodological note: this article presents a descriptive analysis. The amount of the maturity and its sources come from official statements reported by the press; different outlets report it as \"more than US$4,300 million\" and \"some US$4,400 million\". The figures for reserves, country risk, bonds and the exchange rate are as of December 24, 2026. The 2027 projection is from the IMF (May 2026). Shares and proportions are own calculations."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "int261228",
   "section": "intl",
   "date": "2026-12-28",
