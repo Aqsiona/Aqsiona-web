@@ -1789,6 +1789,1029 @@
   }
  },
  {
+  "id": "arg261223deuda",
+  "section": "ar",
+  "date": "2026-12-23",
+  "min": 12,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Investigación especial",
+   "eyebrow": "DEUDA / ARGENTINA / 23.12.2026",
+   "title": "Deuda argentina: radiografía de los compromisos en dólares",
+   "summary": "Stock por acreedor, intereses, deuda de las empresas, balance de dólares y vencimientos de 2027.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Esta investigación analiza la deuda argentina como un flujo de dólares y no solo como un stock. Al 30 de junio de 2026, la deuda externa bruta del país, pública y privada, sumaba US$327.855 millones, de los cuales el 55% correspondía al gobierno general y el 32% a empresas, hogares e instituciones sin fines de lucro. Entre enero y octubre de 2026, el saldo de bienes y servicios del balance cambiario aportó US$22.401 millones, mientras que los pagos netos de intereses, utilidades y otras rentas sumaron US$14.387 millones y las compras netas de moneda extranjera de personas humanas, US$31.258 millones. Para 2027, el Fondo Monetario Internacional proyecta un servicio de deuda pública en moneda extranjera de US$32.300 millones. Los resultados muestran que la disponibilidad de dólares depende tanto del saldo comercial como del financiamiento y de las decisiones de cartera del sector privado.",
+       "**Palabras clave:** deuda pública, deuda externa, balance cambiario, balanza de pagos, vencimientos, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "US$327.855 M",
+        "Deuda externa bruta al 30 de junio de 2026"
+       ],
+       [
+        "US$32.300 M",
+        "Servicio de deuda pública en moneda extranjera previsto para 2027 (FMI)"
+       ],
+       [
+        "US$22.401 M",
+        "Saldo de bienes y servicios, enero-octubre de 2026"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Stock de deuda por acreedor y moneda"
+    ],
+    [
+     "p",
+     "El análisis de la deuda requiere distinguir quién debe, a quién y en qué moneda. Según el Fondo Monetario Internacional (FMI), al cierre de 2025 la deuda pública bruta argentina ascendía a US$462.300 millones, equivalente al 79,6% del PBI. Un tercio de ese total (US$153.500 millones; 33,2%) correspondía a acreedores externos y los dos tercios restantes (US$308.800 millones; 66,8%) a deuda interna."
+    ],
+    [
+     "ex",
+     "TABLA 1. DEUDA PÚBLICA POR ACREEDOR E INSTRUMENTO"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Acreedor / instrumento",
+       "US$ millones (cierre de 2025)"
+      ],
+      "rows": [
+       [
+        "Organismos multilaterales",
+        "95.000 (FMI: 57.300; BID: 18.700; Banco Mundial: 12.200)"
+       ],
+       [
+        "Bonos externos",
+        "55.000"
+       ],
+       [
+        "Bilaterales",
+        "3.100"
+       ],
+       [
+        "Letras internas",
+        "117.500"
+       ],
+       [
+        "Bonos internos",
+        "185.400"
+       ],
+       [
+        "Préstamos internos",
+        "5.900"
+       ],
+       [
+        "Total",
+        "462.300"
+       ]
+      ],
+      "bold": [
+       6
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: FMI (2026), Table 8."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. DEUDA PÚBLICA POR ACREEDOR E INSTRUMENTO"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-1-es.png",
+      "alt": "Deuda pública por acreedor e instrumento al cierre de 2025, en US$ millones: organismos multilaterales 95.000, bonos externos 55.000, bilaterales 3.100, letras internas 117.500, bonos internos 185.400 y préstamos internos 5.900."
+     }
+    ],
+    [
+     "cap",
+     "Cierre de 2025. En US$ millones. Fuente: Aqsiona sobre la base de FMI."
+    ],
+    [
+     "p",
+     "La deuda interna se instrumenta principalmente en letras y bonos. Dentro de la deuda externa, los organismos multilaterales concentraban el 62% del total, con el FMI como principal acreedor individual."
+    ],
+    [
+     "p",
+     "La información más reciente del Instituto Nacional de Estadística y Censos (INDEC) permite completar la radiografía con la deuda externa de todos los sectores. Al 30 de junio de 2026, la deuda externa bruta, a valor nominal, sumaba US$327.855 millones."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. DEUDA EXTERNA BRUTA POR SECTOR"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-2-es.png",
+      "alt": "Deuda externa bruta por sector, en US$ millones: gobierno general 181.113, empresas, hogares e instituciones sin fines de lucro 106.243, BCRA 33.226, bancos y otras financieras 7.272."
+     }
+    ],
+    [
+     "cap",
+     "Al 30 de junio de 2026. Valor nominal, en US$ millones. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "El gobierno general explicaba US$181.113 millones (55,2%), las sociedades no financieras, hogares e instituciones sin fines de lucro US$106.243 millones (32,4%), el Banco Central de la República Argentina (BCRA) US$33.226 millones (10,1%) y los bancos y otras sociedades financieras US$7.272 millones (2,2%)."
+    ],
+    [
+     "p",
+     "Por moneda, el 67,8% de la deuda externa estaba nominada en dólares estadounidenses (US$222.258 millones), el 19,7% en derechos especiales de giro (US$64.587 millones, que corresponden casi en su totalidad al FMI), el 6,5% en yuanes (US$21.420 millones), el 3,7% en euros (US$12.103 millones) y solo el 1,9% en pesos (US$6.123 millones)."
+    ],
+    [
+     "p",
+     "Dentro del gobierno general, la deuda externa del Gobierno central alcanzaba US$164.004 millones."
+    ],
+    [
+     "ex",
+     "GRÁFICO 3. DEUDA EXTERNA DEL GOBIERNO CENTRAL POR ACREEDOR"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-3-es.png",
+      "alt": "Deuda externa del Gobierno central por acreedor: el FMI y los tenedores de títulos concentran la mayor parte."
+     }
+    ],
+    [
+     "cap",
+     "Al 30 de junio de 2026. En US$ millones. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "Los tenedores de títulos de deuda representaban US$63.379 millones (38,6%) y el FMI US$57.705 millones (35,2%). En conjunto, los organismos internacionales (FMI, BID, Banco Mundial, CAF y otros) sumaban US$97.572 millones, casi el 60% del total. Esta composición tiene implicancias directas sobre el perfil de pagos, ya que las condiciones de refinanciación difieren entre organismos internacionales y bonistas privados."
+    ],
+    [
+     "h",
+     "2. Intereses anuales y renta de la inversión extranjera"
+    ],
+    [
+     "p",
+     "**2.1. Intereses de la deuda pública en moneda extranjera**"
+    ],
+    [
+     "p",
+     "De acuerdo con las proyecciones del FMI, los intereses de la deuda pública en moneda extranjera ascenderían a US$9.100 millones en 2026 y a US$9.000 millones en 2027. Para 2027, la distribución por acreedor sería la siguiente: bonistas, US$3.500 millones; FMI, US$3.400 millones; otros organismos internacionales, US$2.000 millones; y acreedores bilaterales, US$100 millones."
+    ],
+    [
+     "p",
+     "Desde la perspectiva de toda la economía, la balanza de pagos del INDEC registró en el segundo trimestre de 2026 intereses a favor del exterior por US$3.410 millones (US$327 millones por inversión directa, US$1.396 millones por inversión de cartera y US$1.687 millones por otra inversión), frente a intereses cobrados por US$1.102 millones."
+    ],
+    [
+     "p",
+     "**2.2. Utilidades y dividendos**"
+    ],
+    [
+     "p",
+     "La renta de la inversión extranjera directa constituye el otro componente relevante del ingreso primario. En el segundo trimestre de 2026, las utilidades y dividendos de la inversión directa a favor de no residentes sumaron US$4.080 millones, más del doble que en igual trimestre de 2025 (US$1.988 millones)."
+    ],
+    [
+     "ex",
+     "GRÁFICO 4. UTILIDADES Y DIVIDENDOS DE LA INVERSIÓN DIRECTA"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-4-es.png",
+      "alt": "Utilidades y dividendos de la inversión directa en el segundo trimestre, en US$ millones: 1.988 en 2025 y 4.080 en 2026."
+     }
+    ],
+    [
+     "cap",
+     "Débitos, segundo trimestre de cada año. En US$ millones. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "Cabe señalar que la balanza de pagos registra la renta en base devengada, es decir, cuando se genera, y no necesariamente cuando se transfiere. Una parte de las utilidades puede reinvertirse en el país."
+    ],
+    [
+     "h",
+     "3. Deuda externa de las empresas"
+    ],
+    [
+     "p",
+     "Según el relevamiento del BCRA, la deuda externa del sector privado totalizó US$113.516 millones al 30 de junio de 2026, con una reducción de US$284 millones respecto del trimestre anterior. La deuda financiera alcanzó US$57.906 millones y la deuda comercial, vinculada a importaciones, exportaciones y servicios, unos US$55.610 millones."
+    ],
+    [
+     "ex",
+     "GRÁFICO 5. DEUDA EXTERNA DEL SECTOR PRIVADO POR TIPO"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-5-es.png",
+      "alt": "Deuda externa del sector privado por tipo, financiera y comercial, al 30 de junio de 2026."
+     }
+    ],
+    [
+     "cap",
+     "Al 30 de junio de 2026. En US$ millones. Fuente: Aqsiona sobre la base de BCRA."
+    ],
+    [
+     "p",
+     "Dentro de la deuda financiera, US$23.287 millones correspondían a acreedores relacionados (casas matrices y empresas del mismo grupo), US$22.303 millones a tenedores de títulos de deuda y US$12.315 millones a bancos, fuentes oficiales y otros acreedores privados."
+    ],
+    [
+     "p",
+     "El dato más relevante para el análisis de flujos es el plazo: en los doce meses siguientes vencían US$53.159 millones de deuda comercial (96% del total) y US$23.770 millones de deuda financiera (41%). La deuda comercial se renueva habitualmente con el propio ciclo de importaciones y exportaciones, pero la deuda financiera requiere refinanciación o acceso a dólares."
+    ],
+    [
+     "p",
+     "Las cifras del BCRA y del INDEC sobre deuda privada no son idénticas porque responden a metodologías y coberturas distintas."
+    ],
+    [
+     "h",
+     "4. Balance de dólares: entradas y salidas"
+    ],
+    [
+     "p",
+     "El balance cambiario del BCRA permite observar los dólares efectivamente operados en el mercado de cambios. Entre enero y octubre de 2026, el comercio de bienes generó ingresos netos por US$30.270 millones, mientras que los servicios registraron egresos netos por US$7.869 millones. El saldo conjunto de bienes y servicios fue, por lo tanto, de US$22.401 millones."
+    ],
+    [
+     "p",
+     "En el mismo período salieron US$14.387 millones netos en concepto de ingreso primario (intereses, utilidades, dividendos y otras rentas) y las personas humanas realizaron compras netas de moneda extranjera por US$31.258 millones, un 9,2% menos que en enero-octubre de 2025 (US$34.417 millones). En octubre, unas 1,7 millones de personas compraron billetes."
+    ],
+    [
+     "ex",
+     "GRÁFICO 6. COMPRAS NETAS DE MONEDA EXTRANJERA DE PERSONAS HUMANAS"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-6-es.png",
+      "alt": "Compras netas de moneda extranjera de personas humanas, enero-octubre, en US$ millones: 34.417 en 2025 y 31.258 en 2026."
+     }
+    ],
+    [
+     "cap",
+     "Acumulado enero-octubre. En US$ millones. Fuente: Aqsiona sobre la base de BCRA."
+    ],
+    [
+     "ex",
+     "GRÁFICO 7. BALANCE DE DÓLARES: ENTRADAS Y SALIDAS"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-7-es.png",
+      "alt": "Balance de dólares de enero-octubre de 2026: entradas por bienes y salidas por servicios, rentas y compras de personas humanas."
+     }
+    ],
+    [
+     "cap",
+     "Enero-octubre de 2026. Saldos netos del balance cambiario, en US$ millones. Fuente: Aqsiona sobre la base de BCRA."
+    ],
+    [
+     "ex",
+     "TABLA 2. BALANCE DE DÓLARES, ENERO-OCTUBRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Concepto (enero-octubre 2026)",
+       "US$ millones"
+      ],
+      "rows": [
+       [
+        "Bienes (neto)",
+        "+30.270"
+       ],
+       [
+        "Servicios (neto)",
+        "-7.869"
+       ],
+       [
+        "Bienes y servicios",
+        "+22.401"
+       ],
+       [
+        "Intereses, utilidades y otras rentas (neto)",
+        "-14.387"
+       ],
+       [
+        "Compras netas de personas humanas",
+        "-31.258"
+       ],
+       [
+        "Saldo de estos conceptos",
+        "-23.244"
+       ]
+      ],
+      "bold": [
+       2,
+       5
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "Las salidas por rentas y compras de moneda extranjera para atesoramiento superaron en US$23.244 millones al saldo comercial. La diferencia se cubrió con otros flujos del mercado de cambios, como el financiamiento externo de empresas y provincias y otros ingresos de la cuenta financiera. Aun así, el BCRA realizó compras netas en el mercado por US$14.932 millones en el período."
+    ],
+    [
+     "p",
+     "Una aclaración metodológica: las compras de moneda extranjera de personas humanas no equivalen en su totalidad a formación de activos externos, ya que una parte vuelve al sistema como depósitos en dólares."
+    ],
+    [
+     "h",
+     "5. Vencimientos y necesidades de 2027"
+    ],
+    [
+     "p",
+     "Según las proyecciones del FMI, el servicio de la deuda pública en moneda extranjera (Gobierno y BCRA) ascendería a US$32.300 millones en 2027: US$23.300 millones de capital y US$9.000 millones de intereses."
+    ],
+    [
+     "ex",
+     "GRÁFICO 8. SERVICIO DE DEUDA PÚBLICA EN MONEDA EXTRANJERA PREVISTO PARA 2027"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-8-es.png",
+      "alt": "Servicio de deuda pública en moneda extranjera previsto para 2027, por acreedor."
+     }
+    ],
+    [
+     "cap",
+     "Gobierno y BCRA. En US$ millones. Fuente: Aqsiona sobre la base de FMI. Proyección."
+    ],
+    [
+     "ex",
+     "TABLA 3. SERVICIO DE DEUDA PÚBLICA PREVISTO PARA 2027, POR ACREEDOR"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Acreedor",
+       "Capital",
+       "Intereses",
+       "Total"
+      ],
+      "rows": [
+       [
+        "Bonistas",
+        "8.400",
+        "3.500",
+        "11.900"
+       ],
+       [
+        "FMI",
+        "4.400",
+        "3.400",
+        "7.800"
+       ],
+       [
+        "Otros organismos internacionales",
+        "2.300",
+        "2.000",
+        "4.300"
+       ],
+       [
+        "Bilaterales",
+        "700",
+        "100",
+        "900"
+       ],
+       [
+        "BCRA (Bopreal y repos)",
+        "—",
+        "—",
+        "7.300"
+       ],
+       [
+        "Total",
+        "23.300",
+        "9.000",
+        "32.300"
+       ]
+      ],
+      "bold": [
+       5
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: FMI (2026), Table 9. En US$ millones. Las sumas pueden no coincidir por redondeo. La proyección de bonistas supone una emisión de US$2.000 millones de Bonares 2027."
+    ],
+    [
+     "p",
+     "El Gobierno concentra US$25.000 millones de ese total y el BCRA, US$7.300 millones. A estos compromisos públicos se suman los del sector privado: solo la deuda financiera de las empresas con vencimiento en los doce meses posteriores a junio de 2026 alcanzaba US$23.770 millones."
+    ],
+    [
+     "p",
+     "Como referencia de escala, el servicio de deuda pública en moneda extranjera previsto para 2027 supera el saldo de bienes y servicios del balance cambiario de enero-octubre de 2026 (US$22.401 millones). Por ello, la capacidad de refinanciar vencimientos y de acceder a financiamiento resulta tan relevante como la generación de divisas por comercio exterior."
+    ],
+    [
+     "h",
+     "6. Implicancias para el sector empresarial"
+    ],
+    [
+     "p",
+     "La estructura de la deuda y de los flujos de dólares condiciona variables que afectan directamente la gestión de las empresas: el tipo de cambio, el costo del financiamiento y la disponibilidad de crédito."
+    ],
+    [
+     "ex",
+     "TABLA 4. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Calendario de deuda",
+        "Revisar el perfil de vencimientos propio en moneda extranjera, en especial la deuda comercial de corto plazo."
+       ],
+       [
+        "Costo del financiamiento",
+        "El cumplimiento de los vencimientos de 2027 incide en el riesgo país y, por esa vía, en las tasas para empresas."
+       ],
+       [
+        "Cobertura cambiaria",
+        "Evaluar coberturas bajo escenarios alternativos de oferta y demanda de dólares."
+       ],
+       [
+        "Comercio exterior",
+        "El saldo de bienes es la principal fuente de divisas: su evolución anticipa condiciones del mercado de cambios."
+       ],
+       [
+        "Planificación",
+        "Incorporar el seguimiento del balance cambiario y de los vencimientos de deuda en la planificación de 2027."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "En este contexto, las empresas con deuda o costos en moneda extranjera se benefician de anticipar escenarios y diversificar fuentes de financiamiento."
+    ],
+    [
+     "h",
+     "7. Conclusiones"
+    ],
+    [
+     "p",
+     "La deuda argentina no puede evaluarse únicamente por su stock. Su composición por acreedor y por moneda determina cuántos dólares se necesitan cada año y de qué fuentes deben provenir."
+    ],
+    [
+     "p",
+     "El sector público concentra la mayor parte de la deuda externa, con una participación cercana al 60% de organismos internacionales en la deuda del Gobierno central. Las empresas, por su parte, mantienen una deuda externa de más de US$113.000 millones, con una alta proporción de vencimientos de corto plazo."
+    ],
+    [
+     "p",
+     "El balance cambiario de 2026 muestra que el saldo de bienes y servicios no alcanza por sí solo para cubrir las salidas por rentas y por compras de moneda extranjera de las personas. La diferencia depende del financiamiento y de otros ingresos de capital."
+    ],
+    [
+     "quote",
+     "En la economía argentina, el desafío de la deuda no se mide solo en cuánto se debe, sino en cuántos dólares se generan para pagarla."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "BCRA (2026). [Evolución del mercado de cambios y balance cambiario. Octubre de 2026](https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/Informe-mercado-cambios-balance-cambiario-2026-10.pdf).",
+      "BCRA (2026). [Informe sobre deuda externa privada. Segundo trimestre de 2026](https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Informes/informe-deuda-externa-2026-2t.pdf).",
+      "FMI (2026). [Argentina: 2026 Article IV Consultation, Second Review under the Extended Arrangement under the Extended Fund Facility](https://www.imf.org/en/publications/cr/issues/2026/05/22/argentina-2026-article-iv-consultation-second-review-under-the-extended-arrangement-under-576253). Mayo de 2026. [Documento PDF](https://www.imf.org/-/media/files/publications/cr/2026/english/1argea2026001.pdf).",
+      "INDEC (2026). [Balanza de pagos, posición de inversión internacional y deuda externa. Segundo trimestre de 2026](https://www.indec.gob.ar/uploads/informesdeprensa/bal_09_26BA83A84318.pdf).",
+      "Nota metodológica: el artículo presenta un análisis descriptivo de información oficial. Fechas de corte: deuda pública por acreedor, cierre de 2025 (FMI); deuda externa por sector, moneda y acreedor, 30 de junio de 2026 (INDEC); deuda externa privada, 30 de junio de 2026 (BCRA); balance cambiario, enero-octubre de 2026 (BCRA); servicio de deuda de 2027, proyección del FMI de mayo de 2026. Los acumulados del balance cambiario son sumas de saldos mensuales publicados por el BCRA (base caja); la balanza de pagos del INDEC se registra en base devengada, por lo que ambas fuentes no son directamente comparables. Las proyecciones se distinguen de los valores observados. Los datos pueden estar sujetos a revisiones."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Special research",
+   "eyebrow": "DEBT / ARGENTINA / 12.23.2026",
+   "title": "Argentina's debt: an X-ray of its dollar commitments",
+   "summary": "Stock by creditor, interest, corporate debt, the dollar balance and 2027 maturities.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "This study analyzes Argentina's debt as a flow of dollars and not only as a stock. As of June 30, 2026, the country's gross external debt, public and private, totaled US$327,855 million, of which 55% corresponded to the general government and 32% to companies, households and non-profit institutions. Between January and October 2026, the goods and services balance of the foreign exchange balance contributed US$22,401 million, while net payments of interest, profits and other income totaled US$14,387 million and individuals' net purchases of foreign currency, US$31,258 million. For 2027, the International Monetary Fund projects foreign-currency public debt service of US$32,300 million. The results show that the availability of dollars depends as much on the trade balance as on financing and on the private sector's portfolio decisions.",
+       "**Keywords:** public debt, external debt, foreign exchange balance, balance of payments, maturities, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "US$327,855 M",
+        "Gross external debt, June 30, 2026"
+       ],
+       [
+        "US$32,300 M",
+        "Foreign-currency public debt service projected for 2027 (IMF)"
+       ],
+       [
+        "US$22,401 M",
+        "Goods and services balance, January-October 2026"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Debt stock by creditor and currency"
+    ],
+    [
+     "p",
+     "Analyzing debt requires distinguishing who owes, to whom and in what currency. According to the International Monetary Fund (IMF), at the end of 2025 Argentina's gross public debt stood at US$462,300 million, equivalent to 79.6% of GDP. One third of that total (US$153,500 million; 33.2%) was owed to external creditors and the remaining two thirds (US$308,800 million; 66.8%) was domestic debt."
+    ],
+    [
+     "ex",
+     "TABLE 1. PUBLIC DEBT BY CREDITOR AND INSTRUMENT"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Creditor / instrument",
+       "US$ million (end of 2025)"
+      ],
+      "rows": [
+       [
+        "Multilateral lenders",
+        "95,000 (IMF: 57,300; IDB: 18,700; World Bank: 12,200)"
+       ],
+       [
+        "External bonds",
+        "55,000"
+       ],
+       [
+        "Bilateral",
+        "3,100"
+       ],
+       [
+        "Domestic bills",
+        "117,500"
+       ],
+       [
+        "Domestic bonds",
+        "185,400"
+       ],
+       [
+        "Domestic loans",
+        "5,900"
+       ],
+       [
+        "Total",
+        "462,300"
+       ]
+      ],
+      "bold": [
+       6
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: IMF (2026), Table 8."
+    ],
+    [
+     "ex",
+     "CHART 1. PUBLIC DEBT BY CREDITOR AND INSTRUMENT"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-1-en.png",
+      "alt": "Public debt by creditor and instrument at the end of 2025, in US$ million: multilateral lenders 95,000, external bonds 55,000, bilateral 3,100, domestic bills 117,500, domestic bonds 185,400 and domestic loans 5,900."
+     }
+    ],
+    [
+     "cap",
+     "End of 2025. In US$ million. Source: Aqsiona based on IMF."
+    ],
+    [
+     "p",
+     "Domestic debt is mainly issued as bills and bonds. Within external debt, multilateral lenders accounted for 62% of the total, with the IMF as the main individual creditor."
+    ],
+    [
+     "p",
+     "The most recent information from the National Institute of Statistics and Censuses (INDEC) completes the picture with the external debt of all sectors. As of June 30, 2026, gross external debt, at nominal value, totaled US$327,855 million."
+    ],
+    [
+     "ex",
+     "CHART 2. GROSS EXTERNAL DEBT BY SECTOR"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-2-en.png",
+      "alt": "Gross external debt by sector, in US$ million: general government 181,113, companies, households and non-profits 106,243, BCRA 33,226, banks and other financial corporations 7,272."
+     }
+    ],
+    [
+     "cap",
+     "As of June 30, 2026. Nominal value, in US$ million. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "The general government accounted for US$181,113 million (55.2%), non-financial corporations, households and non-profit institutions for US$106,243 million (32.4%), the Central Bank of Argentina (BCRA) for US$33,226 million (10.1%) and banks and other financial corporations for US$7,272 million (2.2%)."
+    ],
+    [
+     "p",
+     "By currency, 67.8% of external debt was denominated in US dollars (US$222,258 million), 19.7% in special drawing rights (US$64,587 million, almost entirely owed to the IMF), 6.5% in yuan (US$21,420 million), 3.7% in euros (US$12,103 million) and only 1.9% in pesos (US$6,123 million)."
+    ],
+    [
+     "p",
+     "Within the general government, the central government's external debt reached US$164,004 million."
+    ],
+    [
+     "ex",
+     "CHART 3. CENTRAL GOVERNMENT EXTERNAL DEBT BY CREDITOR"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-3-en.png",
+      "alt": "Central government external debt by creditor: the IMF and holders of debt securities account for most of it."
+     }
+    ],
+    [
+     "cap",
+     "As of June 30, 2026. In US$ million. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "Holders of debt securities accounted for US$63,379 million (38.6%) and the IMF for US$57,705 million (35.2%). Taken together, international organizations (IMF, IDB, World Bank, CAF and others) totaled US$97,572 million, almost 60% of the total. This composition has direct implications for the payment profile, since refinancing conditions differ between international organizations and private bondholders."
+    ],
+    [
+     "h",
+     "2. Annual interest and income on foreign investment"
+    ],
+    [
+     "p",
+     "**2.1. Interest on foreign-currency public debt**"
+    ],
+    [
+     "p",
+     "According to IMF projections, interest on foreign-currency public debt would amount to US$9,100 million in 2026 and US$9,000 million in 2027. For 2027, the breakdown by creditor would be as follows: bondholders, US$3,500 million; IMF, US$3,400 million; other international organizations, US$2,000 million; and bilateral creditors, US$100 million."
+    ],
+    [
+     "p",
+     "From the perspective of the whole economy, INDEC's balance of payments recorded, in the second quarter of 2026, interest owed abroad of US$3,410 million (US$327 million on direct investment, US$1,396 million on portfolio investment and US$1,687 million on other investment), against interest received of US$1,102 million."
+    ],
+    [
+     "p",
+     "**2.2. Profits and dividends**"
+    ],
+    [
+     "p",
+     "Income on foreign direct investment is the other relevant component of primary income. In the second quarter of 2026, direct investment profits and dividends accruing to non-residents totaled US$4,080 million, more than double the figure for the same quarter of 2025 (US$1,988 million)."
+    ],
+    [
+     "ex",
+     "CHART 4. DIRECT INVESTMENT PROFITS AND DIVIDENDS"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-4-en.png",
+      "alt": "Direct investment profits and dividends in the second quarter, in US$ million: 1,988 in 2025 and 4,080 in 2026."
+     }
+    ],
+    [
+     "cap",
+     "Debits, second quarter of each year. In US$ million. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "It should be noted that the balance of payments records income on an accrual basis, that is, when it is generated and not necessarily when it is transferred. Part of the profits may be reinvested in the country."
+    ],
+    [
+     "h",
+     "3. Corporate external debt"
+    ],
+    [
+     "p",
+     "According to the BCRA survey, private sector external debt totaled US$113,516 million as of June 30, 2026, a reduction of US$284 million from the previous quarter. Financial debt reached US$57,906 million and trade debt, linked to imports, exports and services, some US$55,610 million."
+    ],
+    [
+     "ex",
+     "CHART 5. PRIVATE SECTOR EXTERNAL DEBT BY TYPE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-5-en.png",
+      "alt": "Private sector external debt by type, financial and trade, as of June 30, 2026."
+     }
+    ],
+    [
+     "cap",
+     "As of June 30, 2026. In US$ million. Source: Aqsiona based on BCRA."
+    ],
+    [
+     "p",
+     "Within financial debt, US$23,287 million was owed to related creditors (parent companies and firms in the same group), US$22,303 million to holders of debt securities and US$12,315 million to banks, official sources and other private creditors."
+    ],
+    [
+     "p",
+     "The most relevant figure for the analysis of flows is maturity: over the following twelve months, US$53,159 million of trade debt (96% of the total) and US$23,770 million of financial debt (41%) fell due. Trade debt is usually rolled over with the import and export cycle itself, but financial debt requires refinancing or access to dollars."
+    ],
+    [
+     "p",
+     "The BCRA and INDEC figures on private debt are not identical because they follow different methodologies and coverage."
+    ],
+    [
+     "h",
+     "4. The dollar balance: inflows and outflows"
+    ],
+    [
+     "p",
+     "The BCRA's foreign exchange balance shows the dollars actually traded in the foreign exchange market. Between January and October 2026, trade in goods generated net inflows of US$30,270 million, while services recorded net outflows of US$7,869 million. The combined goods and services balance was therefore US$22,401 million."
+    ],
+    [
+     "p",
+     "Over the same period, a net US$14,387 million left as primary income (interest, profits, dividends and other income) and individuals made net purchases of foreign currency of US$31,258 million, 9.2% less than in January-October 2025 (US$34,417 million). In October, some 1.7 million people bought banknotes."
+    ],
+    [
+     "ex",
+     "CHART 6. INDIVIDUALS' NET PURCHASES OF FOREIGN CURRENCY"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-6-en.png",
+      "alt": "Individuals' net purchases of foreign currency, January-October, in US$ million: 34,417 in 2025 and 31,258 in 2026."
+     }
+    ],
+    [
+     "cap",
+     "January-October cumulative. In US$ million. Source: Aqsiona based on BCRA."
+    ],
+    [
+     "ex",
+     "CHART 7. THE DOLLAR BALANCE: INFLOWS AND OUTFLOWS"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-7-en.png",
+      "alt": "Dollar balance for January-October 2026: inflows from goods and outflows from services, income and individuals' purchases."
+     }
+    ],
+    [
+     "cap",
+     "January-October 2026. Net balances of the foreign exchange balance, in US$ million. Source: Aqsiona based on BCRA."
+    ],
+    [
+     "ex",
+     "TABLE 2. DOLLAR BALANCE, JANUARY-OCTOBER 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Item (January-October 2026)",
+       "US$ million"
+      ],
+      "rows": [
+       [
+        "Goods (net)",
+        "+30,270"
+       ],
+       [
+        "Services (net)",
+        "-7,869"
+       ],
+       [
+        "Goods and services",
+        "+22,401"
+       ],
+       [
+        "Interest, profits and other income (net)",
+        "-14,387"
+       ],
+       [
+        "Individuals' net purchases",
+        "-31,258"
+       ],
+       [
+        "Balance of these items",
+        "-23,244"
+       ]
+      ],
+      "bold": [
+       2,
+       5
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "Outflows for income payments and foreign currency purchases for savings exceeded the trade balance by US$23,244 million. The difference was covered by other foreign exchange market flows, such as external financing of companies and provinces and other financial account inflows. Even so, the BCRA made net market purchases of US$14,932 million in the period."
+    ],
+    [
+     "p",
+     "A methodological clarification: individuals' foreign currency purchases are not entirely equivalent to external asset formation, since part of them returns to the system as dollar deposits."
+    ],
+    [
+     "h",
+     "5. Maturities and needs in 2027"
+    ],
+    [
+     "p",
+     "According to IMF projections, foreign-currency public debt service (Government and BCRA) would amount to US$32,300 million in 2027: US$23,300 million in principal and US$9,000 million in interest."
+    ],
+    [
+     "ex",
+     "CHART 8. PROJECTED FOREIGN-CURRENCY PUBLIC DEBT SERVICE IN 2027"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261223deuda-8-en.png",
+      "alt": "Foreign-currency public debt service projected for 2027, by creditor."
+     }
+    ],
+    [
+     "cap",
+     "Government and BCRA. In US$ million. Source: Aqsiona based on IMF. Projection."
+    ],
+    [
+     "ex",
+     "TABLE 3. PUBLIC DEBT SERVICE PROJECTED FOR 2027, BY CREDITOR"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Creditor",
+       "Principal",
+       "Interest",
+       "Total"
+      ],
+      "rows": [
+       [
+        "Bondholders",
+        "8,400",
+        "3,500",
+        "11,900"
+       ],
+       [
+        "IMF",
+        "4,400",
+        "3,400",
+        "7,800"
+       ],
+       [
+        "Other international organizations",
+        "2,300",
+        "2,000",
+        "4,300"
+       ],
+       [
+        "Bilateral",
+        "700",
+        "100",
+        "900"
+       ],
+       [
+        "BCRA (Bopreal and repos)",
+        "—",
+        "—",
+        "7,300"
+       ],
+       [
+        "Total",
+        "23,300",
+        "9,000",
+        "32,300"
+       ]
+      ],
+      "bold": [
+       5
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: IMF (2026), Table 9. In US$ million. Totals may not add up due to rounding. The bondholder projection assumes an issue of US$2,000 million in Bonares 2027."
+    ],
+    [
+     "p",
+     "The Government accounts for US$25,000 million of that total and the BCRA for US$7,300 million. Private sector commitments come on top of these public ones: corporate financial debt alone maturing in the twelve months after June 2026 reached US$23,770 million."
+    ],
+    [
+     "p",
+     "As a reference of scale, the foreign-currency public debt service projected for 2027 exceeds the January-October 2026 goods and services balance of the foreign exchange balance (US$22,401 million). The capacity to refinance maturities and access financing is therefore as relevant as the generation of foreign currency through trade."
+    ],
+    [
+     "h",
+     "6. Implications for businesses"
+    ],
+    [
+     "p",
+     "The structure of debt and of dollar flows conditions variables that directly affect company management: the exchange rate, the cost of financing and the availability of credit."
+    ],
+    [
+     "ex",
+     "TABLE 4. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Debt calendar",
+        "Review the company's own foreign-currency maturity profile, especially short-term trade debt."
+       ],
+       [
+        "Cost of financing",
+        "Meeting the 2027 maturities affects country risk and, through it, corporate rates."
+       ],
+       [
+        "Currency hedging",
+        "Assess hedges under alternative scenarios of dollar supply and demand."
+       ],
+       [
+        "Foreign trade",
+        "The goods balance is the main source of foreign currency: its evolution anticipates foreign exchange market conditions."
+       ],
+       [
+        "Planning",
+        "Include monitoring of the foreign exchange balance and debt maturities in 2027 planning."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "In this context, companies with debt or costs in foreign currency benefit from anticipating scenarios and diversifying sources of financing."
+    ],
+    [
+     "h",
+     "7. Conclusions"
+    ],
+    [
+     "p",
+     "Argentina's debt cannot be assessed by its stock alone. Its composition by creditor and by currency determines how many dollars are needed each year and from which sources they must come."
+    ],
+    [
+     "p",
+     "The public sector accounts for most of the external debt, with international organizations holding close to 60% of central government debt. Companies, for their part, have external debt of more than US$113,000 million, with a high share of short-term maturities."
+    ],
+    [
+     "p",
+     "The 2026 foreign exchange balance shows that the goods and services balance is not enough on its own to cover outflows for income payments and individuals' foreign currency purchases. The difference depends on financing and other capital inflows."
+    ],
+    [
+     "quote",
+     "In the Argentine economy, the debt challenge is measured not only by how much is owed, but by how many dollars are generated to pay it."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "BCRA (2026). [Evolución del mercado de cambios y balance cambiario. Octubre de 2026](https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/Informe-mercado-cambios-balance-cambiario-2026-10.pdf).",
+      "BCRA (2026). [Informe sobre deuda externa privada. Segundo trimestre de 2026](https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Informes/informe-deuda-externa-2026-2t.pdf).",
+      "IMF (2026). [Argentina: 2026 Article IV Consultation, Second Review under the Extended Arrangement under the Extended Fund Facility](https://www.imf.org/en/publications/cr/issues/2026/05/22/argentina-2026-article-iv-consultation-second-review-under-the-extended-arrangement-under-576253). May 2026. [Documento PDF](https://www.imf.org/-/media/files/publications/cr/2026/english/1argea2026001.pdf).",
+      "INDEC (2026). [Balanza de pagos, posición de inversión internacional y deuda externa. Segundo trimestre de 2026](https://www.indec.gob.ar/uploads/informesdeprensa/bal_09_26BA83A84318.pdf).",
+      "Methodological note: this article presents a descriptive analysis of official information. Cut-off dates: public debt by creditor, end of 2025 (IMF); external debt by sector, currency and creditor, June 30, 2026 (INDEC); private external debt, June 30, 2026 (BCRA); foreign exchange balance, January-October 2026 (BCRA); 2027 debt service, IMF projection of May 2026. The cumulative foreign exchange balance figures are sums of monthly balances published by the BCRA (cash basis); INDEC's balance of payments is recorded on an accrual basis, so the two sources are not directly comparable. Projections are distinguished from observed values. Data may be subject to revision."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "int261222",
   "section": "intl",
   "date": "2026-12-22",
