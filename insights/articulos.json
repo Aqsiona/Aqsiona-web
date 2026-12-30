@@ -1202,6 +1202,469 @@
   }
  },
  {
+  "id": "arg261226",
+  "section": "ar",
+  "date": "2026-12-26",
+  "min": 4,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Turismo",
+   "eyebrow": "TURISMO / ARGENTINA / 26.12.2026",
+   "title": "Turismo internacional: el déficit se reduce, pero no desaparece",
+   "summary": "Llegadas y salidas de turistas en noviembre de 2026, el balance del año y sus implicancias para las empresas.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Según las Estadísticas de turismo internacional (ETI) del INDEC, en noviembre de 2026 llegaron al país 475.800 turistas no residentes, un 3,2% menos que en noviembre de 2025, y viajaron al exterior 702.400 turistas residentes, un 8,0% menos. El saldo fue negativo en 226.600 turistas, un 16,8% menor que un año atrás (−272.400). En el acumulado de enero a noviembre, las llegadas crecieron 7,7% y las salidas cayeron 13,4%, con lo que el saldo negativo se redujo 29,2%: de 6,41 a 4,54 millones de turistas. Aun así, el turismo sigue siendo deficitario.",
+       "**Palabras clave:** turismo internacional, turismo receptivo, turismo emisivo, servicios, balanza de pagos, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "475.800 turistas (−3,2%)",
+        "Turismo receptivo (noviembre)"
+       ],
+       [
+        "702.400 turistas (−8,0%)",
+        "Turismo emisivo (noviembre)"
+       ],
+       [
+        "−226.600 turistas",
+        "Saldo (noviembre)"
+       ],
+       [
+        "−29,2% interanual",
+        "Saldo enero-noviembre"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente"
+    ],
+    [
+     "ex",
+     "TABLA 1. TURISMO INTERNACIONAL, NOVIEMBRE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Concepto",
+       "Noviembre 2025",
+       "Noviembre 2026",
+       "Variación"
+      ],
+      "rows": [
+       [
+        "Turistas no residentes (llegadas)",
+        "491.400",
+        "475.800",
+        "−3,2%"
+       ],
+       [
+        "Turistas residentes (salidas)",
+        "763.800",
+        "702.400",
+        "−8,0%"
+       ],
+       [
+        "Saldo",
+        "−272.400",
+        "−226.600",
+        "−16,8%"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. TURISTAS RESIDENTES Y NO RESIDENTES, NOVIEMBRE DE 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261226-1-es.png",
+      "alt": "Barras: No residentes (llegadas) 475,8; Residentes (salidas) 702,4."
+     }
+    ],
+    [
+     "cap",
+     "En miles. Fuente: Aqsiona sobre la base de INDEC, ETI."
+    ],
+    [
+     "h",
+     "2. Análisis: menos salidas, sobre todo por tierra"
+    ],
+    [
+     "p",
+     "**2.1. Por vía.** Las salidas de residentes por vía terrestre cayeron 15,2% y las aéreas, 4,5%; las fluviales y marítimas subieron 6,6%. En las llegadas, la vía aérea bajó 6,4%, la terrestre se mantuvo (−0,1%) y la fluvial y marítima subió 1,8%. Por Ezeiza y Aeroparque llegaron 214.000 turistas (−9,3%) y salieron 268.900 (−12,5%). El INDEC advierte que Ezeiza operó con restricciones entre el 25 de octubre y el 11 de noviembre por obras en la pista."
+    ],
+    [
+     "p",
+     "**2.2. Por destino y origen.** Los viajes de argentinos a Chile cayeron 29,3%, a Brasil 12,8% y a Europa 24,2%, mientras que los viajes a Uruguay crecieron 19,5% y al resto de América, 18,1%. En el paso Cristo Redentor, las salidas de residentes bajaron 41,2%. Entre los extranjeros, Brasil fue el principal origen (97.300 turistas; +3,9%), seguido por Europa (87.200; −5,1%) y Uruguay (67.200; −4,8%)."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. TURISTAS RESIDENTES POR DESTINO, VARIACIÓN INTERANUAL"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261226-2-es.png",
+      "alt": "Barras: Uruguay +19,5%; Resto de América +18,1%; Brasil −12,8%; Europa −24,2%; Chile −29,3%."
+     }
+    ],
+    [
+     "cap",
+     "En porcentaje. Fuente: Aqsiona sobre la base de INDEC, ETI."
+    ],
+    [
+     "p",
+     "**2.3. Una relación que mejora.** En noviembre viajaron al exterior 1,48 argentinos por cada turista extranjero que llegó al país, frente a 1,55 un año atrás. En el acumulado de enero a noviembre, la relación pasó de 2,34 a 1,88."
+    ],
+    [
+     "ex",
+     "GRÁFICO 3. SALDO DE TURISTAS, ENERO A NOVIEMBRE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261226-3-es.png",
+      "alt": "Barras: Enero-noviembre 2025 −6,41; Enero-noviembre 2026 −4,54."
+     }
+    ],
+    [
+     "cap",
+     "En millones. Fuente: Aqsiona sobre la base de INDEC, ETI."
+    ],
+    [
+     "h",
+     "3. Contexto"
+    ],
+    [
+     "p",
+     "Entre enero y noviembre de 2026 llegaron 5,15 millones de turistas no residentes (+7,7%) y viajaron al exterior 9,69 millones de residentes (−13,4%). El año 2025 había cerrado con 11,90 millones de salidas y 5,32 millones de llegadas, un saldo negativo de 6,58 millones de turistas. En términos de divisas, el turismo sigue restando: según la balanza de pagos del INDEC, el rubro viajes registró un saldo negativo de US$1.323 millones en el tercer trimestre de 2026."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "Enero y febrero son los meses de mayor salida de turistas: en 2026 sumaron 3,39 millones de viajes de residentes al exterior, más de un tercio del total del año. La temporada de verano 2027 permitirá evaluar si la reducción del déficit se consolida o si las salidas vuelven a crecer."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Turismo receptivo",
+        "Las llegadas de extranjeros crecieron 7,7% en el año: señal favorable para hotelería, gastronomía, transporte y servicios turísticos."
+       ],
+       [
+        "Mercado interno",
+        "Menos viajes al exterior podrían retener parte del gasto turístico de los residentes dentro del país."
+       ],
+       [
+        "Destinos regionales",
+        "Chile y Brasil pierden viajeros argentinos y Uruguay gana; relevante para agencias y operadores."
+       ],
+       [
+        "Vía aérea",
+        "Las llegadas por avión cayeron en noviembre, en parte por las restricciones en Ezeiza."
+       ],
+       [
+        "Planificación",
+        "Seguir los datos de enero y febrero antes de proyectar la demanda turística de 2027."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "Noviembre de 2026 confirma la tendencia del año: menos argentinos viajan al exterior y, en el acumulado, llegan más extranjeros que en 2025. El saldo negativo de turistas se redujo 29,2% entre enero y noviembre."
+    ],
+    [
+     "p",
+     "Sin embargo, el país sigue emitiendo más turistas de los que recibe, y el rubro viajes continúa restando divisas en la balanza de pagos."
+    ],
+    [
+     "quote",
+     "El déficit turístico se reduce, pero no desaparece."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "INDEC (2026). [Estadísticas de turismo internacional. Noviembre de 2026](https://www.indec.gob.ar/uploads/informesdeprensa/eti_12_26AB895A813D.pdf). Publicado el 23 de diciembre de 2026.",
+      "INDEC (2026). [Balanza de pagos, posición de inversión internacional y deuda externa. Tercer trimestre de 2026](https://www.indec.gob.ar/uploads/informesdeprensa/bal_12_2616B6832B36.pdf). Publicado el 22 de diciembre de 2026.",
+      "Nota metodológica: el artículo presenta un análisis descriptivo de información estadística oficial. Se consideran turistas a los visitantes que pernoctan al menos una noche en el lugar visitado. Las relaciones entre salidas y llegadas y la variación del saldo son cálculos propios sobre datos del INDEC."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Tourism",
+   "eyebrow": "TOURISM / ARGENTINA / 12.26.2026",
+   "title": "International tourism: the deficit is shrinking, but not going away",
+   "summary": "Tourist arrivals and departures in November 2026, the year's balance and its implications for businesses.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "According to INDEC's International Tourism Statistics (ETI), in November 2026 475,800 non-resident tourists arrived in the country, 3.2% fewer than in November 2025, and 702,400 resident tourists traveled abroad, 8.0% fewer. The balance was negative by 226,600 tourists, 16.8% smaller than a year earlier (−272,400). In the January-November cumulative figure, arrivals grew 7.7% and departures fell 13.4%, so the negative balance shrank 29.2%: from 6.41 to 4.54 million tourists. Even so, tourism remains in deficit.",
+       "**Keywords:** international tourism, inbound tourism, outbound tourism, services, balance of payments, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "475,800 tourists (−3.2%)",
+        "Inbound tourism (November)"
+       ],
+       [
+        "702,400 tourists (−8.0%)",
+        "Outbound tourism (November)"
+       ],
+       [
+        "−226,600 tourists",
+        "Balance (November)"
+       ],
+       [
+        "−29.2% year on year",
+        "January-November balance"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution"
+    ],
+    [
+     "ex",
+     "TABLE 1. INTERNATIONAL TOURISM, NOVEMBER"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Item",
+       "November 2025",
+       "November 2026",
+       "Change"
+      ],
+      "rows": [
+       [
+        "Non-resident tourists (arrivals)",
+        "491,400",
+        "475,800",
+        "−3.2%"
+       ],
+       [
+        "Resident tourists (departures)",
+        "763,800",
+        "702,400",
+        "−8.0%"
+       ],
+       [
+        "Balance",
+        "−272,400",
+        "−226,600",
+        "−16.8%"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on INDEC."
+    ],
+    [
+     "ex",
+     "CHART 1. RESIDENT AND NON-RESIDENT TOURISTS, NOVEMBER 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261226-1-en.png",
+      "alt": "Bars: Non-residents (arrivals) 475.8; Residents (departures) 702.4."
+     }
+    ],
+    [
+     "cap",
+     "In thousands. Source: Aqsiona based on INDEC, ETI."
+    ],
+    [
+     "h",
+     "2. Analysis: fewer departures, especially by land"
+    ],
+    [
+     "p",
+     "**2.1. By route.** Departures of residents by land fell 15.2% and by air 4.5%; river and sea departures rose 6.6%. Among arrivals, the air route fell 6.4%, land held steady (−0.1%) and river and sea rose 1.8%. Through Ezeiza and Aeroparque, 214,000 tourists arrived (−9.3%) and 268,900 left (−12.5%). INDEC notes that Ezeiza operated with restrictions between October 25 and November 11 due to runway works."
+    ],
+    [
+     "p",
+     "**2.2. By destination and origin.** Argentines' trips to Chile fell 29.3%, to Brazil 12.8% and to Europe 24.2%, while trips to Uruguay grew 19.5% and to the rest of the Americas 18.1%. At the Cristo Redentor crossing, departures of residents fell 41.2%. Among foreigners, Brazil was the main origin (97,300 tourists; +3.9%), followed by Europe (87,200; −5.1%) and Uruguay (67,200; −4.8%)."
+    ],
+    [
+     "ex",
+     "CHART 2. RESIDENT TOURISTS BY DESTINATION, ANNUAL CHANGE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261226-2-en.png",
+      "alt": "Bars: Uruguay +19.5%; Rest of the Americas +18.1%; Brazil −12.8%; Europe −24.2%; Chile −29.3%."
+     }
+    ],
+    [
+     "cap",
+     "In percent. Source: Aqsiona based on INDEC, ETI."
+    ],
+    [
+     "p",
+     "**2.3. An improving ratio.** In November, 1.48 Argentines traveled abroad for each foreign tourist who arrived in the country, against 1.55 a year earlier. In the January-November cumulative figure, the ratio went from 2.34 to 1.88."
+    ],
+    [
+     "ex",
+     "CHART 3. TOURIST BALANCE, JANUARY TO NOVEMBER"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261226-3-en.png",
+      "alt": "Bars: January-November 2025 −6.41; January-November 2026 −4.54."
+     }
+    ],
+    [
+     "cap",
+     "In millions. Source: Aqsiona based on INDEC, ETI."
+    ],
+    [
+     "h",
+     "3. Context"
+    ],
+    [
+     "p",
+     "Between January and November 2026, 5.15 million non-resident tourists arrived (+7.7%) and 9.69 million residents traveled abroad (−13.4%). The year 2025 had closed with 11.90 million departures and 5.32 million arrivals, a negative balance of 6.58 million tourists. In foreign currency terms, tourism is still a drain: according to INDEC's balance of payments, the travel item recorded a negative balance of US$1,323 million in the third quarter of 2026."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "January and February are the months with the most tourist departures: in 2026 they totaled 3.39 million trips abroad by residents, more than a third of the year's total. The 2027 summer season will show whether the reduction in the deficit takes hold or whether departures grow again."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 2. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Inbound tourism",
+        "Foreign arrivals grew 7.7% in the year: a favorable sign for hotels, restaurants, transport and tourism services."
+       ],
+       [
+        "Domestic market",
+        "Fewer trips abroad could keep part of residents' tourism spending within the country."
+       ],
+       [
+        "Regional destinations",
+        "Chile and Brazil lose Argentine travelers and Uruguay gains them; relevant for agencies and operators."
+       ],
+       [
+        "Air travel",
+        "Arrivals by plane fell in November, partly due to the restrictions at Ezeiza."
+       ],
+       [
+        "Planning",
+        "Follow January and February data before projecting tourism demand for 2027."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "November 2026 confirms the year's trend: fewer Argentines travel abroad and, in the cumulative figure, more foreigners arrive than in 2025. The negative tourist balance shrank 29.2% between January and November."
+    ],
+    [
+     "p",
+     "However, the country still sends out more tourists than it receives, and the travel item continues to drain foreign currency in the balance of payments."
+    ],
+    [
+     "quote",
+     "The tourism deficit is shrinking, but it is not going away."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "INDEC (2026). [Estadísticas de turismo internacional. Noviembre de 2026](https://www.indec.gob.ar/uploads/informesdeprensa/eti_12_26AB895A813D.pdf). Published on December 23, 2026.",
+      "INDEC (2026). [Balanza de pagos, posición de inversión internacional y deuda externa. Tercer trimestre de 2026](https://www.indec.gob.ar/uploads/informesdeprensa/bal_12_2616B6832B36.pdf). Published on December 22, 2026.",
+      "Methodological note: this article presents a descriptive analysis of official statistics. Tourists are visitors who spend at least one night in the place visited. The ratios of departures to arrivals and the change in the balance are own calculations based on INDEC data."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "int261226",
   "section": "intl",
   "date": "2026-12-26",
