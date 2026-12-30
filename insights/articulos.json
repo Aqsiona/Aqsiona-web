@@ -3268,6 +3268,545 @@
   }
  },
  {
+  "id": "int261221",
+  "section": "intl",
+  "date": "2026-12-21",
+  "min": 5,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Mercados financieros",
+   "eyebrow": "TASAS / INTERNACIONAL / 21.12.2026",
+   "title": "El bono del Tesoro al 5% y el dólar en máximos: el capital se encarece para todos",
+   "summary": "La tasa a 10 años de EE.UU. volvió a tocar el 5% y el dólar global está en su nivel más alto en 21 meses. Qué significa para el crédito en dólares de las empresas de la región.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "La tasa del bono del Tesoro de EE.UU. a 10 años volvió a tocar el **5%** este lunes 21 de diciembre. El dato llega en una semana corta por las fiestas, pero con una agenda cargada: el miércoles se publica la inflación PCE de noviembre, el indicador que más mira la Reserva Federal. Al mismo tiempo, el dólar global está en su nivel más alto en 21 meses. Para las empresas de la región, la combinación significa crédito en dólares más caro y monedas locales bajo presión.",
+       "**Palabras clave:** bono del Tesoro, Reserva Federal, dólar global, crédito en dólares, América Latina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "≈5,0%",
+        "Bono del Tesoro a 10 años, 21 de diciembre"
+       ],
+       [
+        "4%–4,25%",
+        "Tasa de la Fed tras la suba del 9 de diciembre"
+       ],
+       [
+        "106,65",
+        "Máximo del DXY el 17 de diciembre, récord de 21 meses"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente: tasas y dólar"
+    ],
+    [
+     "p",
+     "El 9 de diciembre, el Comité Federal de Mercado Abierto (FOMC) subió la tasa de fondos federales en 25 puntos básicos, a un rango de **4% a 4,25%**, por 12 votos a 0. Fue la segunda suba de 2026, después de la de septiembre, y el comunicado señala que la inflación \"sigue elevada\" respecto del objetivo de 2%."
+    ],
+    [
+     "ex",
+     "TABLA 1. TASAS, DÓLAR Y PETRÓLEO"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Nivel",
+       "Referencia"
+      ],
+      "rows": [
+       [
+        "Tasa de la Fed",
+        "4% – 4,25%",
+        "suba del 9 de diciembre"
+       ],
+       [
+        "Bono del Tesoro a 2 años",
+        "≈4,84%",
+        "21 de diciembre"
+       ],
+       [
+        "Bono del Tesoro a 10 años",
+        "≈5,0%",
+        "21 de diciembre"
+       ],
+       [
+        "Bono del Tesoro a 30 años",
+        "≈5,40%",
+        "21 de diciembre"
+       ],
+       [
+        "Índice dólar (DXY)",
+        "≈106,3",
+        "máximo en 21 meses"
+       ],
+       [
+        "Brent",
+        "≈US$90 por barril",
+        "21 de diciembre"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de la Reserva Federal y prensa financiera. Valores aproximados."
+    ],
+    [
+     "p",
+     "El índice DXY, que mide al dólar contra seis monedas principales, subió ocho semanas seguidas, la racha más larga desde julio de 2023. El 17 de diciembre llegó a 106,65 puntos, su nivel más alto desde marzo de 2025, y en lo que va del año gana más de 7%, lo que lo convierte en la moneda de mejor desempeño del G10. El euro cotiza cerca de US$1,07 y el yen superó los 162 por dólar."
+    ],
+    [
+     "h",
+     "2. Análisis: el costo del dinero en perspectiva"
+    ],
+    [
+     "p",
+     "En agosto de 2020 la tasa a 10 años tocó un mínimo de **0,52%**. A fines de 2025 estaba en torno a **4,2%**. En septiembre de 2026 superó el 5% por primera vez desde 2007 y desde entonces se mueve alrededor de ese umbral: cerró en 5,08% el 2 de diciembre y hoy vuelve a rondarlo. El dinero a largo plazo en dólares cuesta hoy casi diez veces más que en la pandemia. En EE.UU., la tasa hipotecaria a 30 años promedió 7,21% a fines de noviembre, contra 6,23% un año antes (Freddie Mac)."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. TASA DEL BONO DEL TESORO DE EE.UU. A 10 AÑOS (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261221-1-es.png",
+      "alt": "Barras: Agosto 2020 (mínimo) 0,52%; Fines de 2025 4,20%; 2 de diciembre de 2026 5,08%; 21 de diciembre de 2026 5,00%."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de prensa financiera. Valores aproximados para fines de 2025 y el 21 de diciembre de 2026."
+    ],
+    [
+     "h",
+     "3. Contexto regional"
+    ],
+    [
+     "p",
+     "El 10 de diciembre, un día después de la suba de la Fed, las monedas de la región cayeron con fuerza."
+    ],
+    [
+     "ex",
+     "TABLA 2. MONEDAS DE AMÉRICA LATINA, 10 DE DICIEMBRE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Moneda",
+       "Variación del día",
+       "Cierre"
+      ],
+      "rows": [
+       [
+        "Real brasileño",
+        "−1,6%",
+        "5,77 por dólar"
+       ],
+       [
+        "Peso chileno",
+        "−1,5%",
+        "1.038,60 por dólar"
+       ],
+       [
+        "Peso colombiano",
+        "−1,4%",
+        "3.542 por dólar"
+       ],
+       [
+        "Peso mexicano",
+        "−1,2%",
+        "20,01 por dólar"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: The Rio Times (2026)."
+    ],
+    [
+     "p",
+     "Cuando las tasas en EE.UU. suben, el diferencial de tasas que hacía atractivas a las monedas emergentes se achica y los capitales tienden a volver al dólar."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "El mercado no ve una pausa cerca. Según CME FedWatch, la probabilidad de otra suba de 25 puntos básicos en la reunión del 26 y 27 de enero ronda el **84%**. La mediana de las proyecciones de la Fed ubica la tasa en 4,6% a fines de 2027. Las próximas referencias son tres:"
+    ],
+    [
+     "p",
+     "• La inflación PCE de noviembre, el miércoles 23 de diciembre. El núcleo de octubre fue 3,3% interanual y el mercado espera entre 3,3% y 3,4%."
+    ],
+    [
+     "p",
+     "• La reunión de la Fed del 26 y 27 de enero."
+    ],
+    [
+     "p",
+     "• Si la tasa a 10 años se consolida por encima del 5% y cómo reaccionan el real y las demás monedas de la región."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 3. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Crédito en dólares",
+        "La tasa del Tesoro es la base del costo de las obligaciones negociables y los préstamos en dólares. Con unos 80 puntos básicos más que a fines de 2025, una emisión de US$10 millones podría pagar, si el aumento se trasladara por completo, alrededor de US$80.000 más de intereses por año."
+       ],
+       [
+        "Ventas a Brasil",
+        "Un real más débil encarece los productos argentinos, en especial los automotores y los alimentos elaborados."
+       ],
+       [
+        "Commodities",
+        "Un dólar fuerte suele presionar los precios de las materias primas, aunque hoy el petróleo se sostiene por las tensiones en Medio Oriente."
+       ],
+       [
+        "Calce de monedas",
+        "Las empresas con deuda en dólares e ingresos en pesos deberían revisar sus coberturas y el plazo de sus vencimientos."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "La estimación sobre la emisión de US$10 millones es ilustrativa: el costo final depende también del riesgo país y del riesgo de cada empresa."
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "La tasa del Tesoro a 10 años en torno al 5% y un dólar global en máximos de 21 meses encarecen el crédito en dólares y presionan a las monedas de la región. El mercado no espera un alivio inmediato de la Reserva Federal."
+    ],
+    [
+     "quote",
+     "El capital se encarece para todos: revisar deuda, plazos y coberturas es parte de la planificación de 2027."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "Reserva Federal, comunicado del FOMC del 9 de diciembre de 2026: [federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)",
+      "Kitco, \"Gold and silver prices ease as Treasury yields breach 5%\", 21/12/2026: [kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce](https://kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce)",
+      "CNBC, \"Treasury yields rise as holiday-shortened week begins\", 21/12/2026: [cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html](https://cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)",
+      "XTB, Market Wrap 21/12/2026: [xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026](https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026)",
+      "Reuters, \"Dollar holds near 21-month high as focus turns to ECB, BoE meetings\", 17/12/2026 (vía wncy.com)",
+      "Plus500, \"21 Dec Week Ahead: PCE Inflation, US GDP & a Near-5% Treasury Yield\", 21/12/2026",
+      "The Rio Times, \"Dollar Hits 21-Month High After Fed Hike\", 10/12/2026: [riotimesonline.com/dollar-index-21-month-high-rate-bets-brazil-real-peso/](https://riotimesonline.com/dollar-index-21-month-high-rate-bets-brazil-real-peso/)",
+      "Kalkine y Nacionale, sobre la tasa a 10 años en 2026; Freddie Mac, tasa hipotecaria (vía Nacionale)",
+      "Breitbart, 14/09/2026, cierre de 2025 de la tasa a 10 años",
+      "Nota metodológica: datos preliminares de mercado al 21 de diciembre de 2026, sujetos a revisión. Los niveles de tasas, dólar y petróleo son aproximados. El efecto sobre una emisión de US$10 millones es un cálculo ilustrativo de Aqsiona."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Financial markets",
+   "eyebrow": "RATES / INTERNATIONAL / 12.21.2026",
+   "title": "Treasury yields at 5% and the dollar at highs: capital gets more expensive for everyone",
+   "summary": "The US 10-year yield touched 5% again and the global dollar is at its highest in 21 months. What it means for companies' dollar credit in the region.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "The yield on the 10-year US Treasury bond touched **5%** again this Monday, December 21. It comes in a week shortened by the holidays, but with a busy agenda: Wednesday brings November PCE inflation, the indicator the Federal Reserve watches most. At the same time, the global dollar is at its highest level in 21 months. For companies in the region, the combination means more expensive dollar credit and local currencies under pressure.",
+       "**Keywords:** Treasury bond, Federal Reserve, global dollar, dollar credit, Latin America."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "≈5.0%",
+        "10-year Treasury yield, December 21"
+       ],
+       [
+        "4%–4.25%",
+        "Fed rate after the December 9 hike"
+       ],
+       [
+        "106.65",
+        "DXY high on December 17, a 21-month peak"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution: rates and the dollar"
+    ],
+    [
+     "p",
+     "On December 9, the Federal Open Market Committee (FOMC) raised the federal funds rate by 25 basis points, to a range of **4% to 4.25%**, by 12 votes to 0. It was the second hike of 2026, after September's, and the statement notes that inflation \"remains elevated\" relative to the 2% goal."
+    ],
+    [
+     "ex",
+     "TABLE 1. RATES, DOLLAR AND OIL"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Level",
+       "Reference"
+      ],
+      "rows": [
+       [
+        "Fed rate",
+        "4% – 4.25%",
+        "December 9 hike"
+       ],
+       [
+        "2-year Treasury",
+        "≈4.84%",
+        "December 21"
+       ],
+       [
+        "10-year Treasury",
+        "≈5.0%",
+        "December 21"
+       ],
+       [
+        "30-year Treasury",
+        "≈5.40%",
+        "December 21"
+       ],
+       [
+        "Dollar index (DXY)",
+        "≈106.3",
+        "21-month high"
+       ],
+       [
+        "Brent",
+        "≈US$90 per barrel",
+        "December 21"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on the Federal Reserve and financial press. Approximate values."
+    ],
+    [
+     "p",
+     "The DXY index, which measures the dollar against six major currencies, rose eight weeks in a row, the longest streak since July 2023. On December 17 it reached 106.65 points, its highest level since March 2025, and it has gained more than 7% so far this year, making the dollar the best-performing G10 currency. The euro trades near US$1.07 and the yen has passed 162 per dollar."
+    ],
+    [
+     "h",
+     "2. Analysis: the cost of money in perspective"
+    ],
+    [
+     "p",
+     "In August 2020 the 10-year yield touched a low of **0.52%**. At the end of 2025 it was around **4.2%**. In September 2026 it passed 5% for the first time since 2007 and has since moved around that threshold: it closed at 5.08% on December 2 and is close to it again today. Long-term money in dollars now costs almost ten times more than during the pandemic. In the US, the 30-year mortgage rate averaged 7.21% in late November, against 6.23% a year earlier (Freddie Mac)."
+    ],
+    [
+     "ex",
+     "CHART 1. 10-YEAR US TREASURY YIELD (%)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261221-1-en.png",
+      "alt": "Bars: August 2020 (low) 0.52%; End of 2025 4.20%; December 2, 2026 5.08%; December 21, 2026 5.00%."
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on financial press. Approximate values for the end of 2025 and December 21, 2026."
+    ],
+    [
+     "h",
+     "3. Regional context"
+    ],
+    [
+     "p",
+     "On December 10, a day after the Fed's hike, the region's currencies fell sharply."
+    ],
+    [
+     "ex",
+     "TABLE 2. LATIN AMERICAN CURRENCIES, DECEMBER 10"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Currency",
+       "Daily change",
+       "Close"
+      ],
+      "rows": [
+       [
+        "Brazilian real",
+        "−1.6%",
+        "5.77 per dollar"
+       ],
+       [
+        "Chilean peso",
+        "−1.5%",
+        "1,038.60 per dollar"
+       ],
+       [
+        "Colombian peso",
+        "−1.4%",
+        "3,542 per dollar"
+       ],
+       [
+        "Mexican peso",
+        "−1.2%",
+        "20.01 per dollar"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: The Rio Times (2026)."
+    ],
+    [
+     "p",
+     "When US rates rise, the rate differential that made emerging currencies attractive narrows and capital tends to return to the dollar."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "The market does not see a pause any time soon. According to CME FedWatch, the probability of another 25 basis point hike at the January 26-27 meeting is around **84%**. The median of the Fed's projections puts the rate at 4.6% at the end of 2027. There are three upcoming references:"
+    ],
+    [
+     "p",
+     "• November PCE inflation, on Wednesday, December 23. October's core reading was 3.3% year on year and the market expects between 3.3% and 3.4%."
+    ],
+    [
+     "p",
+     "• The Fed meeting of January 26-27."
+    ],
+    [
+     "p",
+     "• Whether the 10-year yield settles above 5% and how the real and the region's other currencies react."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 3. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Dollar credit",
+        "The Treasury yield is the base for the cost of corporate bonds and dollar loans. With some 80 basis points more than at the end of 2025, a US$10 million issue could pay, if the increase were fully passed through, around US$80,000 more in interest per year."
+       ],
+       [
+        "Sales to Brazil",
+        "A weaker real makes Argentine products more expensive, especially cars and processed foods."
+       ],
+       [
+        "Commodities",
+        "A strong dollar usually weighs on commodity prices, although oil is currently supported by tensions in the Middle East."
+       ],
+       [
+        "Currency matching",
+        "Companies with dollar debt and peso income should review their hedges and the term of their maturities."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "The estimate for the US$10 million issue is illustrative: the final cost also depends on country risk and on each company's risk."
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "A 10-year Treasury yield of around 5% and a global dollar at 21-month highs make dollar credit more expensive and put pressure on the region's currencies. The market does not expect immediate relief from the Federal Reserve."
+    ],
+    [
+     "quote",
+     "Capital is getting more expensive for everyone: reviewing debt, maturities and hedges is part of planning for 2027."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "Federal Reserve, FOMC statement of December 9, 2026: [federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm](https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)",
+      "Kitco, \"Gold and silver prices ease as Treasury yields breach 5%\", 12/21/2026: [kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce](https://kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce)",
+      "CNBC, \"Treasury yields rise as holiday-shortened week begins\", 12/21/2026: [cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html](https://cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)",
+      "XTB, Market Wrap 12/21/2026: [xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026](https://xtb.com/int/market-analysis/news-and-research/market-wrap-defence-and-chip-stocks-drive-european-gains-21-12-2026)",
+      "Reuters, \"Dollar holds near 21-month high as focus turns to ECB, BoE meetings\", 12/17/2026 (via wncy.com)",
+      "Plus500, \"21 Dec Week Ahead: PCE Inflation, US GDP & a Near-5% Treasury Yield\", 12/21/2026",
+      "The Rio Times, \"Dollar Hits 21-Month High After Fed Hike\", 12/10/2026: [riotimesonline.com/dollar-index-21-month-high-rate-bets-brazil-real-peso/](https://riotimesonline.com/dollar-index-21-month-high-rate-bets-brazil-real-peso/)",
+      "Kalkine and Nacionale, on the 10-year yield in 2026; Freddie Mac, mortgage rate (via Nacionale)",
+      "Breitbart, 09/14/2026, end-2025 close of the 10-year yield",
+      "Methodological note: preliminary market data as of December 21, 2026, subject to revision. Rate, dollar and oil levels are approximate. The effect on a US$10 million issue is an illustrative calculation by Aqsiona."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261218",
   "section": "ar",
   "date": "2026-12-18",
