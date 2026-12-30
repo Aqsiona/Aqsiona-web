@@ -519,6 +519,491 @@
   }
  },
  {
+  "id": "arg261229",
+  "section": "ar",
+  "date": "2026-12-29",
+  "min": 4,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Consumo",
+   "eyebrow": "CONSUMO / ARGENTINA / 29.12.2026",
+   "title": "Consumo a dos velocidades: los shoppings crecen y el supermercado sigue en baja",
+   "summary": "Ventas en supermercados, autoservicios mayoristas y centros de compras en octubre de 2026, y sus implicancias para las empresas.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Según las encuestas del Instituto Nacional de Estadística y Censos (INDEC) difundidas el 28 de diciembre, en octubre de 2026 las ventas a precios constantes cayeron 2,2% interanual en supermercados y 4,9% en autoservicios mayoristas, mientras que en los centros de compras crecieron 8,2%. En la comparación mensual desestacionalizada, supermercados subió 0,6%, mayoristas bajó 0,7% y centros de compras avanzó 2,6%. En el acumulado de enero a octubre, los tres canales se ubican en terreno negativo (−2,8%, −2,7% y −0,1%, respectivamente). La recuperación del consumo no es homogénea: se concentra en bienes no esenciales y no alcanza al consumo masivo.",
+       "**Palabras clave:** consumo, supermercados, autoservicios mayoristas, centros de compras, medios de pago, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "−2,2%",
+        "Supermercados (interanual, precios constantes)"
+       ],
+       [
+        "−4,9%",
+        "Autoservicios mayoristas (interanual, precios constantes)"
+       ],
+       [
+        "+8,2%",
+        "Centros de compras (interanual, precios constantes)"
+       ],
+       [
+        "−2,8%",
+        "Supermercados, acumulado enero-octubre"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente"
+    ],
+    [
+     "ex",
+     "TABLA 1. VENTAS POR CANAL, OCTUBRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Canal",
+       "Interanual (precios constantes)",
+       "Mensual (desestacionalizada)",
+       "Acumulado ene-oct",
+       "Ventas a precios corrientes"
+      ],
+      "rows": [
+       [
+        "Supermercados",
+        "−2,2%",
+        "+0,6%",
+        "−2,8%",
+        "$2,74 billones (+26,2%)"
+       ],
+       [
+        "Autoservicios mayoristas",
+        "−4,9%",
+        "−0,7%",
+        "−2,7%",
+        "$417.764 millones (+21,8%)"
+       ],
+       [
+        "Centros de compras",
+        "+8,2%",
+        "+2,6%",
+        "−0,1%",
+        "$754.603 millones (+27,7%)"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. VENTAS POR CANAL, VARIACIÓN INTERANUAL A PRECIOS CONSTANTES"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261229-1-es.png",
+      "alt": "Barras: Centros de compras +8,2%; Supermercados −2,2%; Autoservicios mayoristas −4,9%."
+     }
+    ],
+    [
+     "cap",
+     "Octubre de 2026. En porcentaje. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "h",
+     "2. Análisis: un consumo dividido"
+    ],
+    [
+     "p",
+     "**2.1. Septiembre frente a octubre.** Los supermercados moderaron su caída interanual (de −3,0% en septiembre a −2,2% en octubre). Los mayoristas pasaron de una suba de 1,0% a una baja de 4,9%, y los centros de compras, de +0,3% a +8,2%."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. VARIACIÓN INTERANUAL EN SEPTIEMBRE Y OCTUBRE DE 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261229-2-es.png",
+      "alt": "Barras agrupadas: Supermercados, Septiembre −3,0%, Octubre −2,2%; Mayoristas, Septiembre +1,0%, Octubre −4,9%; Centros de compras, Septiembre +0,3%, Octubre +8,2%."
+     }
+    ],
+    [
+     "cap",
+     "En porcentaje, a precios constantes. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "**2.2. Facturación y precios.** En supermercados, las ventas a precios corrientes crecieron 26,2% interanual, por debajo del aumento de 29% del índice de precios implícitos. La diferencia explica la caída en cantidades: se factura más en pesos, pero se venden menos productos. En los mayoristas, el ticket promedio fue de $48.415 (+24,9% interanual)."
+    ],
+    [
+     "ex",
+     "GRÁFICO 3. SUPERMERCADOS: VENTAS EN PESOS CORRIENTES Y PRECIOS IMPLÍCITOS"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261229-3-es.png",
+      "alt": "Barras: Ventas a precios corrientes +26,2%; Índice de precios implícitos +29,0%."
+     }
+    ],
+    [
+     "cap",
+     "Variación interanual, octubre de 2026. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "p",
+     "**2.3. Rubros.** En supermercados, almacén representó el 27,3% de las ventas, carnes el 14,3%, limpieza y perfumería el 13,4% y lácteos el 11,9%. En los centros de compras, indumentaria, calzado y marroquinería concentró el 37,1% de la facturación, patio de comidas, alimentos y kioscos el 16,3% y ropa y accesorios deportivos el 15,7%."
+    ],
+    [
+     "p",
+     "**2.4. Medios de pago.** En supermercados, la tarjeta de crédito explicó el 41,5% de las operaciones, la de débito el 23,9%, otros medios (billeteras virtuales y QR) el 18,0% y el efectivo el 16,6%. En los mayoristas, otros medios encabezaron con el 32,8%, seguidos por tarjeta de crédito (26,9%) y efectivo (24,5%)."
+    ],
+    [
+     "h",
+     "3. Contexto"
+    ],
+    [
+     "p",
+     "El empleo acompañó la caída de las ventas: los supermercados ocupaban 95.091 personas en octubre (−3,5% interanual) y los mayoristas, 12.808 (−5,5%). Los resultados son coherentes con la caída interanual de 1,8% de la actividad económica en octubre (EMAE) y con ingresos de los hogares que, en el tercer trimestre, crecieron por debajo de la inflación."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "Noviembre y diciembre incluyen fechas comerciales y el cobro del medio aguinaldo, que suelen favorecer las ventas de los centros de compras. La evolución del consumo masivo dependerá de los ingresos reales, que todavía no muestran una recuperación sostenida."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Consumo masivo",
+        "La caída en cantidades deja un margen acotado para trasladar aumentos de precios."
+       ],
+       [
+        "Canales",
+        "La demanda se desplaza hacia centros de compras y bienes no esenciales, como indumentaria y gastronomía."
+       ],
+       [
+        "Mayoristas",
+        "La caída de 4,9% anticipa menor reposición en comercios de cercanía."
+       ],
+       [
+        "Cobranzas",
+        "El peso de la tarjeta de crédito exige planificar el costo financiero de las cuotas."
+       ],
+       [
+        "Planificación",
+        "Proyectar el primer trimestre de 2027 con un consumo masivo débil."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "Octubre de 2026 muestra un consumo dividido: crece en los centros de compras y retrocede en supermercados y mayoristas, con caídas acumuladas en los tres canales."
+    ],
+    [
+     "p",
+     "La mejora de los bienes no esenciales no compensa todavía la caída del consumo cotidiano, que sigue condicionado por ingresos que crecen menos que los precios."
+    ],
+    [
+     "quote",
+     "El consumo se recupera, pero no en el changuito."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "INDEC (2026). Encuesta de supermercados. Encuesta de autoservicios mayoristas. Encuesta de centros de compras. Octubre de 2026. Publicadas el 28 de diciembre de 2026.",
+      "Rosario3 (2026). [Consumo: supermercados y mayoristas volvieron a caer y los shoppings mostraron una recuperación](https://www.rosario3.com/-economia-negocios-agro-/consumo-supermercados-y-mayoristas-volvieron-a-caer-y-los-shoppings-mostraron-una-recuperacion-20261228-0068.html). 28 de diciembre de 2026.",
+      "Elonce (2026). [Supermercados y mayoristas: las ventas cayeron 2,2% y 4,9% y el empleo, 3,5% y 5,5%](https://www.elonce.com/economia/supermercados-y-mayoristas-las-ventas-cayeron-2-2-y-4-9-y-el-empleo-3-5-y-5-5.htm). 28 de diciembre de 2026.",
+      "Hoy Día Córdoba (2026). [Ventas en supermercados: subieron 0,6% en octubre pero caen 2,2%](https://hoydia.com.ar/economia/ventas-supermercados-indec/). 28 de diciembre de 2026.",
+      "El Litoral (2026). Datos de septiembre de 2026 de las encuestas de supermercados, mayoristas y centros de compras. 27 de diciembre de 2026.",
+      "Nota metodológica: el artículo presenta un análisis descriptivo de información estadística oficial. Las variaciones interanuales y acumuladas corresponden a ventas a precios constantes; las mensuales, a series desestacionalizadas. Las cifras se tomaron de la difusión de los informes del INDEC en la prensa y se verificaron en al menos dos medios. Las participaciones de medios de pago se refieren a operaciones; las de rubros, a ventas o facturación."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Consumption",
+   "eyebrow": "CONSUMPTION / ARGENTINA / 12.29.2026",
+   "title": "Two-speed consumption: shopping centers grow while supermarkets keep falling",
+   "summary": "Sales in supermarkets, wholesale stores and shopping centers in October 2026, and their implications for businesses.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "According to the surveys of the National Institute of Statistics and Censuses (INDEC) released on December 28, in October 2026 sales at constant prices fell 2.2% year on year in supermarkets and 4.9% in wholesale stores, while in shopping centers they grew 8.2%. In the seasonally adjusted monthly comparison, supermarkets rose 0.6%, wholesalers fell 0.7% and shopping centers advanced 2.6%. In the January-October cumulative figure, all three channels are in negative territory (−2.8%, −2.7% and −0.1%, respectively). The recovery in consumption is not uniform: it is concentrated in non-essential goods and does not reach mass consumption.",
+       "**Keywords:** consumption, supermarkets, wholesale stores, shopping centers, means of payment, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "−2.2%",
+        "Supermarkets (annual, constant prices)"
+       ],
+       [
+        "−4.9%",
+        "Wholesale stores (annual, constant prices)"
+       ],
+       [
+        "+8.2%",
+        "Shopping centers (annual, constant prices)"
+       ],
+       [
+        "−2.8%",
+        "Supermarkets, January-October cumulative"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution"
+    ],
+    [
+     "ex",
+     "TABLE 1. SALES BY CHANNEL, OCTOBER 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Channel",
+       "Annual (constant prices)",
+       "Monthly (seasonally adjusted)",
+       "Cumulative Jan-Oct",
+       "Sales at current prices"
+      ],
+      "rows": [
+       [
+        "Supermarkets",
+        "−2.2%",
+        "+0.6%",
+        "−2.8%",
+        "$2.74 trillion (+26.2%)"
+       ],
+       [
+        "Wholesale stores",
+        "−4.9%",
+        "−0.7%",
+        "−2.7%",
+        "$417,764 million (+21.8%)"
+       ],
+       [
+        "Shopping centers",
+        "+8.2%",
+        "+2.6%",
+        "−0.1%",
+        "$754,603 million (+27.7%)"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on INDEC."
+    ],
+    [
+     "ex",
+     "CHART 1. SALES BY CHANNEL, ANNUAL CHANGE AT CONSTANT PRICES"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261229-1-en.png",
+      "alt": "Bars: Shopping centers +8.2%; Supermarkets −2.2%; Wholesale stores −4.9%."
+     }
+    ],
+    [
+     "cap",
+     "October 2026. In percent. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "h",
+     "2. Analysis: divided consumption"
+    ],
+    [
+     "p",
+     "**2.1. September against October.** Supermarkets moderated their annual fall (from −3.0% in September to −2.2% in October). Wholesalers went from a rise of 1.0% to a fall of 4.9%, and shopping centers from +0.3% to +8.2%."
+    ],
+    [
+     "ex",
+     "CHART 2. ANNUAL CHANGE IN SEPTEMBER AND OCTOBER 2026"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261229-2-en.png",
+      "alt": "Grouped bars: Supermarkets, September −3.0%, October −2.2%; Wholesalers, September +1.0%, October −4.9%; Shopping centers, September +0.3%, October +8.2%."
+     }
+    ],
+    [
+     "cap",
+     "In percent, at constant prices. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "**2.2. Turnover and prices.** In supermarkets, sales at current prices grew 26.2% year on year, below the 29% increase in the implicit price index. The difference explains the fall in volumes: turnover in pesos is higher, but fewer products are sold. Among wholesalers, the average ticket was $48,415 (+24.9% year on year)."
+    ],
+    [
+     "ex",
+     "CHART 3. SUPERMARKETS: SALES IN CURRENT PESOS AND IMPLICIT PRICES"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261229-3-en.png",
+      "alt": "Bars: Sales at current prices +26.2%; Implicit price index +29.0%."
+     }
+    ],
+    [
+     "cap",
+     "Annual change, October 2026. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "p",
+     "**2.3. Categories.** In supermarkets, groceries accounted for 27.3% of sales, meat for 14.3%, cleaning and personal care for 13.4% and dairy for 11.9%. In shopping centers, clothing, footwear and leather goods accounted for 37.1% of turnover, food courts, food and kiosks for 16.3% and sportswear and accessories for 15.7%."
+    ],
+    [
+     "p",
+     "**2.4. Means of payment.** In supermarkets, credit cards accounted for 41.5% of transactions, debit cards for 23.9%, other means (virtual wallets and QR) for 18.0% and cash for 16.6%. Among wholesalers, other means led with 32.8%, followed by credit cards (26.9%) and cash (24.5%)."
+    ],
+    [
+     "h",
+     "3. Context"
+    ],
+    [
+     "p",
+     "Employment followed the fall in sales: supermarkets employed 95,091 people in October (−3.5% year on year) and wholesalers 12,808 (−5.5%). The results are consistent with the 1.8% annual fall in economic activity in October (EMAE) and with household income that, in the third quarter, grew less than inflation."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "November and December include commercial dates and payment of the half-year bonus, which usually favor shopping center sales. The evolution of mass consumption will depend on real income, which does not yet show a sustained recovery."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 2. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Mass consumption",
+        "The fall in volumes leaves limited room to pass on price increases."
+       ],
+       [
+        "Channels",
+        "Demand is shifting towards shopping centers and non-essential goods, such as clothing and dining."
+       ],
+       [
+        "Wholesalers",
+        "The 4.9% fall anticipates lower restocking in neighborhood stores."
+       ],
+       [
+        "Collections",
+        "The weight of credit cards requires planning for the financial cost of instalments."
+       ],
+       [
+        "Planning",
+        "Project the first quarter of 2027 with weak mass consumption."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "October 2026 shows divided consumption: it grows in shopping centers and falls in supermarkets and wholesalers, with cumulative falls in all three channels."
+    ],
+    [
+     "p",
+     "The improvement in non-essential goods does not yet offset the fall in everyday consumption, which remains conditioned by income that grows less than prices."
+    ],
+    [
+     "quote",
+     "Consumption is recovering, but not in the shopping cart."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "INDEC (2026). Encuesta de supermercados. Encuesta de autoservicios mayoristas. Encuesta de centros de compras. October 2026. Published on December 28, 2026.",
+      "Rosario3 (2026). [Consumo: supermercados y mayoristas volvieron a caer y los shoppings mostraron una recuperación](https://www.rosario3.com/-economia-negocios-agro-/consumo-supermercados-y-mayoristas-volvieron-a-caer-y-los-shoppings-mostraron-una-recuperacion-20261228-0068.html). December 28, 2026.",
+      "Elonce (2026). [Supermercados y mayoristas: las ventas cayeron 2,2% y 4,9% y el empleo, 3,5% y 5,5%](https://www.elonce.com/economia/supermercados-y-mayoristas-las-ventas-cayeron-2-2-y-4-9-y-el-empleo-3-5-y-5-5.htm). December 28, 2026.",
+      "Hoy Día Córdoba (2026). [Ventas en supermercados: subieron 0,6% en octubre pero caen 2,2%](https://hoydia.com.ar/economia/ventas-supermercados-indec/). December 28, 2026.",
+      "El Litoral (2026). Datos de septiembre de 2026 de las encuestas de supermercados, mayoristas y centros de compras. December 27, 2026.",
+      "Methodological note: this article presents a descriptive analysis of official statistics. Annual and cumulative changes correspond to sales at constant prices; monthly changes, to seasonally adjusted series. Figures were taken from press coverage of INDEC's reports and verified in at least two outlets. Means of payment shares refer to transactions; category shares, to sales or turnover."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "int261228cuba",
   "section": "intl",
   "date": "2026-12-28",
