@@ -1202,6 +1202,547 @@
   }
  },
  {
+  "id": "int261225",
+  "section": "intl",
+  "date": "2026-12-25",
+  "min": 6,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Brasil",
+   "eyebrow": "BRASIL / INTERNACIONAL / 25.12.2026",
+   "title": "Inflación en Brasil: el cierre de 2026 por encima de la meta prolonga el crédito caro",
+   "summary": "La previa de diciembre ubicó la inflación brasileña en 5,08% anual, la tasa Selic seguirá alta por más tiempo y el principal socio comercial de la Argentina entra en 2027 con una demanda más moderada.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El Índice Nacional de Precios al Consumidor Amplio 15 (IPCA-15), la previa de la inflación oficial de Brasil, subió 0,67% en diciembre de 2026 y acumuló 5,08% en doce meses, por encima del techo de 4,5% del régimen de metas y en su nivel más alto desde septiembre de 2025 (IBGE). El Banco Central do Brasil mantuvo la tasa Selic en 13,75% el 9 de diciembre, por segunda reunión consecutiva, y el mercado no espera que llegue a 13% antes de fines de 2027. Para la Argentina, que exportó US$1.117 millones a Brasil en noviembre, el dato anticipa un año de demanda brasileña más lenta, un real más débil y financiamiento caro del lado del comprador.",
+       "**Palabras clave:** Brasil, inflación, tasa Selic, política monetaria, comercio bilateral, exportaciones argentinas."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "5,08%",
+        "Inflación en doce meses (IPCA-15), diciembre"
+       ],
+       [
+        "13,75%",
+        "Tasa Selic"
+       ],
+       [
+        "US$1.117 M",
+        "Exportaciones argentinas a Brasil, noviembre"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente de la inflación brasileña"
+    ],
+    [
+     "ex",
+     "TABLA 1. INFLACIÓN EN BRASIL"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Valor"
+      ],
+      "rows": [
+       [
+        "IPCA-15 de diciembre de 2026, variación mensual",
+        "0,67% (esperado: 0,66%)"
+       ],
+       [
+        "IPCA-15 de noviembre de 2026, variación mensual",
+        "0,22%"
+       ],
+       [
+        "Variación en doce meses",
+        "5,08% (4,64% en noviembre)"
+       ],
+       [
+        "Meta de inflación",
+        "3%, con tolerancia de ±1,5 puntos (techo: 4,5%)"
+       ],
+       [
+        "Expectativa del mercado (Focus) para 2026",
+        "5,20%"
+       ],
+       [
+        "Expectativa del mercado (Focus) para 2027",
+        "5,38%"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "El dato de diciembre estuvo en línea con lo esperado por el mercado, pero confirma que Brasil cerrará 2026 con una inflación por encima del rango de tolerancia de su régimen de metas."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. INFLACIÓN DE BRASIL, % ANUAL, FRENTE A LA META"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261225-1-es.png",
+      "alt": "Barras: Meta 3,00%; Techo de la meta 4,50%; Nov. 2026 4,64%; Dic. 2026 5,08%; 2027 (proyección Focus) 5,38%."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: IBGE (IPCA-15, 23 de diciembre de 2026) y Banco Central do Brasil (Informe Focus). El valor de 2027 es una proyección del mercado, no un dato observado."
+    ],
+    [
+     "h",
+     "2. Análisis: qué empujó los precios"
+    ],
+    [
+     "p",
+     "El rubro alimentos y bebidas subió 1,34% en el mes y fue el de mayor impacto; dentro de él, la alimentación en el hogar aumentó 1,43%, con fuertes subas en tomate (16,52%), cebolla (15,76%), papa (11,81%) y carnes (2,47%). Transporte subió 0,78%, impulsado por los pasajes aéreos (12,47%), y vivienda aumentó 0,65%, con la energía eléctrica residencial en 1,39%. Los tres grupos explicaron alrededor del 82% del resultado mensual."
+    ],
+    [
+     "p",
+     "La composición importa para la política monetaria: buena parte de la suba proviene de alimentos frescos y de factores estacionales, pero el registro anual por encima de la meta erosiona la credibilidad del ancla y sostiene expectativas elevadas para 2027."
+    ],
+    [
+     "h",
+     "3. Política monetaria: la Selic, alta por más tiempo"
+    ],
+    [
+     "ex",
+     "TABLA 2. INDICADORES DE POLÍTICA MONETARIA"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Valor"
+      ],
+      "rows": [
+       [
+        "Tasa Selic",
+        "13,75% (sin cambios el 9 de diciembre, segunda pausa consecutiva)"
+       ],
+       [
+        "Trayectoria reciente",
+        "15% entre junio de 2025 y marzo de 2026; cinco recortes hasta septiembre"
+       ],
+       [
+        "Proyección del Copom para la inflación de 2027",
+        "5,1% (antes: 4,7%)"
+       ],
+       [
+        "Selic esperada a fines de 2027 (Focus)",
+        "13%"
+       ],
+       [
+        "Tasa de la Reserva Federal de EE.UU.",
+        "4,00%-4,25%"
+       ],
+       [
+        "Diferencial Selic - Fed (techo)",
+        "9,5 puntos porcentuales"
+       ],
+       [
+        "Tasa real ex post",
+        "cerca de 8,2% (cálculo propio: (1,1375 / 1,0508) − 1)"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "El Comité de Política Monetaria (Copom) describió el momento como \"un escenario desafiante para la política monetaria\" y pidió \"serenidad y cautela\", sin dar indicaciones sobre sus próximos pasos. Con una tasa real cercana a 8%, el costo del crédito en Brasil seguirá limitando el consumo y la inversión durante buena parte de 2027."
+    ],
+    [
+     "h",
+     "4. Contexto regional: el canal argentino"
+    ],
+    [
+     "p",
+     "Brasil es el principal destino de las manufacturas argentinas y el primer origen de sus importaciones. En noviembre de 2026:"
+    ],
+    [
+     "p",
+     "• La Argentina exportó a Brasil US$1.117 millones e importó US$1.302 millones, con un déficit bilateral de US$185 millones (INDEC). Brasil representó alrededor del 12% de las exportaciones totales del mes (cálculo propio sobre US$9.202 millones)."
+    ],
+    [
+     "p",
+     "• Las exportaciones de vehículos de carga cayeron 33,3% interanual y las de automóviles, 46,0% (Abeceb). El trigo compensó parcialmente, con una suba de 81,9%."
+    ],
+    [
+     "p",
+     "• En el acumulado de enero a noviembre, las exportaciones a Brasil crecieron 3,6% y las importaciones cayeron 15,7%, con un déficit de US$2.115 millones, frente a US$5.227 millones un año antes (Abeceb)."
+    ],
+    [
+     "p",
+     "El tipo de cambio agrega otro factor: el dólar cotizó a R$5,65 el 23 de diciembre, 6,8% por encima de un año atrás (Dow Jones, vía Infobae). Un real más débil reduce el poder de compra de los importadores brasileños frente a los productos argentinos valuados en dólares."
+    ],
+    [
+     "h",
+     "5. Perspectivas"
+    ],
+    [
+     "p",
+     "Los datos observados muestran una inflación que cerró 2026 por encima de la meta y una autoridad monetaria que pausó los recortes. Las proyecciones, que no constituyen datos observados, anticipan una inflación de 5,38% en 2027 y una Selic de 13% a fin de ese año. En ese escenario, el crecimiento brasileño sería moderado y la demanda de bienes durables, como vehículos, la más afectada por el costo del crédito. El IPCA de diciembre, que el IBGE publicará en enero, y la primera reunión del Copom de 2027 serán las próximas referencias."
+    ],
+    [
+     "h",
+     "6. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 3. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Área",
+       "Implicancia"
+      ],
+      "rows": [
+       [
+        "Exportadores a Brasil",
+        "Demanda más lenta en 2027; conviene revisar volúmenes y escenarios."
+       ],
+       [
+        "Automotriz y autopartes",
+        "El canal más expuesto: el crédito caro frena la venta de durables en Brasil."
+       ],
+       [
+        "Precios y márgenes",
+        "Un real más débil encarece los productos argentinos; revisar listas en reales."
+       ],
+       [
+        "Cobranzas",
+        "Los clientes brasileños enfrentan financiamiento caro: atención a plazos y garantías."
+       ],
+       [
+        "Agroindustria",
+        "El trigo y los alimentos mantienen demanda, con menor sensibilidad a la tasa."
+       ],
+       [
+        "Importadores",
+        "Un real débil abarata insumos brasileños en dólares."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "7. Conclusiones"
+    ],
+    [
+     "p",
+     "La inflación brasileña cierra 2026 fuera del rango de la meta y extiende un ciclo de tasas altas que ya se refleja en el comercio bilateral, sobre todo en el sector automotor. Para las empresas argentinas, 2027 será un año en el que la competitividad en Brasil dependerá más del precio, del financiamiento y de la gestión del tipo de cambio que del tamaño del mercado."
+    ],
+    [
+     "quote",
+     "En el principal socio comercial, la prudencia monetaria se convierte en un dato central de la planificación."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "IBGE (2026). [Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15)](https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html). Diciembre de 2026.",
+      "InfoMoney / Reuters (2026). [IPCA-15: prévia da inflação sobe 0,67% em dezembro e avança 5,08% em 2026](https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/). 23 de diciembre.",
+      "Banco Central do Brasil (2026). Comunicado del Copom, 9 de diciembre; Informe Focus. Vía [The Rio Times](https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026).",
+      "INDEC (2026). [Intercambio comercial argentino, noviembre de 2026](https://www.indec.gob.ar/ftp/ica_digital/ica_d_12_264501AB5F85/). Vía [Infobae](https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/).",
+      "Abeceb (2026). Comercio bilateral Argentina-Brasil, noviembre de 2026. Vía [Pregón](https://www.pregon.com.ar/nota/-76002/2026/12/el-deficit-comercial-con-brasil-volvio-a-ampliarse-en-noviembre-y-corto-doce-meses-de-mejoras).",
+      "Infobae / Dow Jones (2026). [Dólar en Brasil: cotización de cierre del 23 de diciembre](https://www.infobae.com/noticias/2026/12/23/precio-del-dolar-hoy-en-brasil-cotizacion-de-cierre-del-23-de-diciembre/).",
+      "Nota metodológica: datos oficiales preliminares, sujetos a revisión. El IPCA-15 es una previa del IPCA oficial. La tasa real y la participación de Brasil en las exportaciones son cálculos propios. Las cifras de 2027 son proyecciones del mercado."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Brazil",
+   "eyebrow": "BRAZIL / INTERNATIONAL / 12.25.2026",
+   "title": "Inflation in Brazil: closing 2026 above target prolongs expensive credit",
+   "summary": "December's preview put Brazilian inflation at 5.08% a year, the Selic rate will stay high for longer and Argentina's main trading partner enters 2027 with more moderate demand.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "The Extended National Consumer Price Index 15 (IPCA-15), the preview of Brazil's official inflation, rose 0.67% in December 2026 and accumulated 5.08% in twelve months, above the 4.5% upper limit of the target regime and at its highest level since September 2025 (IBGE). The Central Bank of Brazil held the Selic rate at 13.75% on December 9, for the second consecutive meeting, and the market does not expect it to reach 13% before the end of 2027. For Argentina, which exported US$1,117 million to Brazil in November, the data anticipate a year of slower Brazilian demand, a weaker real and expensive financing on the buyer's side.",
+       "**Keywords:** Brazil, inflation, Selic rate, monetary policy, bilateral trade, Argentine exports."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "5.08%",
+        "Twelve-month inflation (IPCA-15), December"
+       ],
+       [
+        "13.75%",
+        "Selic rate"
+       ],
+       [
+        "US$1,117 M",
+        "Argentine exports to Brazil, November"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution of Brazilian inflation"
+    ],
+    [
+     "ex",
+     "TABLE 1. INFLATION IN BRAZIL"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Value"
+      ],
+      "rows": [
+       [
+        "IPCA-15 December 2026, monthly change",
+        "0.67% (expected: 0.66%)"
+       ],
+       [
+        "IPCA-15 November 2026, monthly change",
+        "0.22%"
+       ],
+       [
+        "Twelve-month change",
+        "5.08% (4.64% in November)"
+       ],
+       [
+        "Inflation target",
+        "3%, with a tolerance of ±1.5 points (upper limit: 4.5%)"
+       ],
+       [
+        "Market expectation (Focus) for 2026",
+        "5.20%"
+       ],
+       [
+        "Market expectation (Focus) for 2027",
+        "5.38%"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "December's figure was in line with market expectations, but confirms that Brazil will close 2026 with inflation above the tolerance range of its target regime."
+    ],
+    [
+     "ex",
+     "CHART 1. INFLATION IN BRAZIL, ANNUAL %, AGAINST THE TARGET"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261225-1-en.png",
+      "alt": "Bars: Target 3.00%; Upper limit 4.50%; Nov. 2026 4.64%; Dec. 2026 5.08%; 2027 (Focus projection) 5.38%."
+     }
+    ],
+    [
+     "cap",
+     "Source: IBGE (IPCA-15, December 23, 2026) and Central Bank of Brazil (Focus Report). The 2027 value is a market projection, not an observed figure."
+    ],
+    [
+     "h",
+     "2. Analysis: what pushed prices up"
+    ],
+    [
+     "p",
+     "Food and beverages rose 1.34% in the month and had the largest impact; within it, food at home increased 1.43%, with sharp rises in tomatoes (16.52%), onions (15.76%), potatoes (11.81%) and meat (2.47%). Transport rose 0.78%, driven by airfares (12.47%), and housing increased 0.65%, with residential electricity at 1.39%. The three groups explained around 82% of the monthly result."
+    ],
+    [
+     "p",
+     "The composition matters for monetary policy: much of the rise comes from fresh food and seasonal factors, but an annual reading above target erodes the credibility of the anchor and sustains high expectations for 2027."
+    ],
+    [
+     "h",
+     "3. Monetary policy: the Selic, high for longer"
+    ],
+    [
+     "ex",
+     "TABLE 2. MONETARY POLICY INDICATORS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Selic rate",
+        "13.75% (unchanged on December 9, second consecutive pause)"
+       ],
+       [
+        "Recent path",
+        "15% between June 2025 and March 2026; five cuts until September"
+       ],
+       [
+        "Copom projection for 2027 inflation",
+        "5.1% (previously: 4.7%)"
+       ],
+       [
+        "Selic expected at the end of 2027 (Focus)",
+        "13%"
+       ],
+       [
+        "US Federal Reserve rate",
+        "4.00%-4.25%"
+       ],
+       [
+        "Selic - Fed differential (upper bound)",
+        "9.5 percentage points"
+       ],
+       [
+        "Ex post real rate",
+        "close to 8.2% (own calculation: (1.1375 / 1.0508) − 1)"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "The Monetary Policy Committee (Copom) described the moment as \"a challenging scenario for monetary policy\" and called for \"serenity and caution\", giving no indication of its next steps. With a real rate of close to 8%, the cost of credit in Brazil will continue to limit consumption and investment for much of 2027."
+    ],
+    [
+     "h",
+     "4. Regional context: the Argentine channel"
+    ],
+    [
+     "p",
+     "Brazil is the main destination for Argentine manufactures and the leading origin of its imports. In November 2026:"
+    ],
+    [
+     "p",
+     "• Argentina exported US$1,117 million to Brazil and imported US$1,302 million, with a bilateral deficit of US$185 million (INDEC). Brazil accounted for around 12% of total exports in the month (own calculation on US$9,202 million)."
+    ],
+    [
+     "p",
+     "• Exports of cargo vehicles fell 33.3% year on year and those of cars 46.0% (Abeceb). Wheat partly offset this, with a rise of 81.9%."
+    ],
+    [
+     "p",
+     "• In the January-November cumulative figure, exports to Brazil grew 3.6% and imports fell 15.7%, with a deficit of US$2,115 million, against US$5,227 million a year earlier (Abeceb)."
+    ],
+    [
+     "p",
+     "The exchange rate adds another factor: the dollar traded at R$5.65 on December 23, 6.8% above a year ago (Dow Jones, via Infobae). A weaker real reduces the purchasing power of Brazilian importers for Argentine products priced in dollars."
+    ],
+    [
+     "h",
+     "5. Outlook"
+    ],
+    [
+     "p",
+     "The observed data show inflation that closed 2026 above target and a monetary authority that paused its cuts. The projections, which are not observed data, anticipate inflation of 5.38% in 2027 and a Selic of 13% at the end of that year. In that scenario, Brazilian growth would be moderate and demand for durable goods, such as vehicles, the most affected by the cost of credit. December's IPCA, which IBGE will publish in January, and the Copom's first meeting of 2027 will be the next references."
+    ],
+    [
+     "h",
+     "6. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 3. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Area",
+       "Implication"
+      ],
+      "rows": [
+       [
+        "Exporters to Brazil",
+        "Slower demand in 2027; it is advisable to review volumes and scenarios."
+       ],
+       [
+        "Cars and auto parts",
+        "The most exposed channel: expensive credit slows sales of durables in Brazil."
+       ],
+       [
+        "Prices and margins",
+        "A weaker real makes Argentine products more expensive; review price lists in reais."
+       ],
+       [
+        "Collections",
+        "Brazilian customers face expensive financing: watch payment terms and guarantees."
+       ],
+       [
+        "Agribusiness",
+        "Wheat and food maintain demand, with less sensitivity to the rate."
+       ],
+       [
+        "Importers",
+        "A weak real makes Brazilian inputs cheaper in dollars."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "7. Conclusions"
+    ],
+    [
+     "p",
+     "Brazilian inflation closes 2026 outside the target range and extends a cycle of high rates that is already reflected in bilateral trade, especially in the car sector. For Argentine companies, 2027 will be a year in which competitiveness in Brazil will depend more on price, financing and exchange rate management than on market size."
+    ],
+    [
+     "quote",
+     "In the main trading partner, monetary prudence becomes a central planning input."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "IBGE (2026). [Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15)](https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9260-indice-nacional-de-precos-ao-consumidor-amplo-15.html). December 2026.",
+      "InfoMoney / Reuters (2026). [IPCA-15: prévia da inflação sobe 0,67% em dezembro e avança 5,08% em 2026](https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/). December 23.",
+      "Banco Central do Brasil (2026). Copom statement, December 9; Focus Report. Via [The Rio Times](https://www.riotimesonline.com/brazil-holds-selic-rate-13-75-december-2026).",
+      "INDEC (2026). [Intercambio comercial argentino, noviembre de 2026](https://www.indec.gob.ar/ftp/ica_digital/ica_d_12_264501AB5F85/). Via [Infobae](https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares/).",
+      "Abeceb (2026). Comercio bilateral Argentina-Brasil, November 2026. Via [Pregón](https://www.pregon.com.ar/nota/-76002/2026/12/el-deficit-comercial-con-brasil-volvio-a-ampliarse-en-noviembre-y-corto-doce-meses-de-mejoras).",
+      "Infobae / Dow Jones (2026). [Dólar en Brasil: cotización de cierre del 23 de diciembre](https://www.infobae.com/noticias/2026/12/23/precio-del-dolar-hoy-en-brasil-cotizacion-de-cierre-del-23-de-diciembre/).",
+      "Methodological note: preliminary official data, subject to revision. The IPCA-15 is a preview of the official IPCA. The real rate and Brazil's share of exports are own calculations. The 2027 figures are market projections."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261224",
   "section": "ar",
   "date": "2026-12-24",
