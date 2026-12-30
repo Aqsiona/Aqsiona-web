@@ -1202,6 +1202,569 @@
   }
  },
  {
+  "id": "int261224",
+  "section": "intl",
+  "date": "2026-12-24",
+  "min": 6,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Commodities",
+   "eyebrow": "ORO / INTERNACIONAL / 24.12.2026",
+   "title": "Oro: del récord de enero al peor año desde 2013",
+   "summary": "La suba de tasas en EE.UU. y el dólar firme borraron un tercio del valor del metal, y el récord exportador minero argentino de 2026 entra en 2027 sin el viento a favor del precio.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El oro cerró el 23 de diciembre de 2026 cerca de US$3.600 por onza y acumula una caída superior al 15% en el año, la mayor desde 2013, alrededor de 35% por debajo del récord alcanzado en enero. La baja se explica por un rendimiento del bono del Tesoro de EE.UU. a 10 años por encima de 5%, un dólar global firme y la expectativa de nuevas subas de la Reserva Federal. En la Argentina, el oro aportó US$4.767 millones de exportaciones entre enero y noviembre, el 59% del total minero, en un año récord que se apoyó en precios que ya no rigen.",
+       "**Palabras clave:** oro, commodities, tasas de interés, exportaciones mineras, Argentina, América Latina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "US$3.599,5",
+        "Oro por onza, cierre del 23 de diciembre"
+       ],
+       [
+        "−35%",
+        "Distancia al récord de enero"
+       ],
+       [
+        "59%",
+        "Participación del oro en las exportaciones mineras argentinas"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente del precio del oro"
+    ],
+    [
+     "ex",
+     "TABLA 1. PRECIO DEL ORO Y DE LA PLATA"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Valor"
+      ],
+      "rows": [
+       [
+        "Cierre spot, 23 de diciembre de 2026",
+        "US$3.599,5 por onza (−0,19% diario; tercera baja consecutiva)"
+       ],
+       [
+        "Variación en 2026",
+        "más de −15%, la mayor caída anual desde 2013"
+       ],
+       [
+        "Récord de enero de 2026",
+        "cerca de US$5.595 por onza"
+       ],
+       [
+        "Distancia al récord",
+        "alrededor de −35%"
+       ],
+       [
+        "Precio promedio del tercer trimestre",
+        "US$4.262 por onza"
+       ],
+       [
+        "Plata, cierre del 23 de diciembre",
+        "US$41,97 por onza"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "El metal había cerrado 2025 con una suba de 67% en el precio de referencia LBMA, según el World Gold Council. La reversión de 2026 es, por lo tanto, la corrección de un movimiento extraordinario previo, más que un colapso aislado."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. PRECIO DEL ORO, US$ POR ONZA"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261224-1-es.png",
+      "alt": "Barras: Récord de enero de 2026 5.595; Promedio del 3.er trimestre 4.262; Cierre del 23 de diciembre 3.600."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Reuters (récord de enero y cierre del 23 de diciembre) y World Gold Council (promedio del tercer trimestre). Valores aproximados."
+    ],
+    [
+     "h",
+     "2. Análisis: por qué cae el oro"
+    ],
+    [
+     "p",
+     "El oro no paga interés. Su atractivo relativo depende, en buena medida, del rendimiento real que ofrecen los activos alternativos y del valor del dólar, la moneda en la que cotiza. En diciembre, ambos factores jugaron en contra:"
+    ],
+    [
+     "p",
+     "• El rendimiento del bono del Tesoro de EE.UU. a 10 años se ubicó en 5,02% el 23 de diciembre."
+    ],
+    [
+     "p",
+     "• El índice del dólar (DXY) subió a 106,35."
+    ],
+    [
+     "p",
+     "• Según CME FedWatch, el mercado asignaba el 22 de diciembre una probabilidad de 85% a una suba de 25 puntos básicos de la Reserva Federal en enero y de 60% a otra en marzo."
+    ],
+    [
+     "p",
+     "• La inflación PCE de noviembre, publicada el 23 de diciembre, fue de 3,8% interanual, por encima del 3,7% esperado; la núcleo se mantuvo en 3,4%."
+    ],
+    [
+     "p",
+     "La demanda estructural no desapareció. Los bancos centrales compraron 321 toneladas netas en el tercer trimestre, 42% más que un año antes, y las tenencias de los fondos cotizados (ETF) alcanzaron un récord de 4.256 toneladas (World Gold Council). Esa demanda moderó la caída, pero no alcanzó a compensar el efecto de las tasas."
+    ],
+    [
+     "h",
+     "3. Contexto regional: el oro en las exportaciones de América Latina"
+    ],
+    [
+     "ex",
+     "TABLA 2. EXPORTACIONES MINERAS DE LA ARGENTINA, ENERO-NOVIEMBRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Producto",
+       "Millones de US$",
+       "Participación",
+       "Variación interanual"
+      ],
+      "rows": [
+       [
+        "Oro",
+        "4.767",
+        "59%",
+        "+28,8%"
+       ],
+       [
+        "Litio",
+        "2.051",
+        "25,4%",
+        "+155,9%"
+       ],
+       [
+        "Plata",
+        "922",
+        "11%",
+        "+33,7%"
+       ],
+       [
+        "Total minero",
+        "8.089",
+        "100%",
+        "+48,5%"
+       ]
+      ],
+      "bold": [
+       3
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Secretaría de Minería de la Nación, sobre datos de Aduana."
+    ],
+    [
+     "p",
+     "La producción aurífera se concentra territorialmente. Entre enero y julio, Santa Cruz generó el 39,6% de las exportaciones mineras del país, con el oro como 84,5% de sus ventas externas del sector, seguida por San Juan, con el 21,5%."
+    ],
+    [
+     "p",
+     "En la región, el fenómeno se repite a mayor escala: en Perú, las exportaciones de oro sumaron US$27.062 millones entre enero y octubre, 46,6% más que en igual período de 2025 (SNMPE). Los números de 2026 reflejan, en ambos casos, los precios altos de la primera mitad del año."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "**Datos observados:** el precio actual (US$3.600) se ubica 15,5% por debajo del promedio del tercer trimestre (US$4.262). Este cálculo es propio de Aqsiona."
+    ],
+    [
+     "p",
+     "**Implicancia:** si el precio se mantuviera en el nivel actual, las exportaciones de oro de 2027 tendrían un valor menor que el de 2026 aun con el mismo volumen físico."
+    ],
+    [
+     "p",
+     "**Escenarios, no pronósticos:** el World Gold Council plantea para 2027 tres escenarios condicionales: una baja adicional de 10% a 15% si las tasas permanecen altas; una oscilación de alrededor de 5% en un escenario neutral, y una suba de 10% a 20% si la Reserva Federal flexibiliza su política o se corrige la renta variable tecnológica. TD Securities ubica un soporte de largo plazo en US$3.200-3.300, aunque no es su escenario base."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 3. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancia",
+       "Qué conviene hacer"
+      ],
+      "rows": [
+       [
+        "Proveedores mineros",
+        "Las operadoras de oro pueden revisar presupuestos y contratos con un precio más bajo",
+        "Revisar precios, plazos de cobro y cláusulas de ajuste de los contratos de 2027"
+       ],
+       [
+        "Economías regionales",
+        "Santa Cruz y San Juan reciben menos divisas con igual volumen",
+        "Planificar la demanda local con escenarios de precio prudentes"
+       ],
+       [
+        "Financiamiento",
+        "Con el bono de EE.UU. por encima de 5%, el crédito en dólares sigue caro",
+        "Priorizar financiamiento en plazos cortos o con tasa fija"
+       ],
+       [
+        "Diversificación",
+        "El litio (+155,9%) compensa parcialmente la menor contribución del oro",
+        "Explorar cadenas de valor de minerales con demanda en crecimiento"
+       ],
+       [
+        "Inversiones",
+        "La volatilidad del precio aumenta el riesgo de proyectos atados al oro",
+        "Evaluar proyectos bajo los escenarios bajista, neutral y alcista"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "El oro cerrará 2026 con su peor desempeño anual desde 2013, presionado por tasas estadounidenses por encima de 5% y un dólar firme. La Argentina y Perú registraron exportaciones récord de oro, pero sobre precios que ya no están vigentes. Para 2027, el resultado del sector dependerá menos del viento del precio y más de la productividad, la gestión de costos y la diversificación de su cartera."
+    ],
+    [
+     "quote",
+     "El récord exportador de 2026 ya está en los libros; el de 2027 habrá que construirlo con eficiencia, no con precio."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "Reuters (2026). [Gold falls as yields climb on rate-hike bets](https://www.brecorder.com/news/40454677/gold-falls-as-yields-climb-on-rate-hike-bets). 22 de diciembre de 2026 (vía Business Recorder).",
+      "The Rio Times (2026). [Gold slips 0.19% to US$3,600 as US yields top 5%](https://www.riotimesonline.com/gold-silver-precious-metals-wednesday-december-23-2026/). 23 de diciembre de 2026.",
+      "World Gold Council (2026). [Gold Demand Trends Q3 2026](https://www.gold.org/download/file/21329/GDT_Q3_2026_Press_Release.pdf).",
+      "World Gold Council (2026). Escenarios para 2027, citados en [The Nation](https://www.nationthailand.com/business/40074491) y [CoinTurk](https://en.coin-turk.com/gold-falls-14yuzde-in-2026-after-67yuzde-rally-in-2025-world-gold-council-reports/).",
+      "Secretaría de Minería de la Nación (2026). Exportaciones mineras de Argentina. Diciembre de 2026, citado en [Mi Periódico](https://www.miperiodico.com.ar/2026/12/20/exportaciones-mineras-argentinas-record-2026/).",
+      "Secretaría de Minería de la Nación (2026). Origen provincial de las exportaciones mineras, enero-julio, citado en [La Opinión Austral](https://laopinionaustral.com.ar/politica-y-economia/exportaciones-mineras-argentinas-2026-santa-cruz-encabeza-el-ranking-con-el-39-del-total-nacional-709637.html).",
+      "SNMPE (2026). Exportaciones mineras del Perú, enero-octubre de 2026, citado en [Energiminas](https://energiminas.com/2026/12/16/exportaciones-mineras-crecieron-42-7-de-enero-a-octubre/).",
+      "Nota metodológica: precios de mercado de cierre y datos oficiales preliminares, sujetos a revisión. Las fuentes de mercado difieren levemente en el nivel del récord de enero (entre US$5.400 y US$5.595 por onza) y en la caída anual (entre 14% y 17%); se usaron las cifras de Reuters. La variación frente al promedio del tercer trimestre es un cálculo propio."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Commodities",
+   "eyebrow": "GOLD / INTERNATIONAL / 12.24.2026",
+   "title": "Gold: from January's record to its worst year since 2013",
+   "summary": "Rising US rates and a firm dollar wiped out a third of the metal's value, and Argentina's record 2026 mining exports enter 2027 without the price tailwind.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "Gold closed on December 23, 2026 near US$3,600 an ounce and has fallen more than 15% in the year, the largest drop since 2013, around 35% below the record reached in January. The fall is explained by a 10-year US Treasury yield above 5%, a firm global dollar and the expectation of further Federal Reserve hikes. In Argentina, gold contributed US$4,767 million in exports between January and November, 59% of the mining total, in a record year that rested on prices that no longer apply.",
+       "**Keywords:** gold, commodities, interest rates, mining exports, Argentina, Latin America."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "US$3,599.5",
+        "Gold per ounce, December 23 close"
+       ],
+       [
+        "−35%",
+        "Distance from the January record"
+       ],
+       [
+        "59%",
+        "Gold's share of Argentine mining exports"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution of the gold price"
+    ],
+    [
+     "ex",
+     "TABLE 1. GOLD AND SILVER PRICES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Value"
+      ],
+      "rows": [
+       [
+        "Spot close, December 23, 2026",
+        "US$3,599.5 an ounce (−0.19% on the day; third consecutive fall)"
+       ],
+       [
+        "Change in 2026",
+        "more than −15%, the largest annual fall since 2013"
+       ],
+       [
+        "January 2026 record",
+        "close to US$5,595 an ounce"
+       ],
+       [
+        "Distance from the record",
+        "around −35%"
+       ],
+       [
+        "Third-quarter average price",
+        "US$4,262 an ounce"
+       ],
+       [
+        "Silver, December 23 close",
+        "US$41.97 an ounce"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "p",
+     "The metal had closed 2025 with a 67% rise in the LBMA reference price, according to the World Gold Council. The 2026 reversal is therefore the correction of an extraordinary previous move, rather than an isolated collapse."
+    ],
+    [
+     "ex",
+     "CHART 1. GOLD PRICE, US$ AN OUNCE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261224-1-en.png",
+      "alt": "Bars: January 2026 record 5,595; Q3 average 4,262; December 23 close 3,600."
+     }
+    ],
+    [
+     "cap",
+     "Source: Reuters (January record and December 23 close) and World Gold Council (third-quarter average). Approximate values."
+    ],
+    [
+     "h",
+     "2. Analysis: why gold is falling"
+    ],
+    [
+     "p",
+     "Gold pays no interest. Its relative appeal depends largely on the real yield offered by alternative assets and on the value of the dollar, the currency in which it is quoted. In December, both factors worked against it:"
+    ],
+    [
+     "p",
+     "• The 10-year US Treasury yield stood at 5.02% on December 23."
+    ],
+    [
+     "p",
+     "• The dollar index (DXY) rose to 106.35."
+    ],
+    [
+     "p",
+     "• According to CME FedWatch, on December 22 the market assigned an 85% probability to a 25 basis point Federal Reserve hike in January and 60% to another in March."
+    ],
+    [
+     "p",
+     "• November PCE inflation, published on December 23, was 3.8% year on year, above the 3.7% expected; core inflation stood at 3.4%."
+    ],
+    [
+     "p",
+     "Structural demand did not disappear. Central banks bought a net 321 tonnes in the third quarter, 42% more than a year earlier, and holdings of exchange-traded funds (ETFs) reached a record 4,256 tonnes (World Gold Council). That demand moderated the fall, but was not enough to offset the effect of rates."
+    ],
+    [
+     "h",
+     "3. Regional context: gold in Latin American exports"
+    ],
+    [
+     "ex",
+     "TABLE 2. ARGENTINE MINING EXPORTS, JANUARY-NOVEMBER 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Product",
+       "US$ million",
+       "Share",
+       "Annual change"
+      ],
+      "rows": [
+       [
+        "Gold",
+        "4,767",
+        "59%",
+        "+28.8%"
+       ],
+       [
+        "Lithium",
+        "2,051",
+        "25.4%",
+        "+155.9%"
+       ],
+       [
+        "Silver",
+        "922",
+        "11%",
+        "+33.7%"
+       ],
+       [
+        "Mining total",
+        "8,089",
+        "100%",
+        "+48.5%"
+       ]
+      ],
+      "bold": [
+       3
+      ],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: National Mining Secretariat, based on Customs data."
+    ],
+    [
+     "p",
+     "Gold production is geographically concentrated. Between January and July, Santa Cruz generated 39.6% of the country's mining exports, with gold accounting for 84.5% of its external sales in the sector, followed by San Juan with 21.5%."
+    ],
+    [
+     "p",
+     "In the region, the phenomenon is repeated on a larger scale: in Peru, gold exports totaled US$27,062 million between January and October, 46.6% more than in the same period of 2025 (SNMPE). In both cases, the 2026 figures reflect the high prices of the first half of the year."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "**Observed data:** the current price (US$3,600) is 15.5% below the third-quarter average (US$4,262). This is Aqsiona's own calculation."
+    ],
+    [
+     "p",
+     "**Implication:** if the price stayed at its current level, 2027 gold exports would be worth less than those of 2026 even with the same physical volume."
+    ],
+    [
+     "p",
+     "**Scenarios, not forecasts:** the World Gold Council sets out three conditional scenarios for 2027: a further fall of 10% to 15% if rates remain high; a swing of around 5% in a neutral scenario; and a rise of 10% to 20% if the Federal Reserve eases policy or technology equities correct. TD Securities places long-term support at US$3,200-3,300, although this is not its base scenario."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 3. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Implication",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "Mining suppliers",
+        "Gold operators may review budgets and contracts at a lower price",
+        "Review prices, payment terms and adjustment clauses in 2027 contracts"
+       ],
+       [
+        "Regional economies",
+        "Santa Cruz and San Juan receive less foreign currency for the same volume",
+        "Plan local demand with prudent price scenarios"
+       ],
+       [
+        "Financing",
+        "With the US bond above 5%, dollar credit remains expensive",
+        "Prioritize short-term or fixed-rate financing"
+       ],
+       [
+        "Diversification",
+        "Lithium (+155.9%) partly offsets gold's smaller contribution",
+        "Explore value chains for minerals with growing demand"
+       ],
+       [
+        "Investment",
+        "Price volatility raises the risk of projects tied to gold",
+        "Assess projects under bearish, neutral and bullish scenarios"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "Gold will close 2026 with its worst annual performance since 2013, under pressure from US rates above 5% and a firm dollar. Argentina and Peru recorded record gold exports, but on prices that no longer apply. For 2027, the sector's results will depend less on price tailwinds and more on productivity, cost management and the diversification of its portfolio."
+    ],
+    [
+     "quote",
+     "The 2026 export record is already on the books; 2027's will have to be built with efficiency, not price."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "Reuters (2026). [Gold falls as yields climb on rate-hike bets](https://www.brecorder.com/news/40454677/gold-falls-as-yields-climb-on-rate-hike-bets). December 22, 2026 (via Business Recorder).",
+      "The Rio Times (2026). [Gold slips 0.19% to US$3,600 as US yields top 5%](https://www.riotimesonline.com/gold-silver-precious-metals-wednesday-december-23-2026/). December 23, 2026.",
+      "World Gold Council (2026). [Gold Demand Trends Q3 2026](https://www.gold.org/download/file/21329/GDT_Q3_2026_Press_Release.pdf).",
+      "World Gold Council (2026). Scenarios for 2027, cited in [The Nation](https://www.nationthailand.com/business/40074491) and [CoinTurk](https://en.coin-turk.com/gold-falls-14yuzde-in-2026-after-67yuzde-rally-in-2025-world-gold-council-reports/).",
+      "Secretaría de Minería de la Nación (2026). Exportaciones mineras de Argentina. December 2026, cited in [Mi Periódico](https://www.miperiodico.com.ar/2026/12/20/exportaciones-mineras-argentinas-record-2026/).",
+      "Secretaría de Minería de la Nación (2026). Origen provincial de las exportaciones mineras, enero-julio, cited in [La Opinión Austral](https://laopinionaustral.com.ar/politica-y-economia/exportaciones-mineras-argentinas-2026-santa-cruz-encabeza-el-ranking-con-el-39-del-total-nacional-709637.html).",
+      "SNMPE (2026). Exportaciones mineras del Perú, enero-octubre de 2026, cited in [Energiminas](https://energiminas.com/2026/12/16/exportaciones-mineras-crecieron-42-7-de-enero-a-octubre/).",
+      "Methodological note: closing market prices and preliminary official data, subject to revision. Market sources differ slightly on the level of the January record (between US$5,400 and US$5,595 an ounce) and on the annual fall (between 14% and 17%); Reuters figures were used. The change against the third-quarter average is an own calculation."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261223",
   "section": "ar",
   "date": "2026-12-23",
