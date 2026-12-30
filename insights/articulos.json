@@ -1202,6 +1202,483 @@
   }
  },
  {
+  "id": "int261228",
+  "section": "intl",
+  "date": "2026-12-28",
+  "min": 7,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Minería",
+   "eyebrow": "COBRE / INTERNACIONAL / 28.12.2026",
+   "title": "Cobre: cierre de Los Bronces, stock mínimo en China y un arancel de EE.UU. por definirse",
+   "summary": "El precio cae 18% desde el pico de octubre, pero la oferta física se achica y la decisión arancelaria de Washington ordena el mercado de 2027. Qué significa para las empresas argentinas y para los proyectos de cobre del RIGI.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El 26 de diciembre, un tribunal ambiental de Chile extendió hasta el 15 de enero el cierre de Los Bronces, la mina de Anglo American que produjo 164.600 toneladas de cobre en 2025, tras descargas en un río que abastece de agua a parte de Santiago (Reuters). En China, los inventarios físicos relevados por Shanghai Metals Market (SMM) cayeron por debajo de 50.000 toneladas y la prima de los certificados de Yangshan subió a un récord de US$525 por tonelada. El contraste está en EE.UU., donde el stock en depósitos de COMEX y LME superó el millón de toneladas por las compras anticipadas a un arancel de 15% sobre el cobre refinado que podría regir desde el 1 de enero de 2027 y que la Casa Blanca todavía no confirmó. En Londres, el cobre contado cerró el 23 de diciembre en US$11.843 por tonelada, 18,5% debajo del promedio de octubre. Para la Argentina, el mercado combina costos volátiles para la industria usuaria de cobre con una cartera de proyectos aprobados en el RIGI por US$19.694 millones.",
+       "**Palabras clave:** cobre, Chile, China, aranceles, minería, RIGI."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "US$11.843",
+        "Cobre contado en la LME por tonelada, 23 de diciembre"
+       ],
+       [
+        "−18,5%",
+        "Frente al promedio de octubre"
+       ],
+       [
+        "US$19.694 M",
+        "Proyectos de cobre aprobados en el RIGI"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente del mercado del cobre"
+    ],
+    [
+     "ex",
+     "TABLA 1. INDICADORES DEL MERCADO DEL COBRE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Dato",
+       "Fuente"
+      ],
+      "rows": [
+       [
+        "LME contado, 23 de diciembre de 2026",
+        "US$11.843 por tonelada",
+        "LME, vía Westmetall"
+       ],
+       [
+        "LME contado, 10 de diciembre de 2026",
+        "US$12.270 por tonelada",
+        "LME, vía Westmetall"
+       ],
+       [
+        "Promedio de octubre de 2026 (máximo mensual del año)",
+        "US$14.532 por tonelada",
+        "LME, vía Westmetall"
+       ],
+       [
+        "Variación del 23 de diciembre frente al promedio de octubre",
+        "−18,5%",
+        "Cálculo propio"
+       ],
+       [
+        "Promedio de 2026 al 22 de diciembre",
+        "US$13.417 (+35,6% frente a 2025)",
+        "ICAA, vía Benzinga"
+       ],
+       [
+        "Stock en depósitos de la LME, 23 de diciembre",
+        "349.800 toneladas",
+        "LME, vía Westmetall"
+       ],
+       [
+        "Cobre en Shanghai, sesión nocturna del 25-26 de diciembre",
+        "93.590 yuanes por tonelada (+1,68%)",
+        "SMM"
+       ],
+       [
+        "Inventarios físicos en China, 24 de diciembre",
+        "Menos de 50.000 toneladas (−24.200 en la semana)",
+        "SMM"
+       ],
+       [
+        "Prima de certificados en Yangshan, 25 de diciembre",
+        "US$525 por tonelada (récord)",
+        "SMM"
+       ],
+       [
+        "COMEX, semana al 25 de diciembre",
+        "US$5,455 por libra (+1,34%)",
+        "CME, vía CommodityTrader"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. COBRE EN LA LME: PROMEDIO MENSUAL DE 2026 (US$ POR TONELADA)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261228-1-es.png",
+      "alt": "Barras: Ene 13.089; Feb 12.968; Mar 12.499; Abr 12.891; May 13.507; Jun 13.574; Jul 13.525; Ago 14.353; Sep 14.483; Oct 14.532; Nov 13.166; Dic 11.993."
+     }
+    ],
+    [
+     "cap",
+     "Diciembre, hasta el día 23. Fuente: London Metal Exchange, precio contado, vía Westmetall."
+    ],
+    [
+     "h",
+     "2. Análisis: un mercado partido en dos"
+    ],
+    [
+     "p",
+     "El cobre cierra el año con una paradoja. El precio de referencia de Londres retrocedió desde los máximos de septiembre y octubre, cuando los futuros de Nueva York tocaron un récord de US$6,89 por libra, y en diciembre promedia cerca de US$12.000 por tonelada. Sin embargo, los indicadores de disponibilidad física muestran escasez."
+    ],
+    [
+     "p",
+     "La explicación es geográfica. Desde 2025, la amenaza de un arancel de EE.UU. sobre el cobre refinado llevó a importadores y operadores a trasladar metal a depósitos estadounidenses. Según Reuters, a fines de noviembre el stock conjunto de COMEX y de los depósitos de la LME en EE.UU. superó por primera vez el millón de toneladas. Ese metal está fuera del alcance práctico de los compradores asiáticos y europeos mientras no se defina la política arancelaria."
+    ],
+    [
+     "p",
+     "China, el mayor consumidor mundial, opera con inventarios mínimos. El relevamiento físico de SMM mostró menos de 50.000 toneladas en las principales regiones el 24 de diciembre, y la prima de importación en Yangshan, que se paga por encima del precio de la LME, alcanzó US$525 por tonelada. Una prima de ese tamaño indica que el comprador chino paga cada vez más por recibir metal de inmediato."
+    ],
+    [
+     "h",
+     "3. Contexto: el shock de oferta en Chile y el vínculo con la Argentina"
+    ],
+    [
+     "p",
+     "Chile es el principal productor mundial de cobre. El cierre de Los Bronces fue ordenado por el regulador ambiental tras descargas en un río que abastece a parte de Santiago; el gobierno chileno presentó además una denuncia penal contra ejecutivos de Anglo American. La empresa atribuyó las descargas a nevadas récord y al deshielo posterior, y anunció que evaluará el impacto sobre producción y costos \"a su debido tiempo\" (Reuters). Con 164.600 toneladas producidas en 2025, cada mes de cierre resta oferta en un mercado físico ya ajustado."
+    ],
+    [
+     "p",
+     "Para la Argentina, el cobre dejó de ser una promesa lejana. Según el Ministerio de Economía, el RIGI ya aprobó cuatro proyectos de cobre por US$19.694 millones y 53.591 empleos estimados: Vicuña (San Juan; BHP y Lundin Mining) por US$9.737 millones, Agua Rica (Catamarca; Glencore) por US$6.394 millones, Los Azules (San Juan; McEwen Copper) por US$2.672 millones y PSJ Cobre Mendocino (Mendoza) por US$891 millones. A ellos se suman El Pachón (San Juan; Glencore), en evaluación, y Taca Taca (Salta; First Quantum), que pidió ingresar el 23 de diciembre por US$5.600 millones (La Nación, 24 de diciembre)."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "Los datos observados son tres: un precio 18,5% debajo del promedio de octubre, inventarios chinos en mínimos y una mina relevante de Chile cerrada al menos hasta el 15 de enero. La variable que puede cambiar el cuadro en los próximos días es la decisión de EE.UU. sobre el arancel de 15% al cobre refinado, previsto en la proclama de 2025 para el 1 de enero de 2027 y de 30% desde 2028, que al 27 de diciembre no había sido confirmada."
+    ],
+    [
+     "p",
+     "A partir de esos datos, Aqsiona identifica dos escenarios (inferencia propia, no proyección oficial). Si el arancel se aplica, el stock acumulado en EE.UU. seguiría retenido allí y la escasez fuera de ese país podría sostener primas altas. Si se posterga o se descarta, parte de ese metal podría volver al mercado internacional y presionar los precios a la baja. Las proyecciones de bancos para 2027 reflejan esa incertidumbre: van de US$11.750 (J.P. Morgan) a US$15.400 por tonelada (Goldman Sachs), según la prensa especializada."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Sector o tipo de empresa",
+       "Efecto esperado",
+       "Qué conviene hacer"
+      ],
+      "rows": [
+       [
+        "Industria eléctrica, cables y equipos",
+        "Costos de insumos con alta volatilidad en enero",
+        "Revisar cláusulas de ajuste y cubrir compras relevantes"
+       ],
+       [
+        "Construcción e instalaciones",
+        "Presupuestos expuestos al precio del cobre",
+        "Fijar precios de materiales antes de cerrar contratos"
+       ],
+       [
+        "Proveedores de servicios mineros",
+        "Más demanda por remediación en Chile y obras en San Juan",
+        "Preparar oferta para Vicuña y proyectos del RIGI"
+       ],
+       [
+        "Proyectos de cobre en el RIGI",
+        "El financiamiento depende del precio de largo plazo, no del diario",
+        "Seguir la curva de futuros y los acuerdos de compra"
+       ],
+       [
+        "Exportadores a EE.UU. con contenido de cobre",
+        "Los semielaborados ya pagan aranceles de hasta 50%",
+        "Verificar la clasificación arancelaria de cada producto"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "El cobre termina 2026 con un precio en baja y una oferta física cada vez más escasa fuera de EE.UU. El cierre de Los Bronces y los inventarios mínimos de China muestran que el mercado depende de pocos puntos de oferta, mientras la decisión arancelaria de Washington define dónde estará disponible el metal en 2027. Para la Argentina, que tiene en marcha la mayor cartera de proyectos de cobre de su historia, la volatilidad de corto plazo importa menos que la tendencia de largo plazo."
+    ],
+    [
+     "quote",
+     "En 2027, la geografía del stock pesará tanto como el precio."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "Reuters (2026). [Chilean court orders extension of shutdown at Anglo American's copper mine](https://finance.yahoo.com/markets/commodities/articles/chilean-court-orders-extension-shutdown-003816866.html). 26 de diciembre de 2026.",
+      "London Metal Exchange (2026). [Copper cash settlement y stocks, vía Westmetall](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash).",
+      "Shanghai Metals Market (2026). [Primas, inventarios y precios del cobre, vía Mining SEE](https://www.miningsee.eu/shanghai-copper-climbs-in-late-holiday-trading-as-prompt-supply-tightens/). 26 de diciembre de 2026.",
+      "Ministerio de Economía (2026). [Proyectos de cobre en el RIGI, vía La Nación](https://www.lanacion.com.ar/economia/el-cobre-gana-peso-en-el-rigi-ya-son-seis-los-proyectos-que-pidieron-ingresar-nid24122026/). 24 de diciembre de 2026.",
+      "Benzinga (2026). [Copper prices face a 2027 tariff test as million-ton US stockpile starves China](https://www.benzinga.com/markets/commodities/26/12/64442635/copper-prices-face-a-2027-tariff-test-as-million-ton-us-stockpile-starves-china). 27 de diciembre de 2026.",
+      "Skillings Mining Review (2026). [White House copper tariff decision stalls](https://www.skillings.net/white-house-copper-tariff-decision-stalls-copper-miners-slide/). Actualizado el 11 de diciembre de 2026.",
+      "Nota metodológica: precios y stocks preliminares, sujetos a revisión. La variación frente a octubre y el promedio mensual de diciembre son cálculos propios sobre precios de la LME. Los escenarios de la sección 4 son inferencias de Aqsiona, no proyecciones oficiales."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Mining",
+   "eyebrow": "COPPER / INTERNATIONAL / 12.28.2026",
+   "title": "Copper: Los Bronces closure, minimal stocks in China and a US tariff yet to be decided",
+   "summary": "The price is down 18% from its October peak, but physical supply is shrinking and Washington's tariff decision will shape the 2027 market. What it means for Argentine companies and for the RIGI's copper projects.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "On December 26, a Chilean environmental court extended until January 15 the closure of Los Bronces, the Anglo American mine that produced 164,600 tonnes of copper in 2025, after discharges into a river that supplies water to part of Santiago (Reuters). In China, physical inventories surveyed by Shanghai Metals Market (SMM) fell below 50,000 tonnes and the premium on Yangshan certificates rose to a record US$525 a tonne. The contrast is in the US, where stock in COMEX and LME warehouses passed one million tonnes due to purchases ahead of a 15% tariff on refined copper that could apply from January 1, 2027 and that the White House has not yet confirmed. In London, cash copper closed on December 23 at US$11,843 a tonne, 18.5% below the October average. For Argentina, the market combines volatile costs for copper-using industry with a portfolio of projects approved under the RIGI worth US$19,694 million.",
+       "**Keywords:** copper, Chile, China, tariffs, mining, RIGI."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "US$11,843",
+        "LME cash copper per tonne, December 23"
+       ],
+       [
+        "−18.5%",
+        "Against the October average"
+       ],
+       [
+        "US$19,694 M",
+        "Copper projects approved under the RIGI"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution of the copper market"
+    ],
+    [
+     "ex",
+     "TABLE 1. COPPER MARKET INDICATORS"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Figure",
+       "Source"
+      ],
+      "rows": [
+       [
+        "LME cash, December 23, 2026",
+        "US$11,843 a tonne",
+        "LME, via Westmetall"
+       ],
+       [
+        "LME cash, December 10, 2026",
+        "US$12,270 a tonne",
+        "LME, via Westmetall"
+       ],
+       [
+        "October 2026 average (highest month of the year)",
+        "US$14,532 a tonne",
+        "LME, via Westmetall"
+       ],
+       [
+        "Change on December 23 against the October average",
+        "−18.5%",
+        "Own calculation"
+       ],
+       [
+        "2026 average to December 22",
+        "US$13,417 (+35.6% against 2025)",
+        "ICAA, via Benzinga"
+       ],
+       [
+        "Stock in LME warehouses, December 23",
+        "349,800 tonnes",
+        "LME, via Westmetall"
+       ],
+       [
+        "Copper in Shanghai, night session of December 25-26",
+        "93,590 yuan a tonne (+1.68%)",
+        "SMM"
+       ],
+       [
+        "Physical inventories in China, December 24",
+        "Less than 50,000 tonnes (−24,200 in the week)",
+        "SMM"
+       ],
+       [
+        "Yangshan certificate premium, December 25",
+        "US$525 a tonne (record)",
+        "SMM"
+       ],
+       [
+        "COMEX, week to December 25",
+        "US$5.455 a pound (+1.34%)",
+        "CME, via CommodityTrader"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "ex",
+     "CHART 1. COPPER ON THE LME: MONTHLY AVERAGE IN 2026 (US$ A TONNE)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261228-1-en.png",
+      "alt": "Bars: Jan 13,089; Feb 12,968; Mar 12,499; Apr 12,891; May 13,507; Jun 13,574; Jul 13,525; Aug 14,353; Sep 14,483; Oct 14,532; Nov 13,166; Dec 11,993."
+     }
+    ],
+    [
+     "cap",
+     "December to the 23rd. Source: London Metal Exchange, cash price, via Westmetall."
+    ],
+    [
+     "h",
+     "2. Analysis: a market split in two"
+    ],
+    [
+     "p",
+     "Copper closes the year with a paradox. London's reference price has fallen from the highs of September and October, when New York futures touched a record US$6.89 a pound, and in December averages close to US$12,000 a tonne. However, indicators of physical availability show scarcity."
+    ],
+    [
+     "p",
+     "The explanation is geographical. Since 2025, the threat of a US tariff on refined copper has led importers and traders to move metal to US warehouses. According to Reuters, at the end of November the combined stock of COMEX and of LME warehouses in the US passed one million tonnes for the first time. That metal is out of practical reach for Asian and European buyers until tariff policy is defined."
+    ],
+    [
+     "p",
+     "China, the world's largest consumer, is operating with minimal inventories. SMM's physical survey showed less than 50,000 tonnes in the main regions on December 24, and the Yangshan import premium, paid on top of the LME price, reached US$525 a tonne. A premium of that size indicates that Chinese buyers are paying more and more to receive metal immediately."
+    ],
+    [
+     "h",
+     "3. Context: the supply shock in Chile and the link with Argentina"
+    ],
+    [
+     "p",
+     "Chile is the world's leading copper producer. The closure of Los Bronces was ordered by the environmental regulator after discharges into a river that supplies part of Santiago; the Chilean government also filed a criminal complaint against Anglo American executives. The company attributed the discharges to record snowfall and the subsequent thaw, and said it will assess the impact on production and costs \"in due course\" (Reuters). With 164,600 tonnes produced in 2025, each month of closure takes supply out of an already tight physical market."
+    ],
+    [
+     "p",
+     "For Argentina, copper is no longer a distant promise. According to the Ministry of Economy, the RIGI has already approved four copper projects worth US$19,694 million and an estimated 53,591 jobs: Vicuña (San Juan; BHP and Lundin Mining) for US$9,737 million, Agua Rica (Catamarca; Glencore) for US$6,394 million, Los Azules (San Juan; McEwen Copper) for US$2,672 million and PSJ Cobre Mendocino (Mendoza) for US$891 million. They are joined by El Pachón (San Juan; Glencore), under evaluation, and Taca Taca (Salta; First Quantum), which applied on December 23 for US$5,600 million (La Nación, December 24)."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "There are three observed facts: a price 18.5% below the October average, Chinese inventories at minimum levels and a major Chilean mine closed at least until January 15. The variable that could change the picture in the coming days is the US decision on the tariff on refined copper, set in the 2025 proclamation at 15% from January 1, 2027 and 30% from 2028, which had not been confirmed as of December 27."
+    ],
+    [
+     "p",
+     "From these facts, Aqsiona identifies two scenarios (own inference, not an official projection). If the tariff is applied, the stock accumulated in the US would remain held there and scarcity outside that country could sustain high premiums. If it is postponed or dropped, part of that metal could return to the international market and push prices down. Bank projections for 2027 reflect that uncertainty: they range from US$11,750 (J.P. Morgan) to US$15,400 a tonne (Goldman Sachs), according to the specialized press."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 2. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Sector or type of company",
+       "Expected effect",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "Electrical industry, cables and equipment",
+        "Input costs with high volatility in January",
+        "Review adjustment clauses and hedge significant purchases"
+       ],
+       [
+        "Construction and installations",
+        "Budgets exposed to the copper price",
+        "Fix material prices before closing contracts"
+       ],
+       [
+        "Mining service suppliers",
+        "More demand from remediation in Chile and works in San Juan",
+        "Prepare offers for Vicuña and RIGI projects"
+       ],
+       [
+        "Copper projects in the RIGI",
+        "Financing depends on the long-term price, not the daily one",
+        "Follow the futures curve and offtake agreements"
+       ],
+       [
+        "Exporters to the US of products containing copper",
+        "Semi-finished products already pay tariffs of up to 50%",
+        "Check the tariff classification of each product"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "Copper ends 2026 with a falling price and a physical supply that is increasingly scarce outside the US. The closure of Los Bronces and China's minimal inventories show that the market depends on few points of supply, while Washington's tariff decision will define where the metal is available in 2027. For Argentina, which has under way the largest portfolio of copper projects in its history, short-term volatility matters less than the long-term trend."
+    ],
+    [
+     "quote",
+     "In 2027, the geography of stock will weigh as much as the price."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "Reuters (2026). [Chilean court orders extension of shutdown at Anglo American's copper mine](https://finance.yahoo.com/markets/commodities/articles/chilean-court-orders-extension-shutdown-003816866.html). December 26, 2026.",
+      "London Metal Exchange (2026). [Copper cash settlement y stocks, vía Westmetall](https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash).",
+      "Shanghai Metals Market (2026). [Primas, inventarios y precios del cobre, vía Mining SEE](https://www.miningsee.eu/shanghai-copper-climbs-in-late-holiday-trading-as-prompt-supply-tightens/). December 26, 2026.",
+      "Ministerio de Economía (2026). [Proyectos de cobre en el RIGI, vía La Nación](https://www.lanacion.com.ar/economia/el-cobre-gana-peso-en-el-rigi-ya-son-seis-los-proyectos-que-pidieron-ingresar-nid24122026/). December 24, 2026.",
+      "Benzinga (2026). [Copper prices face a 2027 tariff test as million-ton US stockpile starves China](https://www.benzinga.com/markets/commodities/26/12/64442635/copper-prices-face-a-2027-tariff-test-as-million-ton-us-stockpile-starves-china). December 27, 2026.",
+      "Skillings Mining Review (2026). [White House copper tariff decision stalls](https://www.skillings.net/white-house-copper-tariff-decision-stalls-copper-miners-slide/). Updated December 11, 2026.",
+      "Methodological note: preliminary prices and stocks, subject to revision. The change against October and the December monthly average are own calculations based on LME prices. The scenarios in section 4 are Aqsiona's inferences, not official projections."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261227",
   "section": "ar",
   "date": "2026-12-27",
