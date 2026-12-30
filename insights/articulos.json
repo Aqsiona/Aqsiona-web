@@ -1202,6 +1202,455 @@
   }
  },
  {
+  "id": "arg261225",
+  "section": "ar",
+  "date": "2026-12-25",
+  "min": 4,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Consumo",
+   "eyebrow": "CONFIANZA / ARGENTINA / 25.12.2026",
+   "title": "Confianza del consumidor: un repunte de fin de año que no alcanza a todos",
+   "summary": "El Índice de Confianza del Consumidor de diciembre de 2026, por ingreso y por región, y sus implicancias para el consumo.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El Índice de Confianza del Consumidor (ICC), que elabora el Centro de Investigación en Finanzas de la Universidad Torcuato Di Tella (UTDT), se ubicó en 42,95 puntos en diciembre de 2026. El valor implica una suba de 4,79% frente a noviembre (40,99 puntos) y una caída de 5,70% respecto de diciembre de 2025. La mejora mensual se concentró en los hogares de mayores ingresos (+10,46%) y en el Gran Buenos Aires (+9,68%), mientras que los hogares de menores ingresos (−2,62%) y el interior del país (−1,93%) registraron retrocesos. La intención de compra de bienes durables e inmuebles fue el único componente con mejora interanual (+6,94%).",
+       "**Palabras clave:** confianza del consumidor, expectativas, consumo, distribución, bienes durables, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "42,95 puntos",
+        "Índice de Confianza del Consumidor"
+       ],
+       [
+        "+4,79%",
+        "Variación mensual"
+       ],
+       [
+        "−5,70%",
+        "Variación interanual"
+       ],
+       [
+        "−9,35%",
+        "Distancia al máximo de enero de 2025"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente"
+    ],
+    [
+     "ex",
+     "TABLA 1. ÍNDICE DE CONFIANZA DEL CONSUMIDOR POR COMPONENTE, DICIEMBRE DE 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Componente",
+       "Variación mensual",
+       "Variación interanual"
+      ],
+      "rows": [
+       [
+        "Situación personal",
+        "+5,99%",
+        "−11,65%"
+       ],
+       [
+        "Situación macroeconómica",
+        "+3,27%",
+        "−8,48%"
+       ],
+       [
+        "Bienes durables e inmuebles",
+        "+5,55%",
+        "+6,94%"
+       ],
+       [
+        "Condiciones presentes",
+        "+5,85%",
+        "+1,09%"
+       ],
+       [
+        "Expectativas futuras",
+        "+4,04%",
+        "−10,09%"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de UTDT."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. ÍNDICE DE CONFIANZA DEL CONSUMIDOR EN PERSPECTIVA"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261225-1-es.png",
+      "alt": "Barras: Ene. 2024 35,60; Ene. 2025 47,38; Dic. 2025 45,55; Nov. 2026 40,99; Dic. 2026 42,95."
+     }
+    ],
+    [
+     "cap",
+     "En puntos. Fuente: Aqsiona sobre la base de UTDT. Los valores de enero de 2024 (35,60) y diciembre de 2025 (45,55) son cálculos propios a partir de las variaciones informadas."
+    ],
+    [
+     "h",
+     "2. Análisis: una mejora concentrada"
+    ],
+    [
+     "p",
+     "**2.1. Por nivel de ingreso.** En los hogares de ingresos altos el índice subió 10,46% en el mes, hasta 44,76 puntos, con alzas superiores al 10% en los tres componentes. En los de ingresos bajos cayó 2,62%, a 40,65 puntos, por el deterioro de la percepción macroeconómica (−4,6%) y de la intención de compra de durables e inmuebles (−3,2%). La brecha entre ambos grupos llegó a 4,11 puntos. En la comparación interanual, los dos grupos cerraron el año con caídas cercanas al 6%."
+    ],
+    [
+     "p",
+     "**2.2. Por región.** El Gran Buenos Aires subió 9,68% (40,05 puntos) y la Ciudad de Buenos Aires 5,19% (45,66 puntos). El interior del país, en cambio, retrocedió 1,93% en el mes y 1,86% en el año, aunque mantiene el nivel más alto de las tres regiones (46,60 puntos)."
+    ],
+    [
+     "ex",
+     "GRÁFICO 2. VARIACIÓN MENSUAL DEL ICC POR REGIÓN"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261225-2-es.png",
+      "alt": "Barras: Gran Buenos Aires +9,68%; Ciudad de Buenos Aires +5,19%; Interior del país −1,93%."
+     }
+    ],
+    [
+     "cap",
+     "En porcentaje. Fuente: Aqsiona sobre la base de UTDT."
+    ],
+    [
+     "p",
+     "**2.3. Expectativas.** Las expectativas macroeconómicas de corto plazo subieron 6,8% en el mes, pero se ubican 21,7% por debajo de un año atrás. Las de largo plazo mejoraron 1,1% mensual y 2,6% interanual. Las expectativas personales para los próximos doce meses están 13,2% por debajo de diciembre de 2025."
+    ],
+    [
+     "h",
+     "3. Contexto"
+    ],
+    [
+     "p",
+     "El ICC se ubica 20,66% por encima del piso de enero de 2024, pero 9,35% por debajo del máximo de enero de 2025 (47,38 puntos). El repunte de diciembre llega después de que el INDEC informara una caída interanual de 1,8% de la actividad económica en octubre, y en un contexto de ingresos de los hogares que, en el tercer trimestre, crecieron por debajo de la inflación."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "La mejora de fin de año puede reflejar en parte factores estacionales, como el cobro del medio aguinaldo y las compras de las fiestas. Su continuidad en 2027 dependerá de la evolución de los ingresos reales y de que las expectativas de corto plazo, todavía deprimidas en la comparación interanual, se consoliden."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Bienes durables",
+        "Única intención de compra con mejora interanual (+6,94%): señal favorable para electrodomésticos, automotores y construcción."
+       ],
+       [
+        "Consumo masivo",
+        "Menor confianza en los hogares de ingresos bajos: margen acotado para trasladar aumentos y posible sustitución hacia marcas más económicas."
+       ],
+       [
+        "Segmentación",
+        "La demanda de los segmentos de ingresos altos se sostiene mejor que la del promedio."
+       ],
+       [
+        "Economías regionales",
+        "El interior muestra una dinámica más débil que el área metropolitana."
+       ],
+       [
+        "Planificación",
+        "Tomar el repunte de diciembre con cautela al proyectar las ventas del primer trimestre de 2027."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "El ICC de diciembre de 2026 muestra una mejora del ánimo de los consumidores, pero concentrada en los hogares de mayores ingresos y en el Gran Buenos Aires, y todavía insuficiente para revertir el saldo negativo del año."
+    ],
+    [
+     "p",
+     "La intención de compra de bienes durables es la señal más positiva del informe, mientras que las expectativas de corto plazo siguen lejos de los niveles de un año atrás."
+    ],
+    [
+     "quote",
+     "La confianza se recupera, pero no para todos."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "Universidad Torcuato Di Tella, Centro de Investigación en Finanzas (2026). Índice de Confianza del Consumidor. Diciembre de 2026. Difundido el 22 de diciembre de 2026.",
+      "INDEC (2026). Estimador mensual de actividad económica. Octubre de 2026.",
+      "Perfil (2026). [La confianza del consumidor subió 4,8% en diciembre, pero cerró 2026 por debajo del año pasado](https://www.perfil.com/economia/la-confianza-del-consumidor-subio-48-en-diciembre-pero-cerro-2026-por-debajo-del-ano-pasado-aHlUH9o17uG4). 22 de diciembre de 2026.",
+      "Ámbito (2026). [La confianza del consumidor repuntó en diciembre, pero cerró 2026 con una caída del 5,7%](https://www.ambito.com/la-confianza-del-consumidor-repunto-diciembre-pero-cerro-2026-una-caida-del-57-n6358550). 22 de diciembre de 2026.",
+      "Nota metodológica: el artículo presenta un análisis descriptivo del ICC de la UTDT, relevado entre el 9 y el 16 de diciembre de 2026. Las cifras se tomaron de la difusión del informe en la prensa y se verificaron en dos medios. La UTDT usa el nivel educativo de los encuestados como aproximación del nivel de ingreso. Los valores de enero de 2024 y diciembre de 2025 son cálculos propios a partir de las variaciones informadas."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Consumption",
+   "eyebrow": "CONFIDENCE / ARGENTINA / 12.25.2026",
+   "title": "Consumer confidence: a year-end rebound that does not reach everyone",
+   "summary": "The December 2026 Consumer Confidence Index, by income and by region, and its implications for consumption.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "The Consumer Confidence Index (ICC), produced by the Center for Research in Finance at Universidad Torcuato Di Tella (UTDT), stood at 42.95 points in December 2026. The reading implies a rise of 4.79% from November (40.99 points) and a fall of 5.70% from December 2025. The monthly improvement was concentrated in higher-income households (+10.46%) and in Greater Buenos Aires (+9.68%), while lower-income households (−2.62%) and the rest of the country (−1.93%) recorded declines. The intention to buy durable goods and real estate was the only component with an annual improvement (+6.94%).",
+       "**Keywords:** consumer confidence, expectations, consumption, distribution, durable goods, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "42.95 points",
+        "Consumer Confidence Index"
+       ],
+       [
+        "+4.79%",
+        "Monthly change"
+       ],
+       [
+        "−5.70%",
+        "Annual change"
+       ],
+       [
+        "−9.35%",
+        "Distance from the January 2025 high"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution"
+    ],
+    [
+     "ex",
+     "TABLE 1. CONSUMER CONFIDENCE INDEX BY COMPONENT, DECEMBER 2026"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Component",
+       "Monthly change",
+       "Annual change"
+      ],
+      "rows": [
+       [
+        "Personal situation",
+        "+5.99%",
+        "−11.65%"
+       ],
+       [
+        "Macroeconomic situation",
+        "+3.27%",
+        "−8.48%"
+       ],
+       [
+        "Durable goods and real estate",
+        "+5.55%",
+        "+6.94%"
+       ],
+       [
+        "Present conditions",
+        "+5.85%",
+        "+1.09%"
+       ],
+       [
+        "Future expectations",
+        "+4.04%",
+        "−10.09%"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on UTDT."
+    ],
+    [
+     "ex",
+     "CHART 1. CONSUMER CONFIDENCE INDEX IN PERSPECTIVE"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261225-1-en.png",
+      "alt": "Bars: Jan. 2024 35.60; Jan. 2025 47.38; Dec. 2025 45.55; Nov. 2026 40.99; Dec. 2026 42.95."
+     }
+    ],
+    [
+     "cap",
+     "In points. Source: Aqsiona based on UTDT. The values for January 2024 (35.60) and December 2025 (45.55) are own calculations from the reported changes."
+    ],
+    [
+     "h",
+     "2. Analysis: a concentrated improvement"
+    ],
+    [
+     "p",
+     "**2.1. By income level.** Among high-income households the index rose 10.46% in the month, to 44.76 points, with increases above 10% in all three components. Among low-income households it fell 2.62%, to 40.65 points, due to a worse perception of the macroeconomy (−4.6%) and a weaker intention to buy durables and real estate (−3.2%). The gap between the two groups reached 4.11 points. In the annual comparison, both groups ended the year with falls of close to 6%."
+    ],
+    [
+     "p",
+     "**2.2. By region.** Greater Buenos Aires rose 9.68% (40.05 points) and the City of Buenos Aires 5.19% (45.66 points). The rest of the country, by contrast, fell 1.93% in the month and 1.86% in the year, although it retains the highest level of the three regions (46.60 points)."
+    ],
+    [
+     "ex",
+     "CHART 2. MONTHLY CHANGE IN THE ICC BY REGION"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261225-2-en.png",
+      "alt": "Bars: Greater Buenos Aires +9.68%; City of Buenos Aires +5.19%; Rest of the country −1.93%."
+     }
+    ],
+    [
+     "cap",
+     "In percent. Source: Aqsiona based on UTDT."
+    ],
+    [
+     "p",
+     "**2.3. Expectations.** Short-term macroeconomic expectations rose 6.8% in the month, but stand 21.7% below a year ago. Long-term expectations improved 1.1% in the month and 2.6% in the year. Personal expectations for the next twelve months are 13.2% below December 2025."
+    ],
+    [
+     "h",
+     "3. Context"
+    ],
+    [
+     "p",
+     "The ICC stands 20.66% above the January 2024 low, but 9.35% below the January 2025 high (47.38 points). December's rebound comes after INDEC reported an annual fall of 1.8% in economic activity in October, and in a context of household income that, in the third quarter, grew less than inflation."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "The year-end improvement may partly reflect seasonal factors, such as payment of the half-year bonus and holiday shopping. Its continuity in 2027 will depend on the evolution of real income and on short-term expectations, still depressed in the annual comparison, taking hold."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 2. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Durable goods",
+        "The only purchase intention with an annual improvement (+6.94%): a favorable sign for appliances, cars and construction."
+       ],
+       [
+        "Mass consumption",
+        "Lower confidence in low-income households: limited room to pass on increases and possible substitution towards cheaper brands."
+       ],
+       [
+        "Segmentation",
+        "Demand from high-income segments holds up better than the average."
+       ],
+       [
+        "Regional economies",
+        "The rest of the country shows weaker momentum than the metropolitan area."
+       ],
+       [
+        "Planning",
+        "Treat December's rebound with caution when projecting sales for the first quarter of 2027."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "The December 2026 ICC shows an improvement in consumer mood, but one concentrated in higher-income households and in Greater Buenos Aires, and still insufficient to reverse the year's negative balance."
+    ],
+    [
+     "p",
+     "The intention to buy durable goods is the most positive sign in the report, while short-term expectations remain far from the levels of a year ago."
+    ],
+    [
+     "quote",
+     "Confidence is recovering, but not for everyone."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "Universidad Torcuato Di Tella, Centro de Investigación en Finanzas (2026). Índice de Confianza del Consumidor. December 2026. Released on December 22, 2026.",
+      "INDEC (2026). Estimador mensual de actividad económica. October 2026.",
+      "Perfil (2026). [La confianza del consumidor subió 4,8% en diciembre, pero cerró 2026 por debajo del año pasado](https://www.perfil.com/economia/la-confianza-del-consumidor-subio-48-en-diciembre-pero-cerro-2026-por-debajo-del-ano-pasado-aHlUH9o17uG4). December 22, 2026.",
+      "Ámbito (2026). [La confianza del consumidor repuntó en diciembre, pero cerró 2026 con una caída del 5,7%](https://www.ambito.com/la-confianza-del-consumidor-repunto-diciembre-pero-cerro-2026-una-caida-del-57-n6358550). December 22, 2026.",
+      "Methodological note: this article presents a descriptive analysis of UTDT's ICC, surveyed between December 9 and 16, 2026. Figures were taken from press coverage of the report and verified in two media outlets. UTDT uses respondents' level of education as a proxy for income level. The values for January 2024 and December 2025 are own calculations from the reported changes."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "int261225",
   "section": "intl",
   "date": "2026-12-25",
