@@ -1202,6 +1202,423 @@
   }
  },
  {
+  "id": "int261226",
+  "section": "intl",
+  "date": "2026-12-26",
+  "min": 5,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Comercio internacional",
+   "eyebrow": "COMERCIO / INTERNACIONAL / 26.12.2026",
+   "title": "Tregua comercial entre EE.UU. y China: alivio arancelario y nueva competencia por la soja",
+   "summary": "La prórroga hasta julio de 2027 reduce el riesgo de una escalada arancelaria, pero devuelve a EE.UU. una porción relevante del mercado chino de soja.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "El 23 de diciembre de 2026, el secretario del Tesoro de EE.UU., Scott Bessent, anunció que EE.UU. y China prorrogaron por seis meses, hasta el 10 de julio de 2027, el Acuerdo de Busan, la tregua comercial firmada en octubre de 2025. El acuerdo mantiene suspendidos los aranceles recíprocos más altos y los controles chinos a la exportación de tierras raras, y conserva el compromiso de China de comprar al menos 25 millones de toneladas anuales de soja estadounidense entre 2026 y 2028. Los datos de aduana de China muestran el efecto: en noviembre, EE.UU. explicó el 28,2% de las importaciones chinas de soja, contra 0% un año antes. Para la Argentina, cuyas exportaciones a China cayeron 26,7% interanual en noviembre, el acuerdo implica más competencia en su principal mercado agroexportador de Asia.",
+       "**Palabras clave:** comercio internacional, aranceles, China, soja, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "10 de julio de 2027",
+        "Nuevo vencimiento de la tregua"
+       ],
+       [
+        "28,2%",
+        "Participación de EE.UU. en la soja importada por China, noviembre"
+       ],
+       [
+        "−26,7%",
+        "Exportaciones argentinas a China, noviembre, interanual"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente"
+    ],
+    [
+     "ex",
+     "TABLA 1. LA TREGUA Y EL COMERCIO DE SOJA"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "Dato",
+       "Fuente"
+      ],
+      "rows": [
+       [
+        "Vigencia de la tregua",
+        "Hasta el 10 de julio de 2027 (antes: 10 de enero)",
+        "Tesoro de EE.UU."
+       ],
+       [
+        "Compromiso chino de compra de soja de EE.UU.",
+        "Al menos 25 millones de toneladas por año (2026-2028)",
+        "Reuters"
+       ],
+       [
+        "Importaciones de soja de China, noviembre",
+        "6,1 millones de t (−24,8% interanual)",
+        "Aduanas de China"
+       ],
+       [
+        "Participación de EE.UU.",
+        "28,2% (2,4% en octubre; 0% en noviembre de 2025)",
+        "Aduanas de China"
+       ],
+       [
+        "Participación de Brasil",
+        "62,1% (90,3% en octubre)",
+        "Aduanas de China"
+       ],
+       [
+        "Exportaciones argentinas a China, noviembre",
+        "US$980 millones (−26,7% interanual)",
+        "INDEC"
+       ],
+       [
+        "Saldo comercial con China, enero-noviembre",
+        "−US$6.965 millones",
+        "INDEC"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. ORIGEN DE LA SOJA IMPORTADA POR CHINA (PARTICIPACIÓN, %)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261226-1-es.png",
+      "alt": "Barras agrupadas: Brasil, Octubre 2026 90,3, Noviembre 2026 62,1; EE.UU., Octubre 2026 2,4, Noviembre 2026 28,2; Otros, Octubre 2026 7,3, Noviembre 2026 9,7."
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Administración General de Aduanas de China, citada por UkrAgroConsult (21/12/2026). \"Otros\" se calcula por diferencia."
+    ],
+    [
+     "h",
+     "2. Análisis: una tregua que ordena, pero no resuelve"
+    ],
+    [
+     "p",
+     "La prórroga evita que el 10 de enero vuelvan a regir aranceles que, antes del acuerdo de 2025, superaban el 100% en ambas direcciones. En los mercados, el anuncio coincidió con una mejora del apetito por riesgo: el 24 de diciembre, el índice dólar retrocedía levemente, hasta cerca de 106,3, y las bolsas de Asia subían, con el Taiex de Taiwán en +2,1% (Kitco)."
+    ],
+    [
+     "p",
+     "La disputa de fondo, sin embargo, sigue abierta. El Congreso estadounidense aprobó una ley que restringe la venta a China de chips avanzados de inteligencia artificial y de equipos para fabricarlos, y el presidente todavía no decidió si la promulga. Según Reuters, China evalúa como respuesta una prohibición de exportar tierras raras. Además, no está claro si EE.UU. extenderá la suspensión de la regla sobre filiales de empresas chinas incluidas en listas negras, que vence el 10 de enero."
+    ],
+    [
+     "h",
+     "3. Contexto para la Argentina: el mercado chino se vuelve más disputado"
+    ],
+    [
+     "p",
+     "El compromiso de compra reorienta la demanda china hacia la soja estadounidense, en especial durante los meses de su cosecha. En noviembre, Brasil redujo sus envíos a China un 35% interanual, mientras EE.UU. pasó de cero a 1,72 millones de toneladas. En el acumulado de enero a noviembre, Brasil sumó 76,27 millones de toneladas y EE.UU., 13,01 millones."
+    ],
+    [
+     "p",
+     "La Argentina exporta mayormente harina y aceite de soja, que no compiten de manera directa con el poroto estadounidense en China. Aun así, el vínculo bilateral es deficitario y se debilitó en el último mes: en noviembre, las exportaciones a China fueron de US$980 millones (−26,7%) y las importaciones, de US$1.665 millones (+12,6%). Entre enero y noviembre, el déficit con China alcanzó US$6.965 millones (INDEC, cuadro 7)."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "Los datos observados muestran un cambio en el origen de las compras chinas desde noviembre. Las proyecciones dependen de tres factores todavía inciertos: el volumen de la cosecha sudamericana de 2027, que llegará al mercado a partir de marzo; la decisión de EE.UU. sobre la ley de chips y la eventual respuesta china, y la negociación previa al nuevo vencimiento, el 10 de julio de 2027. Ninguno de estos efectos puede cuantificarse con la información disponible a la fecha."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancia"
+      ],
+      "rows": [
+       [
+        "Agroexportación",
+        "Mayor competencia de EE.UU. en el mercado chino de poroto de soja, sobre todo en el segundo semestre."
+       ],
+       [
+        "Diversificación",
+        "Conveniencia de reforzar destinos alternativos (Sudeste Asiático, India, Medio Oriente) y productos con valor agregado."
+       ],
+       [
+        "Importaciones",
+        "Menor riesgo de disrupciones en insumos y bienes de capital de origen chino en el corto plazo."
+       ],
+       [
+        "Precios y costos",
+        "Un mercado global más estable reduce la volatilidad de fletes y seguros, aunque persiste el riesgo tecnológico."
+       ],
+       [
+        "Planificación",
+        "Escenarios que contemplen el vencimiento de la tregua en julio de 2027 y posibles controles a tierras raras."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "La prórroga de la tregua aporta seis meses de previsibilidad al comercio mundial, pero no pone fin a la rivalidad entre EE.UU. y China, que se desplaza hacia la tecnología. Para la Argentina, la lectura es doble: menos riesgo de una guerra arancelaria abierta y más competencia por el mercado chino."
+    ],
+    [
+     "quote",
+     "El desafío para las empresas argentinas consiste en competir por un mercado que hoy se negocia también en la mesa política."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "Farm Progress (2026). [U.S., China to extend trade truce by six months, Bessent says](https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says). 23 de diciembre.",
+      "StockAnalysis, con base en Reuters (2026). [US and China push trade truce deadline from January 10 to July 10](https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/). 24 de diciembre.",
+      "UkrAgroConsult, con datos de la Administración General de Aduanas de China (2026). [US gains share in China's soybean market as Brazilian shipments decline](https://ukragroconsult.com/en/news/us-gains-share-in-chinas-soybean-market-as-brazilian-shipments-decline/). 21 de diciembre.",
+      "INDEC (2026). [Intercambio comercial argentino. Cifras estimadas de noviembre de 2026](https://www.indec.gob.ar/uploads/informesdeprensa/ica_12_264501AB5F85.pdf).",
+      "Kitco News (2026). [Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets](https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts). 24 de diciembre.",
+      "Nota metodológica: datos oficiales preliminares, sujetos a revisión. Las participaciones de \"Otros\" se calculan por diferencia."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "International trade",
+   "eyebrow": "TRADE / INTERNATIONAL / 12.26.2026",
+   "title": "US-China trade truce: tariff relief and new competition for soybeans",
+   "summary": "The extension until July 2027 reduces the risk of a tariff escalation, but returns a significant share of the Chinese soybean market to the US.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "On December 23, 2026, US Treasury Secretary Scott Bessent announced that the US and China had extended for six months, until July 10, 2027, the Busan Agreement, the trade truce signed in October 2025. The agreement keeps suspended the highest reciprocal tariffs and China's export controls on rare earths, and preserves China's commitment to buy at least 25 million tonnes of US soybeans a year between 2026 and 2028. China's customs data show the effect: in November, the US accounted for 28.2% of Chinese soybean imports, against 0% a year earlier. For Argentina, whose exports to China fell 26.7% year on year in November, the agreement means more competition in its main agricultural export market in Asia.",
+       "**Keywords:** international trade, tariffs, China, soybeans, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "July 10, 2027",
+        "New expiry of the truce"
+       ],
+       [
+        "28.2%",
+        "US share of Chinese soybean imports, November"
+       ],
+       [
+        "−26.7%",
+        "Argentine exports to China, November, year on year"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution"
+    ],
+    [
+     "ex",
+     "TABLE 1. THE TRUCE AND THE SOYBEAN TRADE"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Figure",
+       "Source"
+      ],
+      "rows": [
+       [
+        "Term of the truce",
+        "Until July 10, 2027 (previously: January 10)",
+        "US Treasury"
+       ],
+       [
+        "Chinese commitment to buy US soybeans",
+        "At least 25 million tonnes a year (2026-2028)",
+        "Reuters"
+       ],
+       [
+        "China's soybean imports, November",
+        "6.1 million t (−24.8% year on year)",
+        "China Customs"
+       ],
+       [
+        "US share",
+        "28.2% (2.4% in October; 0% in November 2025)",
+        "China Customs"
+       ],
+       [
+        "Brazil's share",
+        "62.1% (90.3% in October)",
+        "China Customs"
+       ],
+       [
+        "Argentine exports to China, November",
+        "US$980 million (−26.7% year on year)",
+        "INDEC"
+       ],
+       [
+        "Trade balance with China, January-November",
+        "−US$6,965 million",
+        "INDEC"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "ex",
+     "CHART 1. ORIGIN OF SOYBEANS IMPORTED BY CHINA (SHARE, %)"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/int261226-1-en.png",
+      "alt": "Grouped bars: Brazil, October 2026 90.3, November 2026 62.1; US, October 2026 2.4, November 2026 28.2; Others, October 2026 7.3, November 2026 9.7."
+     }
+    ],
+    [
+     "cap",
+     "Source: General Administration of Customs of China, cited by UkrAgroConsult (12/21/2026). \"Others\" is calculated as the difference."
+    ],
+    [
+     "h",
+     "2. Analysis: a truce that brings order, but does not resolve"
+    ],
+    [
+     "p",
+     "The extension prevents the return on January 10 of tariffs that, before the 2025 agreement, exceeded 100% in both directions. In the markets, the announcement coincided with an improvement in risk appetite: on December 24, the dollar index slipped to close to 106.3, and Asian stock markets rose, with Taiwan's Taiex at +2.1% (Kitco)."
+    ],
+    [
+     "p",
+     "The underlying dispute, however, remains open. The US Congress passed a law restricting the sale to China of advanced artificial intelligence chips and the equipment to make them, and the president has not yet decided whether to sign it. According to Reuters, China is considering a ban on rare earth exports in response. In addition, it is unclear whether the US will extend the suspension of the rule on subsidiaries of blacklisted Chinese companies, which expires on January 10."
+    ],
+    [
+     "h",
+     "3. Context for Argentina: the Chinese market becomes more contested"
+    ],
+    [
+     "p",
+     "The purchase commitment redirects Chinese demand towards US soybeans, especially during its harvest months. In November, Brazil cut its shipments to China by 35% year on year, while the US went from zero to 1.72 million tonnes. In the January-November cumulative figure, Brazil totaled 76.27 million tonnes and the US 13.01 million."
+    ],
+    [
+     "p",
+     "Argentina mostly exports soybean meal and oil, which do not compete directly with US beans in China. Even so, the bilateral relationship is in deficit and weakened in the last month: in November, exports to China were US$980 million (−26.7%) and imports US$1,665 million (+12.6%). Between January and November, the deficit with China reached US$6,965 million (INDEC, table 7)."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "The observed data show a change in the origin of Chinese purchases since November. Projections depend on three factors that are still uncertain: the size of the 2027 South American harvest, which will reach the market from March; the US decision on the chip law and any Chinese response; and the negotiation ahead of the new deadline, July 10, 2027. None of these effects can be quantified with the information available to date."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 2. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Implication"
+      ],
+      "rows": [
+       [
+        "Agricultural exports",
+        "Greater US competition in the Chinese soybean market, especially in the second half of the year."
+       ],
+       [
+        "Diversification",
+        "It is advisable to strengthen alternative destinations (Southeast Asia, India, the Middle East) and value-added products."
+       ],
+       [
+        "Imports",
+        "Lower risk of disruption in inputs and capital goods of Chinese origin in the short term."
+       ],
+       [
+        "Prices and costs",
+        "A more stable global market reduces the volatility of freight and insurance, although technology risk persists."
+       ],
+       [
+        "Planning",
+        "Scenarios that consider the end of the truce in July 2027 and possible controls on rare earths."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "The extension of the truce brings six months of predictability to world trade, but does not end the rivalry between the US and China, which is shifting towards technology. For Argentina, the reading is twofold: less risk of an open tariff war and more competition for the Chinese market."
+    ],
+    [
+     "quote",
+     "The challenge for Argentine companies is to compete for a market that is now also negotiated at the political table."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "Farm Progress (2026). [U.S., China to extend trade truce by six months, Bessent says](https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says). December 23.",
+      "StockAnalysis, based on Reuters (2026). [US and China push trade truce deadline from January 10 to July 10](https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/). December 24.",
+      "UkrAgroConsult, with data from the General Administration of Customs of China (2026). [US gains share in China's soybean market as Brazilian shipments decline](https://ukragroconsult.com/en/news/us-gains-share-in-chinas-soybean-market-as-brazilian-shipments-decline/). December 21.",
+      "INDEC (2026). [Intercambio comercial argentino. Cifras estimadas de noviembre de 2026](https://www.indec.gob.ar/uploads/informesdeprensa/ica_12_264501AB5F85.pdf).",
+      "Kitco News (2026). [Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets](https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts). December 24.",
+      "Methodological note: preliminary official data, subject to revision. The shares of \"Others\" are calculated as the difference."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "arg261225",
   "section": "ar",
   "date": "2026-12-25",
