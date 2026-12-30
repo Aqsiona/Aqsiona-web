@@ -1202,6 +1202,441 @@
   }
  },
  {
+  "id": "arg261224",
+  "section": "ar",
+  "date": "2026-12-24",
+  "min": 5,
+  "tpl": "briefing",
+  "es": {
+   "cat": "Ingresos",
+   "eyebrow": "INGRESOS / ARGENTINA / 24.12.2026",
+   "title": "Distribución del ingreso: ingresos que pierden frente a la inflación y una brecha que se amplía",
+   "summary": "Ingresos de los hogares en el tercer trimestre de 2026, desigualdad e implicancias para el consumo.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "En el tercer trimestre de 2026, el ingreso per cápita familiar promedio fue de $795.463 y la mediana, de $562.500, de acuerdo con la Encuesta Permanente de Hogares (EPH) del Instituto Nacional de Estadística y Censos (INDEC), que releva 31 aglomerados urbanos con unos 30,2 millones de personas. Frente al mismo trimestre de 2025, el ingreso promedio aumentó 25,4% en términos nominales y la mediana, 21,4%, por debajo de la inflación interanual de septiembre (33,4%). En paralelo, el coeficiente de Gini subió de 0,431 a 0,435 y la brecha entre las medianas del decil de mayores ingresos y del de menores ingresos pasó de 13 a 15 veces. Los resultados indican una pérdida de poder de compra de los hogares y una mayor concentración relativa del ingreso.",
+       "**Palabras clave:** distribución del ingreso, coeficiente de Gini, poder de compra, consumo, mercado de trabajo, Argentina."
+      ],
+      "title": "HALLAZGOS CLAVE",
+      "metrics": [
+       [
+        "$795.463",
+        "Ingreso per cápita familiar promedio"
+       ],
+       [
+        "$562.500",
+        "Mediana del ingreso per cápita familiar"
+       ],
+       [
+        "0,435",
+        "Coeficiente de Gini"
+       ],
+       [
+        "15 veces",
+        "Brecha entre deciles extremos (medianas)"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Evolución reciente de los ingresos"
+    ],
+    [
+     "ex",
+     "TABLA 1. INGRESOS DE LOS HOGARES Y DESIGUALDAD"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicador",
+       "3.er trim. 2025",
+       "3.er trim. 2026",
+       "Variación"
+      ],
+      "rows": [
+       [
+        "Ingreso per cápita familiar promedio",
+        "$634.451",
+        "$795.463",
+        "+25,4%"
+       ],
+       [
+        "Mediana del ingreso per cápita familiar",
+        "$463.333",
+        "$562.500",
+        "+21,4%"
+       ],
+       [
+        "Coeficiente de Gini",
+        "0,431",
+        "0,435",
+        "+0,004"
+       ],
+       [
+        "Participación del decil 10 en el ingreso",
+        "32,1%",
+        "32,4%",
+        "+0,3 p.p."
+       ],
+       [
+        "Brecha decil 10 / decil 1 (medianas)",
+        "13 veces",
+        "15 veces",
+        "+2"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Fuente: Aqsiona sobre la base de INDEC. Variaciones nominales."
+    ],
+    [
+     "ex",
+     "GRÁFICO 1. VARIACIÓN INTERANUAL DEL INGRESO Y DE LOS PRECIOS"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261224-1-es.png",
+      "alt": "Barras: Ingreso per cápita promedio +25,4%; Mediana del ingreso per cápita +21,4%; Inflación interanual (septiembre) +33,4%."
+     }
+    ],
+    [
+     "cap",
+     "En porcentaje. Tercer trimestre de 2026 frente al mismo período de 2025. Fuente: Aqsiona sobre la base de INDEC."
+    ],
+    [
+     "h",
+     "2. Análisis: poder de compra y concentración"
+    ],
+    [
+     "p",
+     "**2.1. Poder de compra.** Si se deflacta por la inflación interanual de septiembre (33,4%), el ingreso per cápita promedio habría registrado una caída real cercana al 6% y la mediana, cercana al 9%. Se trata de una estimación aproximada, dado que el ingreso de la EPH corresponde al promedio del trimestre."
+    ],
+    [
+     "p",
+     "**2.2. Concentración.** El menor crecimiento de la mediana respecto del promedio indica que la mejora relativa se concentró en la parte alta de la distribución. El decil 10 reunió el 32,4% del ingreso total, frente al 32,1% de un año antes, mientras que el decil 1 recibió el 1,8%. La mediana del decil de mayores ingresos fue de $2.240.000 y la del decil de menores ingresos, de $150.000."
+    ],
+    [
+     "p",
+     "**2.3. Trayectoria del Gini.** El coeficiente de Gini, que había sido de 0,442 en el primer trimestre de 2026 y de 0,428 en el segundo, volvió a subir a 0,435 en el tercero. La serie no muestra, por lo tanto, una tendencia definida a la reducción de la desigualdad durante 2026."
+    ],
+    [
+     "h",
+     "3. Contexto laboral"
+    ],
+    [
+     "p",
+     "El ingreso medio de los trabajadores formales fue de $1.599.753, más del doble que el de los informales ($737.005). Entre los asalariados, quienes no tienen descuento jubilatorio registraron una suba nominal interanual mayor (+40,0%; ingreso medio de $800.280) que quienes sí lo tienen (+30,7%; $1.543.959), aunque desde niveles sensiblemente más bajos."
+    ],
+    [
+     "p",
+     "La brecha de ingresos entre varones y mujeres en la ocupación principal fue de 29,3%, frente al 29,0% de un año antes. El ingreso medio individual de las personas con ingresos alcanzó $1.281.063."
+    ],
+    [
+     "h",
+     "4. Perspectivas"
+    ],
+    [
+     "p",
+     "El cuarto trimestre incluirá el medio aguinaldo de diciembre, que suele mejorar de manera transitoria los indicadores de ingreso y de distribución. Más allá de ese efecto estacional, la recuperación del poder de compra dependerá de que los ingresos nominales vuelvan a crecer por encima de la inflación, en un contexto de actividad estancada y de desocupación en aumento."
+    ],
+    [
+     "h",
+     "5. Implicancias para el sector empresarial"
+    ],
+    [
+     "ex",
+     "TABLA 2. IMPLICANCIAS EMPRESARIALES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimensión",
+       "Implicancias empresariales"
+      ],
+      "rows": [
+       [
+        "Consumo masivo",
+        "Menor poder de compra en los hogares de ingresos medios y bajos, con posible sustitución hacia marcas y presentaciones más económicas."
+       ],
+       [
+        "Segmentación",
+        "La demanda de los segmentos de mayores ingresos se sostiene mejor que la del promedio."
+       ],
+       [
+        "Precios",
+        "Margen acotado para trasladar aumentos de costos en bienes de consumo masivo."
+       ],
+       [
+        "Financiamiento al consumo",
+        "Mayor relevancia de las cuotas y del crédito para sostener las ventas, con atención al riesgo de mora."
+       ],
+       [
+        "Planificación",
+        "Proyectar las ventas de 2027 con escenarios de ingreso real estable o en baja."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusiones"
+    ],
+    [
+     "p",
+     "Los datos del tercer trimestre de 2026 muestran que los ingresos de los hogares crecieron en pesos, pero menos que los precios, con una pérdida de poder de compra que afectó en mayor medida a la mitad de la población de menores ingresos."
+    ],
+    [
+     "p",
+     "Al mismo tiempo, la distribución se volvió más desigual: aumentaron el coeficiente de Gini, la participación del decil más alto y la brecha entre extremos."
+    ],
+    [
+     "quote",
+     "Para las empresas, el dato relevante no es cuánto ganan los hogares en promedio, sino cuántos pueden sostener su nivel de consumo."
+    ],
+    [
+     "sign",
+     "Aqsiona | Conocimiento económico que abre oportunidades."
+    ],
+    [
+     "ref",
+     [
+      "**Referencias**",
+      "INDEC (2026). [Evolución de la distribución del ingreso (EPH). Tercer trimestre de 2026](https://www.indec.gob.ar/Nivel4/Tema/4/31/60). Publicado el 23 de diciembre de 2026.",
+      "INDEC (2026). Índice de precios al consumidor. Septiembre de 2026.",
+      "Nota metodológica: el artículo presenta un análisis descriptivo de información estadística oficial de la EPH (31 aglomerados urbanos). Los valores del tercer trimestre de 2026 se tomaron de la difusión del informe del INDEC del 23 de diciembre de 2026 y los del tercer trimestre de 2025, del informe correspondiente. Las variaciones porcentuales y la caída real del ingreso son cálculos propios; esta última deflacta con la inflación interanual de septiembre y debe considerarse una aproximación. Los datos pueden estar sujetos a revisiones."
+     ]
+    ]
+   ]
+  },
+  "en": {
+   "cat": "Income",
+   "eyebrow": "INCOME / ARGENTINA / 12.24.2026",
+   "title": "Income distribution: income loses to inflation and the gap widens",
+   "summary": "Household income in the third quarter of 2026, inequality and implications for consumption.",
+   "blocks": [
+    [
+     "split",
+     {
+      "text": [
+       "In the third quarter of 2026, average per capita household income was $795,463 and the median was $562,500, according to the Permanent Household Survey (EPH) of the National Institute of Statistics and Censuses (INDEC), which covers 31 urban areas with some 30.2 million people. Compared with the same quarter of 2025, average income rose 25.4% in nominal terms and the median 21.4%, below annual inflation in September (33.4%). In parallel, the Gini coefficient rose from 0.431 to 0.435 and the gap between the medians of the highest and lowest income deciles went from 13 to 15 times. The results point to a loss of household purchasing power and a greater relative concentration of income.",
+       "**Keywords:** income distribution, Gini coefficient, purchasing power, consumption, labor market, Argentina."
+      ],
+      "title": "KEY FINDINGS",
+      "metrics": [
+       [
+        "$795,463",
+        "Average per capita household income"
+       ],
+       [
+        "$562,500",
+        "Median per capita household income"
+       ],
+       [
+        "0.435",
+        "Gini coefficient"
+       ],
+       [
+        "15 times",
+        "Gap between extreme deciles (medians)"
+       ]
+      ]
+     }
+    ],
+    [
+     "h",
+     "1. Recent evolution of income"
+    ],
+    [
+     "ex",
+     "TABLE 1. HOUSEHOLD INCOME AND INEQUALITY"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Indicator",
+       "Q3 2025",
+       "Q3 2026",
+       "Change"
+      ],
+      "rows": [
+       [
+        "Average per capita household income",
+        "$634,451",
+        "$795,463",
+        "+25.4%"
+       ],
+       [
+        "Median per capita household income",
+        "$463,333",
+        "$562,500",
+        "+21.4%"
+       ],
+       [
+        "Gini coefficient",
+        "0.431",
+        "0.435",
+        "+0.004"
+       ],
+       [
+        "Share of decile 10 in income",
+        "32.1%",
+        "32.4%",
+        "+0.3 p,p,"
+       ],
+       [
+        "Decile 10 / decile 1 gap (medians)",
+        "13 times",
+        "15 times",
+        "+2"
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "cap",
+     "Source: Aqsiona based on INDEC. Nominal changes."
+    ],
+    [
+     "ex",
+     "CHART 1. ANNUAL CHANGE IN INCOME AND PRICES"
+    ],
+    [
+     "img",
+     {
+      "src": "insights/img/arg261224-1-en.png",
+      "alt": "Bars: Average per capita income +25.4%; Median per capita income +21.4%; Annual inflation (September) +33.4%."
+     }
+    ],
+    [
+     "cap",
+     "In percent. Third quarter of 2026 against the same period of 2025. Source: Aqsiona based on INDEC."
+    ],
+    [
+     "h",
+     "2. Analysis: purchasing power and concentration"
+    ],
+    [
+     "p",
+     "**2.1. Purchasing power.** Deflated by annual inflation in September (33.4%), average per capita income would have posted a real fall of close to 6% and the median of close to 9%. This is an approximate estimate, since EPH income corresponds to the quarterly average."
+    ],
+    [
+     "p",
+     "**2.2. Concentration.** The slower growth of the median relative to the average indicates that the relative improvement was concentrated in the upper part of the distribution. Decile 10 received 32.4% of total income, against 32.1% a year earlier, while decile 1 received 1.8%. The median of the highest income decile was $2,240,000 and that of the lowest, $150,000."
+    ],
+    [
+     "p",
+     "**2.3. Path of the Gini.** The Gini coefficient, which had been 0.442 in the first quarter of 2026 and 0.428 in the second, rose again to 0.435 in the third. The series therefore shows no clear trend towards lower inequality during 2026."
+    ],
+    [
+     "h",
+     "3. Labor context"
+    ],
+    [
+     "p",
+     "Average income of formal workers was $1,599,753, more than double that of informal workers ($737,005). Among employees, those without pension contributions recorded a larger annual nominal increase (+40.0%; average income of $800,280) than those with them (+30.7%; $1,543,959), although from considerably lower levels."
+    ],
+    [
+     "p",
+     "The income gap between men and women in the main occupation was 29.3%, against 29.0% a year earlier. Average individual income of people with income reached $1,281,063."
+    ],
+    [
+     "h",
+     "4. Outlook"
+    ],
+    [
+     "p",
+     "The fourth quarter will include December's half-year bonus, which usually brings a temporary improvement in income and distribution indicators. Beyond that seasonal effect, the recovery of purchasing power will depend on nominal income growing above inflation again, in a context of stagnant activity and rising unemployment."
+    ],
+    [
+     "h",
+     "5. Implications for businesses"
+    ],
+    [
+     "ex",
+     "TABLE 2. IMPLICATIONS FOR BUSINESSES"
+    ],
+    [
+     "dt",
+     {
+      "head": [
+       "Dimension",
+       "Business implications"
+      ],
+      "rows": [
+       [
+        "Mass consumption",
+        "Lower purchasing power in middle- and low-income households, with possible substitution towards cheaper brands and formats."
+       ],
+       [
+        "Segmentation",
+        "Demand from higher-income segments holds up better than the average."
+       ],
+       [
+        "Prices",
+        "Limited room to pass on cost increases in mass consumption goods."
+       ],
+       [
+        "Consumer financing",
+        "Instalments and credit become more important to sustain sales, with attention to default risk."
+       ],
+       [
+        "Planning",
+        "Project 2027 sales with scenarios of stable or falling real income."
+       ]
+      ],
+      "bold": [],
+      "hot": []
+     }
+    ],
+    [
+     "h",
+     "6. Conclusions"
+    ],
+    [
+     "p",
+     "The data for the third quarter of 2026 show that household income grew in pesos, but less than prices, with a loss of purchasing power that hit the lower-income half of the population harder."
+    ],
+    [
+     "p",
+     "At the same time, the distribution became more unequal: the Gini coefficient, the share of the highest decile and the gap between extremes all rose."
+    ],
+    [
+     "quote",
+     "For companies, the relevant figure is not how much households earn on average, but how many can sustain their level of consumption."
+    ],
+    [
+     "sign",
+     "Aqsiona | Economic knowledge that opens opportunities."
+    ],
+    [
+     "ref",
+     [
+      "**References**",
+      "INDEC (2026). [Evolución de la distribución del ingreso (EPH). Tercer trimestre de 2026](https://www.indec.gob.ar/Nivel4/Tema/4/31/60). Published on December 23, 2026.",
+      "INDEC (2026). Índice de precios al consumidor. September 2026.",
+      "Methodological note: this article presents a descriptive analysis of official statistics from the EPH (31 urban areas). Values for the third quarter of 2026 were taken from the release of INDEC's report of December 23, 2026 and those for the third quarter of 2025 from the corresponding report. Percentage changes and the real fall in income are own calculations; the latter is deflated by annual inflation in September and should be considered an approximation. Data may be subject to revision."
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "int261224",
   "section": "intl",
   "date": "2026-12-24",
